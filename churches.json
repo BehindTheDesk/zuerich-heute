@@ -1,0 +1,234 @@
+{
+  "version": 1,
+  "updated": "2026-12-02",
+  "note": "Messzeiten laut Pfarreien und Verzeichnissen, Stand 2.12.2026. Vor dem Besuch prüfen, besonders an Feiertagen.",
+  "note_en": "Mass times according to the parishes and church directories, as of 2 Dec 2026. Please check before going, especially on public holidays.",
+  "english": "Messen auf Englisch: St. Anton (English Speaking Catholic Mission) jeden Samstag um 18:00 und jeden Sonntag um 11:15, Maria Lourdes in Seebach jeden Sonntag um 18:30.",
+  "english_en": "Masses in English: St. Anton's Church (English Speaking Catholic Mission) every Saturday at 18:00 and every Sunday at 11:15; Maria Lourdes in Seebach every Sunday at 18:30.",
+  "holidays": {
+    "2026-12-24": { "de": "Heiligabend", "en": "Christmas Eve" },
+    "2026-12-25": { "de": "Weihnachten", "en": "Christmas Day" },
+    "2026-12-26": { "de": "Stephanstag", "en": "St Stephen's Day" },
+    "2026-12-31": { "de": "Silvester", "en": "New Year's Eve" },
+    "2027-01-01": { "de": "Neujahr", "en": "New Year's Day" }
+  },
+  "items": [
+    {
+      "name": "Dreikönigen",
+      "name_en": "Dreikönigen (Church of the Three Kings)",
+      "address": "Schulhausstrasse 22, 8002 Zürich",
+      "area": "Enge, Kreis 2",
+      "area_en": "Enge, District 2",
+      "masses": {
+        "fr": [
+          { "time": "09:30", "label": "Krypta-Messe", "label_en": "Mass in the crypt" }
+        ],
+        "so": [
+          { "time": "11:00", "label": "Eucharistiefeier", "label_en": "Mass" },
+          { "time": "14:30", "lang": "pt", "label": "Eucharistiefeier auf Portugiesisch", "label_en": "Mass in Portuguese" }
+        ]
+      },
+      "special": {
+        "2026-12-06": { "masses": [
+          { "time": "11:00", "label": "Familiengottesdienst, danach Besuch vom Samichlaus", "label_en": "Family Mass, followed by a visit from Santa Claus (Samichlaus)" },
+          { "time": "14:30", "lang": "pt", "label": "Eucharistiefeier auf Portugiesisch", "label_en": "Mass in Portuguese" }
+        ] },
+        "2026-12-07": { "masses": [
+          { "time": "19:00", "label": "Slawisch-byzantinischer Gottesdienst", "label_en": "Slavonic Byzantine service" }
+        ] },
+        "2026-12-13": { "masses": [
+          { "time": "14:30", "lang": "pt", "label": "Eucharistiefeier auf Portugiesisch", "label_en": "Mass in Portuguese" },
+          { "time": "18:00", "label": "Rorate-Wortgottesdienst mit Kommunion und Friedenslicht", "label_en": "Rorate Liturgy of the Word with Communion and the Peace Light" }
+        ] },
+        "2026-12-19": { "masses": [
+          { "time": "18:00", "label": "Spiritueller und musikalischer Impuls", "label_en": "Spiritual and musical reflection" }
+        ] }
+      },
+      "note": "Katholische Pfarrkirche im Quartier Enge. Kirche täglich 8 bis 19 Uhr offen, Sekretariat 044 202 22 61.",
+      "note_en": "Catholic parish church in the Enge district. Church open daily 8:00 to 19:00, parish office 044 202 22 61.",
+      "check": "Die Pfarrei publiziert keinen Wochenplan. Zeiten aus ihrer Gottesdienstliste bis 20.12. und einem Verzeichnis (Stand 2024). Weihnachtszeiten noch nicht publiziert.",
+      "check_en": "The parish publishes no weekly plan. Times taken from its service list up to 20 Dec and a directory (as of 2024). Christmas times not yet published.",
+      "url": "https://dreikoenigen.ch/angebote-gruppierungen/gottesdienste/"
+    },
+    {
+      "name": "Liebfrauenkirche",
+      "name_en": "Liebfrauenkirche (Church of Our Lady)",
+      "address": "Zehnderweg 9, 8006 Zürich",
+      "area": "Unterstrass, nahe Central",
+      "area_en": "Unterstrass, near Central",
+      "masses": {
+        "mo": [
+          { "time": "06:45", "label": "Eucharistiefeier, Krypta", "label_en": "Mass, crypt" },
+          { "time": "12:15", "label": "Eucharistiefeier", "label_en": "Mass" },
+          { "time": "18:15", "label": "Eucharistiefeier", "label_en": "Mass" }
+        ],
+        "di": [
+          { "time": "06:45", "label": "Eucharistiefeier, Krypta", "label_en": "Mass, crypt" },
+          { "time": "12:15", "label": "Eucharistiefeier", "label_en": "Mass" },
+          { "time": "18:15", "label": "Eucharistiefeier", "label_en": "Mass" }
+        ],
+        "mi": [
+          { "time": "06:45", "label": "Eucharistiefeier, Krypta", "label_en": "Mass, crypt" },
+          { "time": "12:15", "label": "Eucharistiefeier", "label_en": "Mass" },
+          { "time": "18:15", "label": "Eucharistiefeier", "label_en": "Mass" }
+        ],
+        "do": [
+          { "time": "06:45", "label": "Eucharistiefeier, Krypta", "label_en": "Mass, crypt" },
+          { "time": "12:15", "label": "Eucharistiefeier", "label_en": "Mass" },
+          { "time": "18:15", "label": "Eucharistiefeier", "label_en": "Mass" }
+        ],
+        "fr": [
+          { "time": "06:45", "label": "Eucharistiefeier, Krypta", "label_en": "Mass, crypt" },
+          { "time": "12:15", "label": "Eucharistiefeier", "label_en": "Mass" },
+          { "time": "18:15", "label": "Eucharistiefeier", "label_en": "Mass" }
+        ],
+        "sa": [
+          { "time": "08:30", "label": "Eucharistiefeier", "label_en": "Mass" },
+          { "time": "17:30", "label": "Eucharistiefeier (Vorabend)", "label_en": "Vigil Mass" }
+        ],
+        "so": [
+          { "time": "09:30", "label": "Eucharistiefeier", "label_en": "Mass" },
+          { "time": "11:30", "label": "Hochamt", "label_en": "High Mass" },
+          { "time": "16:00", "label": "Eucharistiefeier", "label_en": "Mass" },
+          { "time": "19:00", "label": "Hochschulgottesdienst", "label_en": "University Mass" }
+        ]
+      },
+      "note": "Basilika im frühchristlichen Stil von 1894 (August Hardegger) mit Campanile. Beichte Mo bis Fr 17:15 und Sa 16:00 in der Krypta. Pfarramt 043 244 75 00.",
+      "note_en": "Basilica in early Christian style from 1894 (August Hardegger) with a campanile. Confession Mon to Fri 17:15 and Sat 16:00 in the crypt. Parish office 043 244 75 00.",
+      "check": "Weihnachtszeiten auf der Website noch nicht publiziert.",
+      "check_en": "Christmas service times not yet published on the website.",
+      "url": "https://liebfrauen.ch/gottesdienst/"
+    },
+    {
+      "name": "St. Peter und Paul",
+      "name_en": "St. Peter and Paul",
+      "address": "Werdstrasse 63, 8004 Zürich",
+      "area": "Aussersihl, Kreis 4",
+      "area_en": "Aussersihl, District 4",
+      "masses": {
+        "mo": [
+          { "time": "06:45", "label": "Eucharistiefeier, St.-Anna-Kapelle", "label_en": "Mass, St Anna's Chapel" },
+          { "time": "09:15", "label": "Eucharistiefeier", "label_en": "Mass" }
+        ],
+        "di": [
+          { "time": "06:45", "label": "Eucharistiefeier, St.-Anna-Kapelle", "label_en": "Mass, St Anna's Chapel" },
+          { "time": "09:15", "label": "Eucharistiefeier", "label_en": "Mass" }
+        ],
+        "mi": [
+          { "time": "06:45", "label": "Eucharistiefeier, St.-Anna-Kapelle", "label_en": "Mass, St Anna's Chapel" },
+          { "time": "09:15", "label": "Eucharistiefeier", "label_en": "Mass" }
+        ],
+        "do": [
+          { "time": "06:45", "label": "Eucharistiefeier, St.-Anna-Kapelle", "label_en": "Mass, St Anna's Chapel" },
+          { "time": "09:15", "label": "Eucharistiefeier", "label_en": "Mass" }
+        ],
+        "fr": [
+          { "time": "06:45", "label": "Eucharistiefeier, St.-Anna-Kapelle", "label_en": "Mass, St Anna's Chapel" },
+          { "time": "09:15", "label": "Eucharistiefeier", "label_en": "Mass" }
+        ],
+        "sa": [
+          { "time": "09:15", "label": "Eucharistiefeier", "label_en": "Mass" },
+          { "time": "16:30", "label": "Eucharistiefeier (Vorabend)", "label_en": "Vigil Mass" }
+        ],
+        "so": [
+          { "time": "09:30", "label": "Eucharistiefeier", "label_en": "Mass" },
+          { "time": "15:00", "lang": "ko", "label": "Messe der koreanischen Gemeinde", "label_en": "Korean community Mass" },
+          { "time": "17:30", "label": "Eucharistiefeier", "label_en": "Mass" }
+        ]
+      },
+      "note": "Sonntags auch Misa en español, je nach Quelle um 11 oder 12 Uhr. Beichte Sa 15:30 bis 16:15. Pfarramt 044 241 22 20.",
+      "note_en": "On Sundays also a Mass in Spanish (Misa en español), at 11:00 or 12:00 depending on the source. Confession Sat 15:30 to 16:15. Parish office 044 241 22 20.",
+      "check": "Kein Wochenplan publiziert, Zeiten aus der Gottesdienstliste der Pfarrei und Verzeichnissen (Stand Juni 2026). Weihnachtszeiten noch nicht publiziert.",
+      "check_en": "No weekly plan published; times taken from the parish service list and directories (as of June 2026). Christmas times not yet published.",
+      "url": "https://mutterkirche.ch/angebote/gottesdienste/"
+    },
+    {
+      "name": "St. Anton",
+      "name_en": "St. Anton's Church",
+      "address": "Neptunstrasse 70, 8032 Zürich",
+      "area": "Hottingen, Kreis 7",
+      "area_en": "Hottingen, District 7",
+      "masses": {
+        "di": [
+          { "time": "08:30", "label": "Eucharistiefeier, Krypta", "label_en": "Mass, crypt" }
+        ],
+        "mi": [
+          { "time": "08:30", "label": "Eucharistiefeier, Krypta", "label_en": "Mass, crypt" }
+        ],
+        "do": [
+          { "time": "08:30", "label": "Eucharistiefeier, Krypta", "label_en": "Mass, crypt" }
+        ],
+        "fr": [
+          { "time": "08:30", "label": "Eucharistiefeier, Krypta", "label_en": "Mass, crypt" }
+        ],
+        "sa": [
+          { "time": "16:30", "label": "Vorabendmesse", "label_en": "Vigil Mass" },
+          { "time": "18:00", "lang": "en", "label": "Messe auf Englisch (English Speaking Catholic Mission)", "label_en": "Mass in English (English Speaking Catholic Mission)" }
+        ],
+        "so": [
+          { "time": "09:30", "label": "Eucharistiefeier", "label_en": "Mass" },
+          { "time": "11:15", "lang": "en", "label": "Messe auf Englisch (English Speaking Catholic Mission)", "label_en": "Mass in English (English Speaking Catholic Mission)" }
+        ]
+      },
+      "special": {
+        "2026-12-24": { "complete": false, "masses": [
+          { "time": "19:00", "lang": "en", "label": "Christmas Eve Mass auf Englisch, mit Krippenspiel der Kinder", "label_en": "Christmas Eve Mass in English, with the children's Nativity Play" }
+        ] },
+        "2026-12-25": { "complete": false, "masses": [
+          { "time": "11:15", "lang": "en", "label": "Christmas Day Mass auf Englisch", "label_en": "Christmas Day Mass in English" }
+        ] },
+        "2026-12-26": { "complete": false, "masses": [
+          { "time": "18:00", "lang": "en", "label": "Messe auf Englisch (English Speaking Catholic Mission)", "label_en": "Mass in English (English Speaking Catholic Mission)" }
+        ] }
+      },
+      "note": "Hier feiert die English Speaking Catholic Mission jeden Samstag um 18:00 und jeden Sonntag um 11:15. Büro der Mission: Neptunstrasse 60, Tel. 044 382 02 06, info@englishmission.ch.",
+      "note_en": "The English Speaking Catholic Mission celebrates Mass here every Saturday at 18:00 and every Sunday at 11:15. Mission office: Neptunstrasse 60, tel. 044 382 02 06, info@englishmission.ch.",
+      "check": "Deutschsprachige Messen und Adresse der Kirche laut weekdaymasses.org.uk (Stand Juni 2026). Für 31.12. und 1.1. sind noch keine englischen Messen publiziert.",
+      "check_en": "German-language Masses and the church address according to weekdaymasses.org.uk (as of June 2026). No English Masses published yet for 31 Dec and 1 Jan.",
+      "url": "https://www.englishmission.ch/"
+    },
+    {
+      "name": "Maria Lourdes",
+      "name_en": "Maria Lourdes (St Mary of Lourdes)",
+      "address": "Seebacherstrasse 3, 8052 Zürich",
+      "area": "Seebach, Kreis 11",
+      "area_en": "Seebach, District 11",
+      "masses": {
+        "mo": [
+          { "time": "09:30", "label": "Messfeier", "label_en": "Mass" }
+        ],
+        "di": [
+          { "time": "07:00", "label": "Messfeier", "label_en": "Mass" },
+          { "time": "09:30", "label": "Messfeier", "label_en": "Mass" }
+        ],
+        "mi": [
+          { "time": "18:30", "label": "Messfeier", "label_en": "Mass" }
+        ],
+        "do": [
+          { "time": "07:00", "label": "Messfeier", "label_en": "Mass" },
+          { "time": "16:00", "label": "Pilgermesse", "label_en": "Pilgrims' Mass" }
+        ],
+        "fr": [
+          { "time": "07:00", "label": "Messfeier", "label_en": "Mass" },
+          { "time": "18:30", "label": "Messfeier", "label_en": "Mass" }
+        ],
+        "sa": [
+          { "time": "08:00", "label": "Messfeier", "label_en": "Mass" },
+          { "time": "18:00", "label": "Vorabendmesse", "label_en": "Vigil Mass" }
+        ],
+        "so": [
+          { "time": "08:30", "label": "Messfeier", "label_en": "Mass" },
+          { "time": "10:00", "label": "Familienmesse", "label_en": "Family Mass" },
+          { "time": "11:30", "label": "Messfeier", "label_en": "Mass" },
+          { "time": "16:00", "label": "Pilgermesse", "label_en": "Pilgrims' Mass" },
+          { "time": "18:30", "lang": "en", "label": "Pilgermesse auf Englisch", "label_en": "Pilgrims' Mass in English" }
+        ]
+      },
+      "note": "Jeden Sonntag um 18:30 Pilgermesse auf Englisch, mit philippinischen Chören. Beichte an den Pilgernachmittagen Do und So 15 bis 16 Uhr.",
+      "note_en": "Every Sunday at 18:30 a pilgrims' Mass in English, with Filipino choirs. Confession on the pilgrimage afternoons, Thu and Sun 15:00 to 16:00.",
+      "check": "Weihnachtszeiten noch nicht erfasst.",
+      "check_en": "Christmas times not yet recorded.",
+      "url": "https://pfarrei-maria-lourdes.ch/gottesdienste"
+    }
+  ]
+}

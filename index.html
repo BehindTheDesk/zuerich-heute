@@ -5,11 +5,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Zürich heute</title>
 <meta name="claude:viewport-fit-sides" content="cover">
+<meta name="robots" content="noindex, nofollow">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
 <style>
-/* Layout: compact desk board. A sticky bar carries name, status and day tabs; the main column shows the chosen day (weather and desk notes in one strip, then the programme set like a timetable); on wide screens a side column holds Advent, running, coming up and links. One column on phones. */
+/* Layout: compact desk board. A sticky bar carries name, status, language switch (DE/EN) and day tabs; the main column shows the chosen day (weather and desk notes in one strip, then the programme set like a timetable) and the museums, cinemas and churches panel; on wide screens a side column holds Advent, running, coming up and links. One column on phones. */
 :root {
   --bg: #edf1f5;
   --surface: #ffffff;
@@ -99,6 +100,11 @@ h1 { font-size: 18px; font-weight: 700; margin: 0; letter-spacing: -0.01em; line
 .pill { display: inline-flex; align-items: center; gap: 5px; padding: 1px 8px; border-radius: 999px; font-size: 12px; font-weight: 600; background: var(--accent-soft); color: var(--accent); }
 .pill.stale { background: var(--warn-soft); color: var(--warn); }
 .pill::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: currentColor; }
+.lang { display: inline-flex; flex: none; border: 1px solid var(--line); border-radius: 7px; overflow: hidden; background: var(--surface); }
+.lang button { border: 0; background: transparent; color: var(--muted); font-size: 12.5px; font-weight: 700; letter-spacing: 0.04em; padding: 4px 10px; cursor: pointer; line-height: 1.2; }
+.lang button + button { border-left: 1px solid var(--line); }
+.lang button:hover { color: var(--accent); }
+.lang button[aria-pressed="true"] { background: var(--accent); color: var(--on-accent); }
 .days { display: flex; gap: 4px; overflow-x: auto; scrollbar-width: none; }
 .days::-webkit-scrollbar { display: none; }
 .day {
@@ -182,7 +188,7 @@ h2 { font-size: 12px; text-transform: uppercase; letter-spacing: 0.07em; font-we
 .row .pd small { display: block; font-family: var(--font-ui); font-size: 11.5px; font-weight: 600; color: var(--muted); }
 .row .tx { font-size: 13.5px; }
 
-/* Museums and cinemas */
+/* Museums, cinemas and churches */
 .svc-tabs { display: flex; gap: 4px; overflow-x: auto; padding: 7px 14px; border-bottom: 1px solid var(--line); scrollbar-width: none; background: var(--sunken); }
 .svc-tab { flex: none; font-size: 12.5px; font-weight: 600; padding: 3px 10px; border-radius: 999px; border: 1px solid var(--line); background: var(--surface); color: var(--muted); cursor: pointer; }
 .svc-tab[aria-pressed="true"] { border-color: var(--accent); color: var(--accent); background: var(--accent-soft); }
@@ -199,6 +205,15 @@ h2 { font-size: 12px; text-transform: uppercase; letter-spacing: 0.07em; font-we
 .shows .cn { color: var(--muted); }
 .shows .tm { font-family: var(--font-num); font-size: 12.5px; font-variant-numeric: tabular-nums; }
 .sub-h { padding: 6px 14px; font-size: 11.5px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); background: var(--sunken); }
+.next-en { padding: 8px 14px; font-size: 14px; background: var(--accent-soft); box-shadow: inset 3px 0 0 var(--accent); border-bottom: 1px solid var(--line); }
+.next-en b { font-weight: 700; }
+.next-en .sm { display: block; font-size: 12.5px; color: var(--muted); margin-top: 2px; }
+.masses { display: grid; gap: 2px; font-size: 13.5px; margin: 3px 0 2px; }
+.mass { display: grid; grid-template-columns: 48px minmax(0, 1fr); gap: 8px; align-items: baseline; }
+.mass .tm { font-family: var(--font-num); font-size: 13px; font-weight: 600; font-variant-numeric: tabular-nums; }
+.mass .lb { min-width: 0; }
+.mass .lb .chip { margin-left: 4px; }
+.mass.en .tm, .mass.en .lb { color: var(--accent); font-weight: 600; }
 
 /* Running and coming up */
 .run { padding: 8px 14px; display: grid; gap: 1px; }
@@ -213,11 +228,16 @@ h2 { font-size: 12px; text-transform: uppercase; letter-spacing: 0.07em; font-we
 footer { font-size: 12.5px; color: var(--muted); display: grid; gap: 2px; padding: 0 2px; }
 .error { padding: 10px 12px; border-radius: 8px; background: var(--warn-soft); color: var(--warn); font-weight: 600; }
 
+@media (max-width: 560px) {
+  .status { order: 3; width: 100%; margin-left: 0; }
+  .lang { margin-left: auto; }
+  .ev .chip.cat { display: none; }
+  .shows .sh { grid-template-columns: minmax(0, 138px) minmax(0, 1fr); }
+}
 @media (max-width: 420px) {
   .ev { grid-template-columns: 46px minmax(0, 1fr); gap: 8px; }
   .row { grid-template-columns: 66px minmax(0, 1fr); gap: 8px; }
 }
-@media (max-width: 560px) { .ev .chip.cat { display: none; } .shows .sh { grid-template-columns: minmax(0, 138px) minmax(0, 1fr); } }
 @media (prefers-reduced-motion: reduce) { * { scroll-behavior: auto !important; } }
 </style>
 </head>
@@ -226,10 +246,14 @@ footer { font-size: 12.5px; color: var(--muted); display: grid; gap: 2px; paddin
   <div class="bar-in">
     <div class="brand-row">
       <span class="mark" aria-hidden="true"></span>
-      <h1>Zürich heute</h1>
+      <h1 data-i18n="title">Zürich heute</h1>
       <div class="status" id="status"></div>
+      <div class="lang" role="group" aria-label="Sprache / Language">
+        <button type="button" id="lang-de" data-lang="de" aria-pressed="true" lang="de">DE</button>
+        <button type="button" id="lang-en" data-lang="en" aria-pressed="false" lang="en">EN</button>
+      </div>
     </div>
-    <nav class="days" id="days" aria-label="Tag wählen"></nav>
+    <nav class="days" id="days" data-i18n-aria="days_aria" aria-label="Tag wählen"></nav>
   </div>
 </div>
 
@@ -240,56 +264,56 @@ footer { font-size: 12.5px; color: var(--muted); display: grid; gap: 2px; paddin
         <p class="dateline" id="dateline">Programm wird geladen</p>
         <div class="wx" id="weather">Wetter wird geladen.</div>
       </div>
-      <ul class="list hints" id="hints" aria-label="Für den Desk"></ul>
+      <ul class="list hints" id="hints" data-i18n-aria="desk" aria-label="Für den Desk"></ul>
     </section>
 
     <section class="panel" aria-labelledby="h-prog">
-      <div class="panel-h"><h2 id="h-prog">Programm</h2><span class="count" id="count"></span></div>
-      <div class="filters" id="filters" role="group" aria-label="Nach Kategorie filtern"></div>
-      <ul class="list" id="events"><li class="empty-list">Wird geladen.</li></ul>
+      <div class="panel-h"><h2 id="h-prog" data-i18n="programme">Programm</h2><span class="count" id="count"></span></div>
+      <div class="filters" id="filters" role="group" data-i18n-aria="filter_aria" aria-label="Nach Kategorie filtern"></div>
+      <ul class="list" id="events"><li class="empty-list" id="events-loading">Wird geladen.</li></ul>
     </section>
 
     <section id="svc-sec" class="panel" aria-labelledby="h-svc" hidden>
-      <div class="panel-h"><h2 id="h-svc">Museen &amp; Kinos</h2><span class="count" id="svc-count"></span></div>
-      <div class="svc-tabs" id="svc-tabs" role="group" aria-label="Ansicht wählen"></div>
+      <div class="panel-h"><h2 id="h-svc">Museen, Kinos &amp; Kirchen</h2><span class="count" id="svc-count"></span></div>
+      <div class="svc-tabs" id="svc-tabs" role="group" data-i18n-aria="view_aria" aria-label="Ansicht wählen"></div>
       <div id="svc-body"></div>
     </section>
   </div>
 
   <aside class="col">
     <section id="adv-sec" class="panel advent" aria-labelledby="h-adv" hidden>
-      <div class="panel-h"><h2 id="h-adv">Advent &amp; Weihnachten</h2><span class="count" id="adv-count"></span></div>
-      <div class="adv-tabs" id="adv-tabs" role="group" aria-label="Ansicht wählen"></div>
+      <div class="panel-h"><h2 id="h-adv" data-i18n="adv_title">Advent &amp; Weihnachten</h2><span class="count" id="adv-count"></span></div>
+      <div class="adv-tabs" id="adv-tabs" role="group" data-i18n-aria="view_aria" aria-label="Ansicht wählen"></div>
       <ul class="list" id="adv-list"></ul>
     </section>
 
     <section class="panel" aria-labelledby="h-run">
-      <div class="panel-h"><h2 id="h-run">Läuft gerade</h2><span class="count" id="run-count"></span></div>
+      <div class="panel-h"><h2 id="h-run" data-i18n="running">Läuft gerade</h2><span class="count" id="run-count"></span></div>
       <ul class="list" id="running"></ul>
     </section>
 
     <section class="panel preview" aria-labelledby="h-prev">
-      <div class="panel-h"><h2 id="h-prev">Demnächst</h2></div>
+      <div class="panel-h"><h2 id="h-prev" data-i18n="preview">Demnächst</h2></div>
       <ul class="list" id="preview"></ul>
     </section>
 
     <section class="panel" aria-labelledby="h-links">
-      <div class="panel-h"><h2 id="h-links">Live nachschauen</h2></div>
+      <div class="panel-h"><h2 id="h-links" data-i18n="links">Live nachschauen</h2></div>
       <div class="links">
-        <a id="zurinet" href="https://zuri.net/de/zurich/agenda/16-11-2026" title="zuri.net, alle Events von heute">Agenda des Tages</a>
-        <a href="https://www.opernhaus.ch/en/spielplan/calendar/" title="Spielplan und Tickets">Opernhaus</a>
-        <a href="https://www.tonhalle-orchester.ch/en/concerts/kalender/" title="Konzertkalender">Tonhalle</a>
-        <a href="https://hallenstadion.ch" title="Konzerte und Shows">Hallenstadion</a>
-        <a href="https://www.sihf.ch/de/game-center/team/spielplan/1-1-101139" title="Spielplan National League">ZSC Lions</a>
-        <a href="https://www.srf.ch/meteo" title="Wetter Zürich">SRF Meteo</a>
-        <a href="https://www.zuerich.com/de/besuchen/oeffnungszeiten-festtage" title="Zürich Tourismus">Öffnungszeiten Festtage</a>
-        <a href="https://www.localcities.ch/de/veranstaltungen/zuerich/609" title="Veranstaltungen Stadt Zürich">Localcities</a>
+        <a id="zurinet" href="https://zuri.net/de/zurich/agenda/16-11-2026" data-i18n="l_agenda" data-i18n-title="l_agenda_t" title="zuri.net, alle Events von heute">Agenda des Tages</a>
+        <a href="https://www.opernhaus.ch/en/spielplan/calendar/" data-i18n="l_opera" data-i18n-title="l_opera_t" title="Spielplan und Tickets">Opernhaus</a>
+        <a href="https://www.tonhalle-orchester.ch/en/concerts/kalender/" data-i18n="l_tonhalle" data-i18n-title="l_tonhalle_t" title="Konzertkalender">Tonhalle</a>
+        <a href="https://hallenstadion.ch" data-i18n="l_hallen" data-i18n-title="l_hallen_t" title="Konzerte und Shows">Hallenstadion</a>
+        <a href="https://www.sihf.ch/de/game-center/team/spielplan/1-1-101139" data-i18n="l_zsc" data-i18n-title="l_zsc_t" title="Spielplan National League">ZSC Lions</a>
+        <a href="https://www.srf.ch/meteo" data-i18n="l_meteo" data-i18n-title="l_meteo_t" title="Wetter Zürich">SRF Meteo</a>
+        <a href="https://www.zuerich.com/de/besuchen/oeffnungszeiten-festtage" data-i18n="l_hol" data-i18n-title="l_hol_t" title="Zürich Tourismus">Öffnungszeiten Festtage</a>
+        <a href="https://www.localcities.ch/de/veranstaltungen/zuerich/609" data-i18n="l_local" data-i18n-title="l_local_t" title="Veranstaltungen Stadt Zürich">Localcities</a>
       </div>
     </section>
 
     <footer>
       <div id="updated"></div>
-      <div>Aktualisiert sich jeden Morgen gegen 5:35 Uhr automatisch. Angaben ohne Gewähr, vor einer Buchung beim Veranstalter prüfen.</div>
+      <div data-i18n="footer">Aktualisiert sich jeden Morgen gegen 5:35 Uhr automatisch. Angaben ohne Gewähr, vor einer Buchung beim Veranstalter prüfen.</div>
     </footer>
   </aside>
 </main>
@@ -298,13 +322,132 @@ footer { font-size: 12.5px; color: var(--muted); display: grid; gap: 2px; paddin
 (function () {
   "use strict";
   var TZ = "Europe/Zurich";
-  var state = { data: null, day: null, cat: "Alle", adv: "markets", svc: "museums" };
+  var LS_KEY = "zuerich-heute-lang";
+  var state = { data: null, churches: null, error: false, day: null, cat: "Alle", adv: "markets", svc: "museums", lang: "de" };
+
+  // Interface texts. Content comes from data.json and churches.json: a field "x_en" is shown in English mode, otherwise the German field "x".
+  var I18N = {
+    de: {
+      title: "Zürich heute",
+      days_aria: "Tag wählen", desk: "Für den Desk", filter_aria: "Nach Kategorie filtern", view_aria: "Ansicht wählen",
+      loading_prog: "Programm wird geladen", loading_weather: "Wetter wird geladen.", loading: "Wird geladen.",
+      programme: "Programm", adv_title: "Advent & Weihnachten", running: "Läuft gerade", preview: "Demnächst", links: "Live nachschauen",
+      svc_title2: "Museen & Kinos", svc_title3: "Museen, Kinos & Kirchen",
+      l_agenda: "Agenda des Tages", l_agenda_t: "zuri.net, alle Events von heute",
+      l_opera: "Opernhaus", l_opera_t: "Spielplan und Tickets",
+      l_tonhalle: "Tonhalle", l_tonhalle_t: "Konzertkalender",
+      l_hallen: "Hallenstadion", l_hallen_t: "Konzerte und Shows",
+      l_zsc: "ZSC Lions", l_zsc_t: "Spielplan National League",
+      l_meteo: "SRF Meteo", l_meteo_t: "Wetter Zürich",
+      l_hol: "Öffnungszeiten Festtage", l_hol_t: "Zürich Tourismus",
+      l_local: "Localcities", l_local_t: "Veranstaltungen Stadt Zürich",
+      footer: "Aktualisiert sich jeden Morgen gegen 5:35 Uhr automatisch. Angaben ohne Gewähr, vor einer Buchung beim Veranstalter prüfen.",
+      fresh: "Aktuell", stale: "Nicht aktuell", last_update: "Letzte Aktualisierung: {0} Uhr.",
+      today: "Heute", today_prefix: "Heute, ", preview_prefix: "Vorschau: ",
+      no_weather: "Prognose folgt bei einer der nächsten Aktualisierungen. ", open_meteo: "SRF Meteo öffnen",
+      rain: "Regen", wind: "Wind", sunset: "Sonnenuntergang", source: "Quelle",
+      warn: "Achtung", info: "Info", all: "Alle", entries: "{0} Einträge",
+      no_events: "Für diesen Tag sind noch keine Einträge erfasst. Die Agenda von zuri.net zeigt alles Weitere.",
+      until: "bis {0}", tip: "Tipp",
+      adv_markets: "Märkte & Lichter", adv_dates: "Termine", adv_holidays: "Festtage",
+      xmas_n: "noch {0} Tage bis Heiligabend", xmas_1: "morgen ist Heiligabend", xmas_0: "heute ist Heiligabend",
+      covered: "Überdacht",
+      museums: "Museen", cinemas: "Kinos", churches: "Kirchen",
+      open_n: "{0} von {1} offen", hours_on: "Öffnungszeiten am ", follows_day: ". Wechselt mit der Tagesauswahl oben.",
+      open_x: "Offen {0}", closed: "Geschlossen", hours_web: "Zeiten auf der Website", special: "Sonderzeiten",
+      films_n: "{0} Filme", films_on: "Englische Originalversionen am ", full_prog: "Ganzes Programm",
+      films_next: "Die Filmauswahl wird bei der nächsten Aktualisierung am Morgen erneuert.", cinemas_city: "Kinos in der Stadt",
+      nothing: "Noch nichts erfasst.",
+      err_title: "Programm konnte nicht geladen werden",
+      err_msg: "Die Daten sind gerade nicht erreichbar. Seite neu laden oder die Live-Links verwenden.",
+      err_weather: "Keine Daten. Bitte die Live-Links nutzen.",
+      churches_n: "{0} Kirchen", masses_on: "Gottesdienste am ", next_en: "Nächste Messe auf Englisch: ",
+      no_en: "In den nächsten zwei Wochen ist keine Messe auf Englisch erfasst.", clock: "{0} Uhr",
+      mass_en: "Messe auf Englisch", special_prog: "Sonderprogramm", mass: "Messe",
+      more_unknown: "Weitere Gottesdienste an diesem Tag noch nicht erfasst, beim Pfarramt prüfen.",
+      holiday_unknown: "Festtagszeiten noch nicht erfasst, beim Pfarramt prüfen.",
+      no_mass: "An diesem Tag keine Messe erfasst."
+    },
+    en: {
+      title: "Zurich Today",
+      days_aria: "Choose a day", desk: "For the desk", filter_aria: "Filter by category", view_aria: "Choose a view",
+      loading_prog: "Loading programme", loading_weather: "Loading weather.", loading: "Loading.",
+      programme: "Programme", adv_title: "Advent & Christmas", running: "On now", preview: "Coming up", links: "Check live",
+      svc_title2: "Museums & Cinemas", svc_title3: "Museums, Cinemas & Churches",
+      l_agenda: "Today's listings", l_agenda_t: "zuri.net, all events today",
+      l_opera: "Opera House", l_opera_t: "Schedule and tickets",
+      l_tonhalle: "Tonhalle", l_tonhalle_t: "Concert calendar",
+      l_hallen: "Hallenstadion", l_hallen_t: "Concerts and shows",
+      l_zsc: "ZSC Lions", l_zsc_t: "National League fixtures",
+      l_meteo: "SRF Meteo", l_meteo_t: "Zurich weather",
+      l_hol: "Holiday opening hours", l_hol_t: "Zurich Tourism",
+      l_local: "Localcities", l_local_t: "Events in the city of Zurich",
+      footer: "Updates automatically every morning at around 5:35. Information without guarantee; please check with the organiser before booking.",
+      fresh: "Up to date", stale: "Not up to date", last_update: "Last updated: {0}.",
+      today: "Today", today_prefix: "Today, ", preview_prefix: "Preview: ",
+      no_weather: "Forecast will follow with one of the next updates. ", open_meteo: "Open SRF Meteo",
+      rain: "Rain", wind: "Wind", sunset: "Sunset", source: "Source",
+      warn: "Alert", info: "Info", all: "All", entries: "{0} entries",
+      no_events: "No entries recorded for this day yet. The zuri.net listings show everything else.",
+      until: "until {0}", tip: "Tip",
+      adv_markets: "Markets & lights", adv_dates: "Dates", adv_holidays: "Holidays",
+      xmas_n: "{0} days to Christmas Eve", xmas_1: "Christmas Eve is tomorrow", xmas_0: "Today is Christmas Eve",
+      covered: "Covered",
+      museums: "Museums", cinemas: "Cinemas", churches: "Churches",
+      open_n: "{0} of {1} open", hours_on: "Opening hours on ", follows_day: ". Changes with the day selected above.",
+      open_x: "Open {0}", closed: "Closed", hours_web: "Hours on website", special: "Special hours",
+      films_n: "{0} films", films_on: "Original English versions on ", full_prog: "Full programme",
+      films_next: "The film selection is renewed with the next morning update.", cinemas_city: "Cinemas in the city",
+      nothing: "Nothing recorded yet.",
+      err_title: "The programme could not be loaded",
+      err_msg: "The data is not available right now. Reload the page or use the live links.",
+      err_weather: "No data. Please use the live links.",
+      churches_n: "{0} churches", masses_on: "Services on ", next_en: "Next Mass in English: ",
+      no_en: "No Mass in English recorded for the next two weeks.", clock: "{0}",
+      mass_en: "Mass in English", special_prog: "Special schedule", mass: "Mass",
+      more_unknown: "Other services on this day not yet recorded; please check with the parish.",
+      holiday_unknown: "Holiday service times not yet recorded; please check with the parish.",
+      no_mass: "No Mass recorded for this day."
+    }
+  };
+  var CAT_EN = { "Klassik & Oper": "Classical & Opera", "Konzert": "Concert", "Show & Bühne": "Shows & Stage", "Kulinarik": "Food & Drink", "Sport": "Sport", "Familie": "Family", "Advent": "Advent", "Kultur": "Culture", "Business": "Business" };
+  var WORD_EN = { "ganztags": "all day", "abends": "evening", "nachmittags": "afternoon", "vormittags": "morning", "morgens": "morning", "mittags": "midday", "tagsüber": "daytime", "nachts": "night", "laufend": "ongoing" };
+  var LANG_NAMES = {
+    de: { en: "Englisch", pt: "Portugiesisch", ko: "Koreanisch", es: "Spanisch", it: "Italienisch", fr: "Französisch", pl: "Polnisch", hr: "Kroatisch" },
+    en: { en: "English", pt: "Portuguese", ko: "Korean", es: "Spanish", it: "Italian", fr: "French", pl: "Polish", hr: "Croatian" }
+  };
+
+  try { var saved = window.localStorage.getItem(LS_KEY); if (saved === "de" || saved === "en") state.lang = saved; } catch (e) { /* storage unavailable */ }
+
+  function t(key) {
+    var s = I18N[state.lang][key];
+    if (s == null) s = I18N.de[key];
+    if (s == null) s = key;
+    for (var i = 1; i < arguments.length; i++) s = s.split("{" + (i - 1) + "}").join(String(arguments[i]));
+    return s;
+  }
+  function tx(o, k) {
+    if (!o) return "";
+    if (state.lang === "en" && o[k + "_en"]) return o[k + "_en"];
+    return o[k] == null ? "" : o[k];
+  }
+  function catLabel(c) { return state.lang === "en" ? (CAT_EN[c] || c) : c; }
+  function timeWord(w) { return state.lang === "en" ? (WORD_EN[w] || w) : w; }
+  function langName(code) { return (LANG_NAMES[state.lang] || LANG_NAMES.de)[code] || code; }
+  function locale() { return state.lang === "en" ? "en-GB" : "de-CH"; }
 
   function todayISO() {
     return new Intl.DateTimeFormat("en-CA", { timeZone: TZ, year: "numeric", month: "2-digit", day: "2-digit" }).format(new Date());
   }
+  function nowHM() {
+    var p = new Intl.DateTimeFormat("en-GB", { timeZone: TZ, hour: "2-digit", minute: "2-digit", hourCycle: "h23" }).formatToParts(new Date());
+    var h = "00", m = "00";
+    p.forEach(function (x) { if (x.type === "hour") h = x.value; if (x.type === "minute") m = x.value; });
+    return h + ":" + m;
+  }
   function asDate(iso) { var p = iso.split("-"); return new Date(Date.UTC(+p[0], +p[1] - 1, +p[2], 12)); }
-  function fmt(iso, opts) { return new Intl.DateTimeFormat("de-CH", Object.assign({ timeZone: "UTC" }, opts)).format(asDate(iso)); }
+  function addDays(iso, n) { return new Date(asDate(iso).getTime() + n * 864e5).toISOString().slice(0, 10); }
+  function fmt(iso, opts) { return new Intl.DateTimeFormat(locale(), Object.assign({ timeZone: "UTC" }, opts)).format(asDate(iso)); }
   function el(tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
   function link(text, url) {
     if (!url) return document.createTextNode(text);
@@ -313,7 +456,8 @@ footer { font-size: 12.5px; color: var(--muted); display: grid; gap: 2px; paddin
   function wd(iso) { return fmt(iso, { weekday: "short" }).replace(".", ""); }
   function dm(iso) { return fmt(iso, { day: "2-digit", month: "2-digit" }); }
   function shortDate(iso) { return wd(iso) + " " + dm(iso); }
-  function title(text, url) { var t = el("span", "ttl"); t.appendChild(link(text, url)); return t; }
+  function isClock(s) { return /^\d{1,2}:\d{2}$/.test(s || ""); }
+  function title(text, url) { var tt = el("span", "ttl"); tt.appendChild(link(text, url)); return tt; }
   function sub(venue, note) {
     var s = el("div", "sub");
     if (venue) s.appendChild(document.createTextNode(venue));
@@ -321,10 +465,25 @@ footer { font-size: 12.5px; color: var(--muted); display: grid; gap: 2px; paddin
     if (note) s.appendChild(el("span", "nt", note));
     return s;
   }
+  function each(sel, fn) { Array.prototype.forEach.call(document.querySelectorAll(sel), fn); }
 
   // Live link to today's agenda on zuri.net works even when the data is old.
-  var t = todayISO().split("-");
-  document.getElementById("zurinet").href = "https://zuri.net/de/zurich/agenda/" + t[2] + "-" + t[1] + "-" + t[0];
+  var tp = todayISO().split("-");
+  document.getElementById("zurinet").href = "https://zuri.net/de/zurich/agenda/" + tp[2] + "-" + tp[1] + "-" + tp[0];
+
+  function applyStatic() {
+    document.documentElement.lang = state.lang === "en" ? "en" : "de-CH";
+    document.title = t("title");
+    each("[data-i18n]", function (n) { n.textContent = t(n.getAttribute("data-i18n")); });
+    each("[data-i18n-title]", function (n) { n.title = t(n.getAttribute("data-i18n-title")); });
+    each("[data-i18n-aria]", function (n) { n.setAttribute("aria-label", t(n.getAttribute("data-i18n-aria"))); });
+    each(".lang button", function (b) { b.setAttribute("aria-pressed", String(b.getAttribute("data-lang") === state.lang)); });
+    if (!state.data && !state.error) {
+      document.getElementById("dateline").textContent = t("loading_prog");
+      document.getElementById("weather").textContent = t("loading_weather");
+      var ld = document.getElementById("events-loading"); if (ld) ld.textContent = t("loading");
+    }
+  }
 
   function pickDefaultDay(days) {
     var today = todayISO();
@@ -338,12 +497,13 @@ footer { font-size: 12.5px; color: var(--muted); display: grid; gap: 2px; paddin
     st.innerHTML = "";
     var upd = new Date(d.updated);
     var ageH = (Date.now() - upd.getTime()) / 36e5;
-    st.appendChild(el("span", "pill" + (ageH > 30 ? " stale" : ""), ageH > 30 ? "Nicht aktuell" : "Aktuell"));
-    var when = new Intl.DateTimeFormat("de-CH", { timeZone: TZ, weekday: "short", day: "2-digit", month: "2-digit", hour: "2-digit", minute: "2-digit" }).format(upd);
-    var p2 = new Intl.DateTimeFormat("de-CH", { timeZone: TZ, day: "2-digit", month: "2-digit", hour: "2-digit", minute: "2-digit", hour12: false }).formatToParts(upd);
+    st.appendChild(el("span", "pill" + (ageH > 30 ? " stale" : ""), ageH > 30 ? t("stale") : t("fresh")));
+    var p2 = new Intl.DateTimeFormat("de-CH", { timeZone: TZ, day: "2-digit", month: "2-digit", hour: "2-digit", minute: "2-digit", hourCycle: "h23" }).formatToParts(upd);
     var part = function (k) { for (var i = 0; i < p2.length; i++) if (p2[i].type === k) return p2[i].value; return ""; };
-    st.appendChild(el("span", "stand", "Stand " + part("day") + "." + part("month") + ". " + part("hour") + ":" + part("minute")));
-    document.getElementById("updated").textContent = "Letzte Aktualisierung: " + when + " Uhr.";
+    var hm = part("hour") + ":" + part("minute");
+    st.appendChild(el("span", "stand", state.lang === "en" ? ("As of " + part("day") + "/" + part("month") + " " + hm) : ("Stand " + part("day") + "." + part("month") + ". " + hm)));
+    var when = new Intl.DateTimeFormat(locale(), { timeZone: TZ, weekday: "short", day: "2-digit", month: "2-digit", hour: "2-digit", minute: "2-digit", hourCycle: "h23" }).format(upd);
+    document.getElementById("updated").textContent = t("last_update", when);
   }
 
   function renderDays() {
@@ -352,7 +512,7 @@ footer { font-size: 12.5px; color: var(--muted); display: grid; gap: 2px; paddin
     state.data.days.forEach(function (day) {
       var b = el("button", "day"); b.type = "button"; b.id = "day-" + day.date;
       b.setAttribute("aria-pressed", String(day.date === state.day));
-      b.appendChild(el("span", "wd", day.date === today ? "Heute" : wd(day.date)));
+      b.appendChild(el("span", "wd", day.date === today ? t("today") : wd(day.date)));
       b.appendChild(el("span", "dn", dm(day.date)));
       b.addEventListener("click", function () { state.day = day.date; state.cat = "Alle"; renderAll(); });
       nav.appendChild(b);
@@ -368,17 +528,17 @@ footer { font-size: 12.5px; color: var(--muted); display: grid; gap: 2px; paddin
   function renderWeather(day) {
     var w = document.getElementById("weather"); w.innerHTML = "";
     if (!day.weather) {
-      w.appendChild(document.createTextNode("Prognose folgt bei einer der nächsten Aktualisierungen. "));
-      w.appendChild(link("SRF Meteo öffnen", "https://www.srf.ch/meteo"));
+      w.appendChild(document.createTextNode(t("no_weather")));
+      w.appendChild(link(t("open_meteo"), "https://www.srf.ch/meteo"));
       return;
     }
     var x = day.weather;
     w.appendChild(el("span", "t", x.max + "° / " + x.min + "°"));
-    w.appendChild(el("span", "s", x.summary));
-    if (x.rain_mm != null) w.appendChild(el("span", null, "Regen " + String(x.rain_mm).replace(".", ",") + " mm"));
-    if (x.wind_kmh != null) w.appendChild(el("span", null, "Wind " + x.wind_kmh + " km/h"));
-    if (x.sunset) w.appendChild(el("span", null, "Sonnenuntergang " + x.sunset));
-    if (x.source) { var s = el("span"); s.appendChild(link("Quelle", x.source)); w.appendChild(s); }
+    w.appendChild(el("span", "s", tx(x, "summary")));
+    if (x.rain_mm != null) w.appendChild(el("span", null, t("rain") + " " + (state.lang === "en" ? String(x.rain_mm) : String(x.rain_mm).replace(".", ",")) + " mm"));
+    if (x.wind_kmh != null) w.appendChild(el("span", null, t("wind") + " " + x.wind_kmh + " km/h"));
+    if (x.sunset) w.appendChild(el("span", null, t("sunset") + " " + x.sunset));
+    if (x.source) { var s = el("span"); s.appendChild(link(t("source"), x.source)); w.appendChild(s); }
   }
 
   function renderHints(day) {
@@ -388,8 +548,8 @@ footer { font-size: 12.5px; color: var(--muted); display: grid; gap: 2px; paddin
     hints.forEach(function (h) {
       var li = el("li");
       var row = el("div", "hint" + (h.level === "warn" ? " warn" : ""));
-      row.appendChild(el("span", "lv", h.level === "warn" ? "Achtung" : "Info"));
-      row.appendChild(el("span", null, h.text));
+      row.appendChild(el("span", "lv", h.level === "warn" ? t("warn") : t("info")));
+      row.appendChild(el("span", null, tx(h, "text")));
       li.appendChild(row); ul.appendChild(li);
     });
   }
@@ -401,7 +561,7 @@ footer { font-size: 12.5px; color: var(--muted); display: grid; gap: 2px; paddin
     if (cats.length < 3) { box.hidden = true; return; }
     box.hidden = false;
     cats.forEach(function (c, i) {
-      var b = el("button", "filter", c); b.type = "button"; b.id = "filter-" + i;
+      var b = el("button", "filter", c === "Alle" ? t("all") : catLabel(c)); b.type = "button"; b.id = "filter-" + i;
       b.setAttribute("aria-pressed", String(c === state.cat));
       b.addEventListener("click", function () { state.cat = c; renderFilters(day); renderEvents(day); });
       box.appendChild(b);
@@ -412,22 +572,23 @@ footer { font-size: 12.5px; color: var(--muted); display: grid; gap: 2px; paddin
     var ul = document.getElementById("events"); ul.innerHTML = "";
     var all = day.events || [];
     var list = all.filter(function (e) { return state.cat === "Alle" || e.cat === state.cat; });
-    document.getElementById("count").textContent = all.length ? (all.length + " Einträge") : "";
-    if (!list.length) { ul.appendChild(el("li", "empty-list", "Für diesen Tag sind noch keine Einträge erfasst. Die Agenda von zuri.net zeigt alles Weitere.")); return; }
+    document.getElementById("count").textContent = all.length ? t("entries", all.length) : "";
+    if (!list.length) { ul.appendChild(el("li", "empty-list", t("no_events"))); return; }
     list.forEach(function (e) {
       var li = el("li", "ev" + (e.pick ? " pick" : ""));
-      var isClock = /^\d{1,2}:\d{2}$/.test(e.time || "");
-      var tm = el("div", "time" + (isClock ? "" : " word"), e.time || "");
-      if (e.end) tm.appendChild(el("span", "end", "bis " + e.end));
+      var clock = isClock(e.time);
+      var tm = el("div", "time" + (clock ? "" : " word"), clock ? e.time : timeWord(e.time || ""));
+      if (e.end) tm.appendChild(el("span", "end", t("until", e.end)));
       li.appendChild(tm);
       var body = el("div");
       var l1 = el("div", "line1");
-      l1.appendChild(title(e.title, e.url));
-      if (e.pick) l1.appendChild(el("span", "chip tipp", "Tipp"));
-      if (e.cat) l1.appendChild(el("span", "chip cat", e.cat));
+      l1.appendChild(title(tx(e, "title"), e.url));
+      if (e.pick) l1.appendChild(el("span", "chip tipp", t("tip")));
+      if (e.cat) l1.appendChild(el("span", "chip cat", catLabel(e.cat)));
       body.appendChild(l1);
-      if (e.venue || e.note) body.appendChild(sub(e.venue, e.note));
-      if (e.check) body.appendChild(el("span", "chip check", e.check));
+      var venue = tx(e, "venue"), note = tx(e, "note");
+      if (venue || note) body.appendChild(sub(venue, note));
+      if (e.check) body.appendChild(el("span", "chip check", tx(e, "check")));
       li.appendChild(body);
       ul.appendChild(li);
     });
@@ -435,9 +596,9 @@ footer { font-size: 12.5px; color: var(--muted); display: grid; gap: 2px; paddin
 
   // Advent & Weihnachten: items drop out by themselves once their date ("end", "until" or "date") has passed.
   var ADV_VIEWS = [
-    { key: "markets", label: "Märkte & Lichter" },
-    { key: "dates", label: "Termine" },
-    { key: "holidays", label: "Festtage" }
+    { key: "markets", label: "adv_markets" },
+    { key: "dates", label: "adv_dates" },
+    { key: "holidays", label: "adv_holidays" }
   ];
   function advItems(key) {
     var a = state.data.advent || {}, today = todayISO();
@@ -456,12 +617,12 @@ footer { font-size: 12.5px; color: var(--muted); display: grid; gap: 2px; paddin
 
     var today = todayISO(), year = today.slice(0, 4);
     var days = Math.round((asDate(year + "-12-24") - asDate(today)) / 864e5);
-    document.getElementById("adv-count").textContent = days > 1 ? ("noch " + days + " Tage bis Heiligabend") : days === 1 ? "morgen ist Heiligabend" : days === 0 ? "heute ist Heiligabend" : "";
+    document.getElementById("adv-count").textContent = days > 1 ? t("xmas_n", days) : days === 1 ? t("xmas_1") : days === 0 ? t("xmas_0") : "";
 
     var tabs = document.getElementById("adv-tabs"); tabs.innerHTML = "";
     ADV_VIEWS.forEach(function (v) {
       var n = advItems(v.key).length; if (!n) return;
-      var b = el("button", "adv-tab", v.label + " " + n); b.type = "button"; b.id = "adv-tab-" + v.key;
+      var b = el("button", "adv-tab", t(v.label) + " " + n); b.type = "button"; b.id = "adv-tab-" + v.key;
       b.setAttribute("aria-pressed", String(v.key === state.adv));
       b.addEventListener("click", function () { state.adv = v.key; renderAdvent(); });
       tabs.appendChild(b);
@@ -473,15 +634,16 @@ footer { font-size: 12.5px; color: var(--muted); display: grid; gap: 2px; paddin
       if (state.adv === "markets") {
         var m = el("div", "mk");
         var l1 = el("div", "line1");
-        l1.appendChild(title(it.title, it.url));
-        l1.appendChild(el("span", "dt", it.dates));
+        l1.appendChild(title(tx(it, "title"), it.url));
+        l1.appendChild(el("span", "dt", tx(it, "dates")));
         m.appendChild(l1);
-        if (it.venue || it.hours) m.appendChild(sub(it.venue, it.hours));
-        if (it.note) m.appendChild(el("div", "note-s", it.note));
+        var mv = tx(it, "venue"), mh = tx(it, "hours");
+        if (mv || mh) m.appendChild(sub(mv, mh));
+        if (it.note) m.appendChild(el("div", "note-s", tx(it, "note")));
         if (it.covered || it.check) {
           var tg = el("div", "line1");
-          if (it.covered) tg.appendChild(el("span", "chip cover", "Überdacht"));
-          if (it.check) tg.appendChild(el("span", "chip check", it.check));
+          if (it.covered) tg.appendChild(el("span", "chip cover", t("covered")));
+          if (it.check) tg.appendChild(el("span", "chip check", tx(it, "check")));
           m.appendChild(tg);
         }
         li.appendChild(m);
@@ -489,25 +651,26 @@ footer { font-size: 12.5px; color: var(--muted); display: grid; gap: 2px; paddin
         var row = el("div", "row");
         var pd = el("div", "pd");
         if (state.adv === "dates") {
-          pd.appendChild(document.createTextNode(it.until && it.date < today ? "bis " + dm(it.until) : shortDate(it.date)));
-          if (it.time) pd.appendChild(el("small", null, it.time));
+          pd.appendChild(document.createTextNode(it.until && it.date < today ? t("until", dm(it.until)) : shortDate(it.date)));
+          if (it.time) pd.appendChild(el("small", null, isClock(it.time) ? it.time : timeWord(it.time)));
         } else {
           pd.appendChild(document.createTextNode(shortDate(it.date)));
-          if (it.label) pd.appendChild(el("small", null, it.label));
+          if (it.label) pd.appendChild(el("small", null, tx(it, "label")));
         }
         row.appendChild(pd);
         var body = el("div");
         if (state.adv === "dates") {
           var l2 = el("div", "line1");
-          l2.appendChild(title(it.title, it.url));
-          if (it.pick) l2.appendChild(el("span", "chip tipp", "Tipp"));
+          l2.appendChild(title(tx(it, "title"), it.url));
+          if (it.pick) l2.appendChild(el("span", "chip tipp", t("tip")));
           body.appendChild(l2);
-          if (it.venue || it.note) body.appendChild(sub(it.venue, it.note));
-          if (it.check) body.appendChild(el("span", "chip check", it.check));
+          var dv = tx(it, "venue"), dn = tx(it, "note");
+          if (dv || dn) body.appendChild(sub(dv, dn));
+          if (it.check) body.appendChild(el("span", "chip check", tx(it, "check")));
         } else {
-          var tx = el("div", "tx"); tx.appendChild(document.createTextNode(it.text + " "));
-          if (it.url) tx.appendChild(link("Quelle", it.url));
-          body.appendChild(tx);
+          var txt = el("div", "tx"); txt.appendChild(document.createTextNode(tx(it, "text") + " "));
+          if (it.url) txt.appendChild(link(t("source"), it.url));
+          body.appendChild(txt);
         }
         row.appendChild(body);
         li.appendChild(row);
@@ -516,33 +679,124 @@ footer { font-size: 12.5px; color: var(--muted); display: grid; gap: 2px; paddin
     });
   }
 
-  // Museen & Kinos. Museum status is worked out for the selected day: a dated special entry wins over the weekday hours.
+  // Museen, Kinos & Kirchen. Museum hours and church services are worked out for the selected day: a dated special entry wins over the weekday plan.
   var WD_KEYS = ["so", "mo", "di", "mi", "do", "fr", "sa"];
   function hm(s) { var p = s.split(":"); return p[1] === "00" ? String(+p[0]) : (+p[0]) + ":" + p[1]; }
-  function range(r) { var p = r.split("-"); return hm(p[0]) + " bis " + hm(p[1]) + " Uhr"; }
+  function range(r) {
+    var p = r.split("-");
+    return state.lang === "en" ? (p[0] + " to " + p[1]) : (hm(p[0]) + " bis " + hm(p[1]) + " Uhr");
+  }
   function museumStatus(m, iso) {
     if (!m.hours) return { state: "unknown" };
     var special = m.special && Object.prototype.hasOwnProperty.call(m.special, iso);
     var v = special ? m.special[iso] : m.hours[WD_KEYS[asDate(iso).getUTCDay()]];
     if (!v) return { state: "closed", special: special };
-    return { state: "open", text: range(v), late: +v.split("-")[1].split(":")[0] >= 20, special: special };
+    return { state: "open", text: range(v), special: special };
+  }
+
+  function sortMasses(a) { return a.slice().sort(function (x, y) { return x.time < y.time ? -1 : x.time > y.time ? 1 : 0; }); }
+  function churchDay(c, iso) {
+    var hol = (state.churches.holidays || {})[iso];
+    var sp = c.special && c.special[iso];
+    if (sp) return { masses: sortMasses(sp.masses || []), special: true, complete: sp.complete !== false };
+    if (hol) return { masses: [], unknown: true };
+    return { masses: sortMasses((c.masses || {})[WD_KEYS[asDate(iso).getUTCDay()]] || []) };
+  }
+  function nextEnglish(fromIso) {
+    var today = todayISO(), now = nowHM();
+    for (var d = 0; d < 14; d++) {
+      var iso = addDays(fromIso, d), best = null;
+      if (iso < today) continue;
+      state.churches.items.forEach(function (c) {
+        churchDay(c, iso).masses.forEach(function (m) {
+          if (m.lang !== "en") return;
+          if (iso === today && m.time <= now) return;
+          if (!best || m.time < best.m.time) best = { c: c, m: m };
+        });
+      });
+      if (best) return { iso: iso, c: best.c, m: best.m };
+    }
+    return null;
+  }
+
+  function renderChurches(body, cnt) {
+    var ch = state.churches, iso = state.day || todayISO();
+    var rows = ch.items.map(function (c, i) {
+      var d = churchDay(c, iso);
+      return { c: c, d: d, i: i, en: d.masses.some(function (m) { return m.lang === "en"; }) };
+    });
+    var rank = function (r) { return r.en ? 0 : r.d.masses.length ? 1 : 2; };
+    rows.sort(function (a, b) { return rank(a) - rank(b) || a.i - b.i; });
+    cnt.textContent = t("churches_n", rows.length);
+
+    var cap = el("div", "svc-cap");
+    cap.appendChild(document.createTextNode(t("masses_on")));
+    cap.appendChild(el("b", null, fmt(iso, { weekday: "long", day: "numeric", month: "long" })));
+    var hol = (ch.holidays || {})[iso];
+    if (hol) cap.appendChild(document.createTextNode(" (" + (hol[state.lang] || hol.de) + ")"));
+    cap.appendChild(document.createTextNode(t("follows_day") + " " + tx(ch, "note")));
+    body.appendChild(cap);
+
+    var nx = nextEnglish(iso), box = el("div", "next-en");
+    if (nx) {
+      box.appendChild(document.createTextNode(t("next_en")));
+      box.appendChild(el("b", null, shortDate(nx.iso) + ", " + t("clock", nx.m.time) + ", " + tx(nx.c, "name")));
+    } else {
+      box.appendChild(document.createTextNode(t("no_en")));
+    }
+    if (tx(ch, "english")) box.appendChild(el("span", "sm", tx(ch, "english")));
+    body.appendChild(box);
+
+    var ul = el("ul", "list");
+    rows.forEach(function (r) {
+      var c = r.c, d = r.d, li = el("li"), b = el("div", "mu");
+      var l1 = el("div", "line1");
+      l1.appendChild(title(tx(c, "name"), c.url));
+      if (r.en) l1.appendChild(el("span", "chip tipp", t("mass_en")));
+      if (d.special) l1.appendChild(el("span", "chip spec", t("special_prog")));
+      b.appendChild(l1);
+      var ad = tx(c, "address"), ar = tx(c, "area");
+      if (ad || ar) b.appendChild(sub(ad, ar));
+      if (d.masses.length) {
+        var ms = el("div", "masses");
+        d.masses.forEach(function (m) {
+          var row = el("div", "mass" + (m.lang === "en" ? " en" : ""));
+          row.appendChild(el("span", "tm", m.time));
+          var lb = el("span", "lb", tx(m, "label") || t("mass"));
+          if (m.lang && m.lang !== "de" && m.lang !== "en") lb.appendChild(el("span", "chip cat", langName(m.lang)));
+          row.appendChild(lb);
+          ms.appendChild(row);
+        });
+        b.appendChild(ms);
+        if (d.special && !d.complete) b.appendChild(el("div", "note-s", t("more_unknown")));
+      } else {
+        b.appendChild(el("div", "note-s", d.unknown ? t("holiday_unknown") : t("no_mass")));
+      }
+      if (c.note) b.appendChild(el("div", "note-s", tx(c, "note")));
+      if (c.check) b.appendChild(el("span", "chip check", tx(c, "check")));
+      li.appendChild(b); ul.appendChild(li);
+    });
+    body.appendChild(ul);
   }
 
   function renderService() {
     var d = state.data, sec = document.getElementById("svc-sec");
     var museums = d.museums || [], cinemas = d.cinemas || [], films = d.films || null;
+    var hasChurches = !!(state.churches && (state.churches.items || []).length);
     var today = todayISO();
     var filmsFresh = films && films.date >= today && (films.items || []).length;
     var views = [];
-    if (museums.length) views.push({ key: "museums", label: "Museen" });
-    if (cinemas.length || filmsFresh) views.push({ key: "cinemas", label: "Kinos" });
+    if (museums.length) views.push({ key: "museums", label: "museums" });
+    if (cinemas.length || filmsFresh) views.push({ key: "cinemas", label: "cinemas" });
+    if (hasChurches) views.push({ key: "churches", label: "churches" });
     sec.hidden = !views.length;
     if (!views.length) return;
+    document.getElementById("h-svc").textContent = hasChurches ? t("svc_title3") : t("svc_title2");
     if (!views.some(function (v) { return v.key === state.svc; })) state.svc = views[0].key;
 
     var tabs = document.getElementById("svc-tabs"); tabs.innerHTML = "";
     views.forEach(function (v) {
-      var b = el("button", "svc-tab", v.label); b.type = "button"; b.id = "svc-tab-" + v.key;
+      var b = el("button", "svc-tab", t(v.label)); b.type = "button"; b.id = "svc-tab-" + v.key;
       b.setAttribute("aria-pressed", String(v.key === state.svc));
       b.addEventListener("click", function () { state.svc = v.key; renderService(); });
       tabs.appendChild(b);
@@ -550,72 +804,75 @@ footer { font-size: 12.5px; color: var(--muted); display: grid; gap: 2px; paddin
 
     var body = document.getElementById("svc-body"); body.innerHTML = "";
     var cnt = document.getElementById("svc-count");
+    if (state.svc === "churches") { renderChurches(body, cnt); return; }
     if (state.svc === "museums") {
       var iso = state.day || today;
       var rows = museums.map(function (m) { return { m: m, s: museumStatus(m, iso) }; });
       var rank = { open: 0, unknown: 1, closed: 2 };
       rows.sort(function (a, b) { return rank[a.s.state] - rank[b.s.state]; });
       var openN = rows.filter(function (r) { return r.s.state === "open"; }).length;
-      cnt.textContent = openN + " von " + rows.length + " offen";
+      cnt.textContent = t("open_n", openN, rows.length);
       var cap = el("div", "svc-cap");
-      cap.appendChild(document.createTextNode("Öffnungszeiten am "));
+      cap.appendChild(document.createTextNode(t("hours_on")));
       cap.appendChild(el("b", null, fmt(iso, { weekday: "long", day: "numeric", month: "long" })));
-      cap.appendChild(document.createTextNode(". Wechselt mit der Tagesauswahl oben."));
+      cap.appendChild(document.createTextNode(t("follows_day")));
       body.appendChild(cap);
       var ul = el("ul", "list");
       rows.forEach(function (r) {
         var m = r.m, s = r.s, li = el("li"), box = el("div", "mu" + (s.state === "closed" ? " closed" : ""));
         var l1 = el("div", "line1");
-        l1.appendChild(title(m.name, m.url));
-        if (s.state === "open") l1.appendChild(el("span", "chip open", "Offen " + s.text));
-        else if (s.state === "closed") l1.appendChild(el("span", "chip shut", "Geschlossen"));
-        else l1.appendChild(el("span", "chip shut", "Zeiten auf der Website"));
-        if (s.special) l1.appendChild(el("span", "chip spec", "Sonderzeiten"));
+        l1.appendChild(title(tx(m, "name"), m.url));
+        if (s.state === "open") l1.appendChild(el("span", "chip open", t("open_x", s.text)));
+        else if (s.state === "closed") l1.appendChild(el("span", "chip shut", t("closed")));
+        else l1.appendChild(el("span", "chip shut", t("hours_web")));
+        if (s.special) l1.appendChild(el("span", "chip spec", t("special")));
         box.appendChild(l1);
-        if (m.address || m.summary) box.appendChild(sub(m.address, m.summary));
-        if (m.note) box.appendChild(el("div", "note-s", m.note));
-        if (m.check) box.appendChild(el("span", "chip check", m.check));
+        var ma = tx(m, "address"), msu = tx(m, "summary");
+        if (ma || msu) box.appendChild(sub(ma, msu));
+        if (m.note) box.appendChild(el("div", "note-s", tx(m, "note")));
+        if (m.check) box.appendChild(el("span", "chip check", tx(m, "check")));
         li.appendChild(box); ul.appendChild(li);
       });
       body.appendChild(ul);
       return;
     }
 
-    cnt.textContent = filmsFresh ? (films.items.length + " Filme") : "";
+    cnt.textContent = filmsFresh ? t("films_n", films.items.length) : "";
     if (filmsFresh) {
       var cap2 = el("div", "svc-cap");
-      cap2.appendChild(document.createTextNode("Englische Originalversionen am "));
+      cap2.appendChild(document.createTextNode(t("films_on")));
       cap2.appendChild(el("b", null, fmt(films.date, { weekday: "long", day: "numeric", month: "long" })));
-      cap2.appendChild(document.createTextNode(". " + (films.note || "") + " "));
-      if (films.source) cap2.appendChild(link("Ganzes Programm", films.source));
+      cap2.appendChild(document.createTextNode(". " + tx(films, "note") + " "));
+      if (films.source) cap2.appendChild(link(t("full_prog"), films.source));
       body.appendChild(cap2);
       var fl = el("ul", "list");
       films.items.forEach(function (f) {
         var li = el("li"), box = el("div", "film");
         var l1 = el("div", "line1");
-        l1.appendChild(title(f.title, f.url || films.source));
+        l1.appendChild(title(tx(f, "title"), f.url || films.source));
         if (f.version) l1.appendChild(el("span", "chip cat", f.version));
-        if (f.pick) l1.appendChild(el("span", "chip tipp", "Tipp"));
+        if (f.pick) l1.appendChild(el("span", "chip tipp", t("tip")));
         box.appendChild(l1);
         var sh = el("div", "shows");
         (f.shows || []).forEach(function (x) {
           var r = el("div", "sh"); r.appendChild(el("span", "cn", x.cinema)); r.appendChild(el("span", "tm", x.times)); sh.appendChild(r);
         });
         box.appendChild(sh);
-        if (f.note) box.appendChild(el("div", "note-s", f.note));
+        if (f.note) box.appendChild(el("div", "note-s", tx(f, "note")));
         li.appendChild(box); fl.appendChild(li);
       });
       body.appendChild(fl);
     } else if (films) {
-      body.appendChild(el("div", "svc-cap", "Die Filmauswahl wird bei der nächsten Aktualisierung am Morgen erneuert."));
+      body.appendChild(el("div", "svc-cap", t("films_next")));
     }
     if (cinemas.length) {
-      body.appendChild(el("div", "sub-h", "Kinos in der Stadt"));
+      body.appendChild(el("div", "sub-h", t("cinemas_city")));
       var cl = el("ul", "list");
       cinemas.forEach(function (c) {
         var li = el("li"), box = el("div", "mu");
-        var l1 = el("div", "line1"); l1.appendChild(title(c.name, c.url)); box.appendChild(l1);
-        if (c.area || c.note) box.appendChild(sub(c.area, c.note));
+        var l1 = el("div", "line1"); l1.appendChild(title(tx(c, "name"), c.url)); box.appendChild(l1);
+        var ca = tx(c, "area"), cn = tx(c, "note");
+        if (ca || cn) box.appendChild(sub(ca, cn));
         li.appendChild(box); cl.appendChild(li);
       });
       body.appendChild(cl);
@@ -626,14 +883,15 @@ footer { font-size: 12.5px; color: var(--muted); display: grid; gap: 2px; paddin
     var ul = document.getElementById("running"); ul.innerHTML = "";
     var items = state.data.running || [];
     document.getElementById("run-count").textContent = items.length ? String(items.length) : "";
-    if (!items.length) { ul.appendChild(el("li", "empty-list", "Noch nichts erfasst.")); return; }
+    if (!items.length) { ul.appendChild(el("li", "empty-list", t("nothing"))); return; }
     items.forEach(function (r) {
       var li = el("li"), c = el("div", "run");
-      c.appendChild(el("div", "dt-s", r.dates));
+      c.appendChild(el("div", "dt-s", tx(r, "dates")));
       var l1 = el("div", "line1");
-      l1.appendChild(title(r.title, r.url));
+      l1.appendChild(title(tx(r, "title"), r.url));
       c.appendChild(l1);
-      if (r.venue || r.note) c.appendChild(sub(r.venue, r.note));
+      var rv = tx(r, "venue"), rn = tx(r, "note");
+      if (rv || rn) c.appendChild(sub(rv, rn));
       li.appendChild(c); ul.appendChild(li);
     });
   }
@@ -641,13 +899,14 @@ footer { font-size: 12.5px; color: var(--muted); display: grid; gap: 2px; paddin
   function renderPreview() {
     var ul = document.getElementById("preview"); ul.innerHTML = "";
     var items = state.data.preview || [];
-    if (!items.length) { ul.appendChild(el("li", "empty-list", "Noch nichts erfasst.")); return; }
+    if (!items.length) { ul.appendChild(el("li", "empty-list", t("nothing"))); return; }
     items.forEach(function (p) {
       var li = el("li"), row = el("div", "row");
       row.appendChild(el("div", "pd", shortDate(p.date)));
       var b = el("div");
-      b.appendChild(title(p.title, p.url));
-      if (p.venue) b.appendChild(sub(p.venue, null));
+      b.appendChild(title(tx(p, "title"), p.url));
+      var pv = tx(p, "venue");
+      if (pv) b.appendChild(sub(pv, null));
       row.appendChild(b); li.appendChild(row); ul.appendChild(li);
     });
   }
@@ -658,25 +917,48 @@ footer { font-size: 12.5px; color: var(--muted); display: grid; gap: 2px; paddin
     if (!day) return;
     var label = fmt(day.date, { weekday: "long", day: "numeric", month: "long", year: "numeric" });
     var isToday = day.date === todayISO();
-    document.getElementById("dateline").textContent = (isToday ? "Heute, " : "Vorschau: ") + label;
+    document.getElementById("dateline").textContent = (isToday ? t("today_prefix") : t("preview_prefix")) + label;
     renderWeather(day); renderHints(day); renderFilters(day); renderEvents(day); renderService();
   }
 
-  function showError(msg) {
-    document.getElementById("dateline").textContent = "Programm konnte nicht geladen werden";
-    var ul = document.getElementById("events"); ul.innerHTML = "";
-    var li = el("li", "empty-list"); li.appendChild(el("div", "error", msg)); ul.appendChild(li);
-    document.getElementById("weather").textContent = "Keine Daten. Bitte die Live-Links nutzen.";
+  function renderEverything() {
+    applyStatic();
+    if (state.error) { showError(); return; }
+    if (!state.data) return;
+    renderStatus(); renderAll(); renderAdvent(); renderRunning(); renderPreview();
   }
 
-  fetch("data.json", { cache: "no-store" })
-    .then(function (r) { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
-    .then(function (d) {
-      state.data = d;
-      state.day = pickDefaultDay(d.days || []);
-      renderStatus(); renderAll(); renderAdvent(); renderRunning(); renderPreview();
+  function showError() {
+    state.error = true;
+    document.getElementById("dateline").textContent = t("err_title");
+    var ul = document.getElementById("events"); ul.innerHTML = "";
+    var li = el("li", "empty-list"); li.appendChild(el("div", "error", t("err_msg"))); ul.appendChild(li);
+    document.getElementById("weather").textContent = t("err_weather");
+  }
+
+  each(".lang button", function (b) {
+    b.addEventListener("click", function () {
+      var l = b.getAttribute("data-lang");
+      if (l === state.lang) return;
+      state.lang = l;
+      try { window.localStorage.setItem(LS_KEY, l); } catch (e) { /* storage unavailable */ }
+      renderEverything();
+    });
+  });
+
+  applyStatic();
+
+  function getJSON(url) {
+    return fetch(url, { cache: "no-store" }).then(function (r) { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); });
+  }
+  Promise.all([getJSON("data.json"), getJSON("churches.json").catch(function () { return null; })])
+    .then(function (res) {
+      state.data = res[0];
+      state.churches = res[1];
+      state.day = pickDefaultDay(state.data.days || []);
+      renderEverything();
     })
-    .catch(function () { showError("Die Daten sind gerade nicht erreichbar. Seite neu laden oder die Live-Links verwenden."); });
+    .catch(function () { showError(); });
 })();
 </script>
 </body>
