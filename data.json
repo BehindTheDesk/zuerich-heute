@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-12T05:44:49+01:00",
+ "updated": "2026-12-12T13:47:15+01:00",
  "days": [
   {
    "date": "2026-12-12",
@@ -16,53 +16,41 @@
    "hints": [
     {
      "level": "warn",
-     "text": "Grosser Samstag: Zürcher Derby FCZ gegen GC im Letzigrund (18 Uhr), Schweiz gegen Tschechien in der Swiss Life Arena (18 Uhr, vorher 14 Uhr Finnland gegen Schweden, Türöffnung 12:45) und Bonez MC & RAF Camora im Hallenstadion. Taxis früh vorbestellen. Wetter bedeckt und trocken bei minus 2 bis 4 °C.",
-     "text_en": "Big Saturday: Zurich derby FCZ vs GC at the Letzigrund (18:00), Switzerland vs Czechia at the Swiss Life Arena (18:00, Finland vs Sweden at 14:00 before, doors 12:45) and Bonez MC & RAF Camora at the Hallenstadion. Book taxis early. Overcast and dry at minus 2 to 4 °C."
+     "text": "Grosser Samstagabend: Zürcher Derby FCZ gegen GC im Letzigrund (18 Uhr), Schweiz gegen Tschechien in der Swiss Life Arena (18 Uhr) und Bonez MC & RAF Camora im Hallenstadion (Türöffnung 18 Uhr, Beginn 20 Uhr, Ende ca. 22:45). Taxis früh vorbestellen, besonders Richtung Oerlikon und Altstetten.",
+     "text_en": "Busy Saturday evening: Zurich derby FCZ vs GC at the Letzigrund (18:00), Switzerland vs Czechia at the Swiss Life Arena (18:00) and Bonez MC & RAF Camora at the Hallenstadion (doors 18:00, start 20:00, ends approx. 22:45). Pre-book taxis early, especially towards Oerlikon and Altstetten."
     },
     {
      "level": "info",
-     "text": "Kultur am Abend: Rossini in der Tonhalle (18:30), Das Rheingold im Opernhaus (19 Uhr), Believe in Christmas im Neumünster (19 Uhr) und Premiere Die Leiden des jungen Werther im Pfauen (20 Uhr, laut Spielplan wenige Karten). Führungen im Opernhaus heute laut Spielplan ausverkauft.",
-     "text_en": "Culture in the evening: Rossini at the Tonhalle (18:30), Das Rheingold at the Opera House (19:00), Believe in Christmas at the Neumünster (19:00) and the premiere of Die Leiden des jungen Werther at the Pfauen (20:00, few tickets left according to the schedule). Opera House guided tours today are sold out according to the schedule."
+     "text": "Kultur am Abend: Rossini in der Tonhalle (18:30), Das Rheingold im Opernhaus (19 Uhr, laut Spielplan Karten erhältlich), Believe in Christmas mit Chris de Burgh im Neumünster (19 Uhr) und Premiere Die Leiden des jungen Werther im Pfauen (20 Uhr, laut Spielplan wenige Karten). Bedeckt und trocken bei minus 2 bis 4 °C.",
+     "text_en": "Culture tonight: Rossini at the Tonhalle (18:30), Das Rheingold at the Opera House (19:00, tickets available according to the schedule), Believe in Christmas with Chris de Burgh at the Neumünster (19:00) and the premiere of Die Leiden des jungen Werther at the Pfauen (20:00, few tickets left according to the schedule). Overcast and dry at minus 2 to 4 °C."
     },
     {
      "level": "info",
-     "text": "Morgen Fahrplanwechsel (Haltestelle Bahnhofquai/HB wieder offen) und Silvesterlauf mit Tramsperre am Limmatquai. Morgen kein Sonntagsverkauf, der nächste ist am 20.12. (11 bis 18 Uhr).",
-     "text_en": "Tomorrow: timetable change (Bahnhofquai/HB stop reopens) and the Silvesterlauf with trams suspended on the Limmatquai. No Sunday shopping tomorrow, the next one is on 20 Dec (11:00 to 18:00)."
+     "text": "Morgen Fahrplanwechsel (Haltestelle Bahnhofquai/HB wieder in Betrieb) und Silvesterlauf mit Tramsperre am Limmatquai. Morgen kein Sonntagsverkauf, der nächste ist am 20.12. (11 bis 18 Uhr).",
+     "text_en": "Tomorrow: timetable change (Bahnhofquai/HB tram stop back in service) and the Silvesterlauf with Limmatquai closed to trams. No Sunday shopping tomorrow; the next one is on 20 Dec (11:00 to 18:00)."
     }
    ],
    "events": [
-    {
-     "time": "11:00",
-     "end": "12:30",
-     "title": "Einfach Zürich: Zürcher Sportgeschichte (Führung auf Englisch)",
-     "title_en": "Simply Zurich: Zurich sports history (guided tour in English)",
-     "venue": "Landesmuseum Zürich",
-     "venue_en": "Swiss National Museum (Landesmuseum)",
-     "cat": "Kultur",
-     "note": "Öffentliche Führung in englischer Sprache.",
-     "note_en": "Public guided tour in English.",
-     "url": "https://zuri.net/de/zurich/agenda/12-12-2026"
-    },
     {
      "time": "14:30",
      "end": "16:00",
      "title": "Mummenschanz: Adieu!",
      "venue": "Theater 11, Thurgauerstrasse 7",
      "cat": "Show & Bühne",
-     "note": "Abschiedstournee der Maskentheater-Company, zweite Vorstellung um 19:30. Letzte Zürcher Vorstellung am 13.12. um 13:30.",
-     "note_en": "Farewell tour of the mask theatre company, second show at 19:30. Last Zurich show on 13 Dec at 13:30.",
+     "note": "Abschiedstournee der Maskentheater-Company, zweite Vorstellung heute um 19:30. Letzte Zürcher Vorstellung am 13.12. um 13:30.",
+     "note_en": "Farewell tour of the mask theatre company, second show today at 19:30. Last Zurich show on 13 Dec at 13:30.",
      "url": "https://www.guidle.com/de/veranstaltungen/kleinkunst/zuerich/mummenschanz-adieu_A2ubw3U"
     },
     {
      "time": "18:00",
      "title": "FC Zürich gegen GC (Zürcher Derby)",
-     "title_en": "FC Zürich vs Grasshoppers (Zurich derby)",
+     "title_en": "FC Zürich vs GC (Zurich derby)",
      "venue": "Stadion Letzigrund",
      "venue_en": "Letzigrund stadium",
      "cat": "Sport",
      "pick": true,
      "note": "Super League, 17. Runde. FCZ ist als Heimteam gelistet.",
-     "note_en": "Super League, round 17. FCZ listed as the home team.",
+     "note_en": "Super League, round 17. FCZ is listed as the home team.",
      "url": "https://www.nau.ch/sport/fcz/matches"
     },
     {
@@ -71,8 +59,8 @@
      "title_en": "Switzerland vs Czechia (SWISS Ice Hockey Games)",
      "venue": "Swiss Life Arena, Vulkanstrasse 130",
      "cat": "Sport",
-     "note": "Türöffnung 12:45, um 14 Uhr Finnland gegen Schweden. Am 13.12. Schweiz gegen Finnland (15:45).",
-     "note_en": "Doors 12:45, Finland vs Sweden at 14:00. Switzerland vs Finland on 13 Dec (15:45).",
+     "note": "Türöffnung 12:45, um 14 Uhr Finnland gegen Schweden. Morgen Schweiz gegen Finnland (15:45).",
+     "note_en": "Doors 12:45, Finland vs Sweden at 14:00. Tomorrow Switzerland vs Finland (15:45).",
      "url": "https://www.guidle.com/de/veranstaltungen/sport/zuerich/swiss-ice-hockey-games-2026_AMbNkvY"
     },
     {
@@ -81,8 +69,8 @@
      "venue": "Tonhalle Zürich, Grosse Tonhalle",
      "venue_en": "Tonhalle Zürich, main hall",
      "cat": "Klassik & Oper",
-     "note": "Halbszenisch mit dem Tonhalle-Orchester unter Jan Willem de Vriend, mit Mari Eriksmoen und Lucie Horsch. Letzte Aufführung am 13.12. um 17 Uhr.",
-     "note_en": "Semi-staged with the Tonhalle-Orchester under Jan Willem de Vriend, with Mari Eriksmoen and Lucie Horsch. Last performance on 13 Dec at 17:00.",
+     "note": "Tonhalle-Orchester unter Jan Willem de Vriend, mit Mari Eriksmoen, Lucie Horsch und weiteren Solisten, Regie Eva Buchmann. Letzte Aufführung am 13.12. um 17 Uhr.",
+     "note_en": "Tonhalle-Orchester under Jan Willem de Vriend, with Mari Eriksmoen, Lucie Horsch and other soloists, directed by Eva Buchmann. Last performance on 13 Dec at 17:00.",
      "url": "https://www.tonhalle-orchester.ch/en/concerts/kalender/jan-willem-de-vriend-mit-rossini-2055622/"
     },
     {
@@ -103,39 +91,50 @@
      "venue_en": "Neumünster church, Neumünsterstrasse 10",
      "cat": "Advent",
      "pick": true,
-     "note": "Swiss Gospel Singers mit Gast Chris de Burgh, Advents- und Weihnachtslieder aus sieben Jahrhunderten.",
-     "note_en": "Swiss Gospel Singers with guest Chris de Burgh, Advent and Christmas songs from seven centuries.",
+     "note": "Swiss Gospel Singers mit Weltstar Chris de Burgh: traditionelle und moderne Weihnachtslieder, neu arrangiert, dazu Hits von Chris de Burgh.",
+     "note_en": "Swiss Gospel Singers with Chris de Burgh: traditional and modern Christmas songs in new arrangements, plus Chris de Burgh hits.",
      "url": "https://www.guidle.com/de/veranstaltungen/musik/zuerich/believe-in-christmas_APX5tWN"
     },
     {
      "time": "19:00",
      "title": "Archives of Feelings (Gisèle Vienne)",
      "venue": "Schauspielhaus Zürich, Schiffbau Halle",
+     "venue_en": "Schauspielhaus Zürich, Schiffbau hall",
      "cat": "Show & Bühne",
      "note": "Französisch mit deutschen und englischen Übertiteln, Einführung auf Englisch um 18:30.",
-     "note_en": "In French with German and English surtitles, introduction in English at 18:30.",
+     "note_en": "In French with German and English surtitles, English introduction at 18:30.",
      "url": "https://www.schauspielhaus.ch/en/spielplan/37889/archives-of-feelings"
+    },
+    {
+     "time": "19:30",
+     "title": "Liedfest Zürich: «Sturm und Zwang»",
+     "title_en": "Liedfest Zürich: «Sturm und Zwang»",
+     "venue": "ZKO-Haus, Seefeldstrasse 305",
+     "venue_en": "ZKO-Haus, Seefeldstrasse 305",
+     "cat": "Klassik & Oper",
+     "note": "Liederabend im Rahmen des Liedfests, bis 21:30.",
+     "note_en": "Song recital as part of the Liedfest, until 21:30.",
+     "url": "https://zuri.net/de/zurich/agenda/12-12-2026"
     },
     {
      "time": "20:00",
      "title": "Premiere: Die Leiden des jungen Werther",
-     "title_en": "Premiere: The Sorrows of Young Werther",
+     "title_en": "Premiere: Die Leiden des jungen Werther (The Sorrows of Young Werther)",
      "venue": "Schauspielhaus Zürich, Pfauen",
      "cat": "Show & Bühne",
-     "note": "Nach Goethe, Regie Pınar Karabulut. Laut Spielplan wenige Karten.",
-     "note_en": "After Goethe, directed by Pınar Karabulut. Few tickets left according to the schedule.",
+     "note": "Nach Goethe, auf Deutsch. Laut Spielplan wenige Karten.",
+     "note_en": "After Goethe, in German. Few tickets left according to the schedule.",
      "url": "https://www.schauspielhaus.ch/en/spielplan"
     },
     {
-     "time": "abends",
-     "title": "Bonez MC & RAF Camora",
-     "venue": "Hallenstadion, Oerlikon",
+     "time": "20:00",
+     "title": "Bonez MC & RAF Camora: 10 Jahre Palmen aus Plastik",
+     "title_en": "Bonez MC & RAF Camora: 10 years of Palmen aus Plastik",
+     "venue": "Hallenstadion, Wallisellenstrasse 45",
      "cat": "Konzert",
-     "note": "Konzert im Hallenstadion.",
-     "note_en": "Concert at the Hallenstadion.",
-     "check": "Uhrzeit in der Quelle nicht angegeben, beim Hallenstadion prüfen.",
-     "check_en": "Time not stated in the source, check with the Hallenstadion.",
-     "url": "https://www.songkick.com/de/venues/29550-hallenstadion"
+     "note": "Deutschrap im Hallenstadion. Türöffnung 18 Uhr, Ende ca. 22:45. Taschen und Rucksäcke höchstens A4.",
+     "note_en": "German rap at the Hallenstadion. Doors 18:00, ends approx. 22:45. Bags and backpacks max. A4.",
+     "url": "https://www.guidle.com/de/veranstaltungen/musik/zuerich/bonez-mc-und-raf-camora-10-jahre-palmen-aus-plastik-tour_Ah3wgeq"
     }
    ]
   },
@@ -153,41 +152,42 @@
    "hints": [
     {
      "level": "warn",
-     "text": "Fahrplanwechsel: Haltestelle Bahnhofquai/HB wieder in Betrieb, Trams 4, 11, 13, 14 und 17 wieder via Bahnhofquai/HB. Silvesterlauf: Limmatquai für Trams gesperrt, Haltestellen Rudolf-Brun-Brücke, Rathaus und Helmhaus nicht bedient, Trams 4 und 15 via Stadelhofen, Bürkliplatz und Bahnhofstrasse.",
-     "text_en": "Timetable change: the Bahnhofquai/HB stop is back in service, trams 4, 11, 13, 14 and 17 run via Bahnhofquai/HB again. Silvesterlauf: Limmatquai closed to trams, Rudolf-Brun-Brücke, Rathaus and Helmhaus stops not served, trams 4 and 15 via Stadelhofen, Bürkliplatz and Bahnhofstrasse."
+     "text": "Fahrplanwechsel: Haltestelle Bahnhofquai/HB wieder in Betrieb, die Trams fahren dort wieder durchgehend. Zürcher Silvesterlauf (50. Ausgabe): Limmatquai für Trams gesperrt, betroffene Tram- und Buslinien werden umgeleitet. Verbindungen in der ZVV-App prüfen.",
+     "text_en": "Timetable change: the Bahnhofquai/HB tram stop is back in service and trams run through again. Zurich Silvesterlauf (50th edition): Limmatquai closed to trams, affected tram and bus lines are diverted. Check connections in the ZVV app."
     },
     {
      "level": "info",
-     "text": "3. Advent: um 17 Uhr Rossini in der Tonhalle (letzte Aufführung), Mozart im Fraumünster, Händel und Mozart im Grossmünster und die Kantorei St. Peter. Elektra im Opernhaus um 20:30. Swiss Life Arena: Tschechien gegen Schweden 11:45, Schweiz gegen Finnland 15:45 (Türöffnung 10:30).",
-     "text_en": "Third Sunday of Advent: at 17:00 Rossini at the Tonhalle (last performance), Mozart at the Fraumünster, Handel and Mozart at the Grossmünster and the Kantorei St. Peter. Elektra at the Opera House at 20:30. Swiss Life Arena: Czechia vs Sweden 11:45, Switzerland vs Finland 15:45 (doors 10:30)."
+     "text": "Regenschauer bei minus 2 bis 6 °C, rund 4,5 mm und Wind um 19 km/h: Schirme und warme Kleidung empfehlen. Kein Sonntagsverkauf in der Innenstadt (nächster am 20.12., 11 bis 18 Uhr).",
+     "text_en": "Rain showers at minus 2 to 6 °C, around 4.5 mm and wind around 19 km/h: recommend umbrellas and warm clothing. No Sunday shopping in the city centre (next one on 20 Dec, 11:00 to 18:00)."
     },
     {
      "level": "info",
-     "text": "Regenschauer bei minus 2 bis 6 °C, rund 4,5 mm und Wind um 19 km/h: Schirme und warme Kleidung empfehlen. Heute kein Sonntagsverkauf in der Innenstadt (nächster am 20.12., 11 bis 18 Uhr). Romeo und Julia im Opernhaus (14 Uhr) laut Spielplan ausverkauft, letzte Zürcher Vorstellung von Mummenschanz um 13:30.",
-     "text_en": "Rain showers at minus 2 to 6 °C, around 4.5 mm and wind around 19 km/h: recommend umbrellas and warm clothing. No Sunday shopping in the city centre today (next one on 20 Dec, 11:00 to 18:00). Romeo und Julia at the Opera House (14:00) sold out according to the schedule, last Zurich show of Mummenschanz at 13:30."
+     "text": "3. Advent: um 17 Uhr Rossini in der Tonhalle (letzte Aufführung), Mozart im Fraumünster, Händel und Mozart im Grossmünster und die Kantorei St. Peter. Romeo und Julia im Opernhaus (14 Uhr) laut Spielplan ausverkauft, Elektra um 20:30 mit Karten.",
+     "text_en": "3rd Advent Sunday: at 17:00 Rossini at the Tonhalle (last performance), Mozart at the Fraumünster, Handel and Mozart at the Grossmünster and the Kantorei St. Peter. Romeo und Julia at the Opera House (14:00) sold out according to the schedule, Elektra at 20:30 with tickets."
     }
    ],
    "events": [
     {
+     "time": "ganztags",
+     "title": "Zürcher Silvesterlauf (50. Ausgabe)",
+     "title_en": "Zurich Silvesterlauf (50th edition)",
+     "venue": "Limmatquai, Rennweg, Bahnhofstrasse und Altstadt",
+     "venue_en": "Limmatquai, Rennweg, Bahnhofstrasse and Old Town",
+     "cat": "Sport",
+     "note": "Volkslauf durch die weihnachtlich beleuchtete Innenstadt, Silvesterlauf-Dörfli am Limmatquai. Start am Limmatquai, rund 15 Gehminuten vom HB.",
+     "note_en": "Popular run through the festively lit city centre, Silvesterlauf village on the Limmatquai. Start on the Limmatquai, about 15 minutes' walk from the main station.",
+     "url": "https://www.zvv.ch/de/freizeit-und-events/freizeittipps/events/zuercher-silvesterlauf.html"
+    },
+    {
      "time": "13:30",
+     "end": "15:00",
      "title": "Mummenschanz: Adieu! (letzte Vorstellung)",
-     "title_en": "Mummenschanz: Adieu! (last performance)",
+     "title_en": "Mummenschanz: Adieu! (last show)",
      "venue": "Theater 11, Thurgauerstrasse 7",
      "cat": "Show & Bühne",
      "note": "Letzte Zürcher Vorstellung der Abschiedstournee.",
      "note_en": "Last Zurich show of the farewell tour.",
      "url": "https://www.guidle.com/de/veranstaltungen/kleinkunst/zuerich/mummenschanz-adieu_A2ubw3U"
-    },
-    {
-     "time": "14:00",
-     "title": "Romeo und Julia (Ballett von Cathy Marston)",
-     "title_en": "Romeo and Juliet (ballet by Cathy Marston)",
-     "venue": "Opernhaus Zürich, Hauptbühne",
-     "venue_en": "Zurich Opera House, main stage",
-     "cat": "Klassik & Oper",
-     "note": "Laut Spielplan ausverkauft, Restkarten an der Abendkasse nach Verfügbarkeit.",
-     "note_en": "Sold out according to the schedule; remaining tickets at the box office, subject to availability.",
-     "url": "https://www.opernhaus.ch/en/spielplan/calendar/romeo-und-julia-1/"
     },
     {
      "time": "15:45",
@@ -200,15 +200,6 @@
      "url": "https://www.guidle.com/de/veranstaltungen/sport/zuerich/swiss-ice-hockey-games-2026_AMbNkvY"
     },
     {
-     "time": "16:00",
-     "title": "Archives of Feelings (Gisèle Vienne)",
-     "venue": "Schauspielhaus Zürich, Schiffbau Halle",
-     "cat": "Show & Bühne",
-     "note": "Französisch mit deutschen und englischen Übertiteln, Einführung auf Englisch um 15:30.",
-     "note_en": "In French with German and English surtitles, introduction in English at 15:30.",
-     "url": "https://www.schauspielhaus.ch/en/spielplan/37889/archives-of-feelings"
-    },
-    {
      "time": "17:00",
      "title": "Rossini: «La scala di seta» (letzte Aufführung)",
      "title_en": "Rossini: «La scala di seta» (last performance)",
@@ -216,8 +207,8 @@
      "venue_en": "Tonhalle Zürich, main hall",
      "cat": "Klassik & Oper",
      "pick": true,
-     "note": "Halbszenisch mit dem Tonhalle-Orchester unter Jan Willem de Vriend. Einführung 16:30 im Konzertfoyer.",
-     "note_en": "Semi-staged with the Tonhalle-Orchester under Jan Willem de Vriend. Introduction at 16:30 in the concert foyer.",
+     "note": "Tonhalle-Orchester unter Jan Willem de Vriend, Regie Eva Buchmann.",
+     "note_en": "Tonhalle-Orchester under Jan Willem de Vriend, directed by Eva Buchmann.",
      "url": "https://www.tonhalle-orchester.ch/en/concerts/kalender/jan-willem-de-vriend-mit-rossini-2055622/"
     },
     {
@@ -228,8 +219,8 @@
      "venue": "Fraumünster",
      "cat": "Advent",
      "pick": true,
-     "note": "Concentus Chor Zürich und Orchester Conductus, Leitung Donat Maron.",
-     "note_en": "Concentus Chor Zürich and Orchester Conductus, conducted by Donat Maron.",
+     "note": "Mozart-Werke mit dem Concentus Chor Zürich.",
+     "note_en": "Works by Mozart with the Concentus Chor Zürich.",
      "url": "https://zuri.net/de/zurich/agenda/13-12-2026"
     },
     {
@@ -239,8 +230,8 @@
      "title_en": "Handel and Mozart: Ode for St Cecilia and Alexander's Feast",
      "venue": "Grossmünster, Zwingliplatz 7",
      "cat": "Klassik & Oper",
-     "note": "Kantaten von Händel und Mozart mit der Aargauer Kantorei.",
-     "note_en": "Cantatas by Handel and Mozart with the Aargauer Kantorei.",
+     "note": "Chorkonzert mit Werken von Händel und Mozart.",
+     "note_en": "Choral concert with works by Handel and Mozart.",
      "url": "https://zuri.net/de/zurich/agenda/13-12-2026"
     },
     {
@@ -249,16 +240,31 @@
      "title_en": "Die Dreigroschenoper (The Threepenny Opera)",
      "venue": "Schauspielhaus Zürich, Pfauen",
      "cat": "Show & Bühne",
-     "note": "Brecht und Weill, Regie Pınar Karabulut. Einführung 17:30. Umbesetzungen: Tilo Nest übernimmt krankheitsbedingt für Lukas Darnstädt, eine Rolle wird wegen einer Verletzung im Ensemble aufgeteilt.",
-     "note_en": "Brecht and Weill, directed by Pınar Karabulut. Introduction at 17:30. Cast changes: Tilo Nest replaces Lukas Darnstädt due to illness, and one role is divided among the ensemble due to an injury.",
+     "note": "Brecht und Weill, auf Deutsch. Einführung 17:30. Umbesetzung: Tilo Nest übernimmt krankheitsbedingt für Lukas Darnstädt, eine Rolle wird wegen einer Verletzung im Ensemble aufgeteilt.",
+     "note_en": "Brecht and Weill, in German. Introduction at 17:30. Cast change: Tilo Nest replaces Lukas Darnstädt due to illness; one role is split within the ensemble due to an injury.",
      "url": "https://www.schauspielhaus.ch/en/spielplan"
     },
     {
-     "time": "18:00",
+     "time": "18:30",
+     "title": "Winterzauber im Kerzenschein: SwissDuo in der Wasserkirche",
+     "title_en": "Winter magic by candlelight: SwissDuo at the Wasserkirche",
+     "venue": "Wasserkirche, Limmatquai 31",
+     "cat": "Advent",
+     "note": "Klassik und Weihnachtsmelodien bei Kerzenschein, Eintritt frei.",
+     "note_en": "Classics and Christmas tunes by candlelight, free entry.",
+     "url": "https://zuri.net/de/zurich/agenda/13-12-2026"
+    },
+    {
+     "time": "abends",
      "title": "Feliz Navidad: Weihnachten mit Semino Rossi",
      "title_en": "Feliz Navidad: Christmas with Semino Rossi",
-     "venue": "Kongresshaus Zürich",
+     "venue": "Kongresshaus Zürich, Kongresssaal",
+     "venue_en": "Kongresshaus Zürich, Kongresssaal",
      "cat": "Konzert",
+     "note": "Weihnachtslieder mit Semino Rossi. Türöffnung 17 Uhr.",
+     "note_en": "Christmas songs with Semino Rossi. Doors 17:00.",
+     "check": "Beginn auf der Kongresshaus-Seite nicht angegeben.",
+     "check_en": "Start time not given on the Kongresshaus page.",
      "url": "https://kongresshaus.ch/en/experience/event-calendar/feliz-navidad-christmas-with-semino-rossi-2026"
     },
     {
@@ -268,8 +274,8 @@
      "venue_en": "Zurich Opera House, main stage",
      "cat": "Klassik & Oper",
      "pick": true,
-     "note": "Opernhaustag. Die letzte Vorstellung folgt am 16.12. (AMAG-Volksvorstellung, laut Spielplan ausverkauft).",
-     "note_en": "Opera House Day. The last performance follows on 16 Dec (AMAG people's performance, sold out according to the schedule).",
+     "note": "Opernhaustag, laut Spielplan Karten erhältlich. Die nächste Vorstellung am 16.12. ist laut Spielplan ausverkauft.",
+     "note_en": "Opera House Day, tickets available according to the schedule. The next performance on 16 Dec is sold out according to the schedule.",
      "url": "https://www.opernhaus.ch/en/spielplan/calendar/elektra-1/"
     }
    ]
@@ -289,12 +295,12 @@
     {
      "level": "info",
      "text": "Leichter Nieselregen bei 4 bis 8 °C, kaum Niederschlag und Wind um 11 km/h: Schirm für alle Fälle bereithalten.",
-     "text_en": "Light drizzle at 4 to 8 °C, hardly any precipitation and wind around 11 km/h: keep an umbrella ready just in case."
+     "text_en": "Light drizzle at 4 to 8 °C, hardly any rain and wind around 11 km/h: keep an umbrella handy."
     },
     {
      "level": "info",
      "text": "Montag: Kunsthaus, Landesmuseum, Rietberg und Haus Konstruktiv geschlossen. Offen sind Lindt Home of Chocolate (10 bis 19 Uhr) und der Zoo (9 bis 17 Uhr).",
-     "text_en": "Monday: Kunsthaus, Landesmuseum, Rietberg and Haus Konstruktiv are closed. Open: Lindt Home of Chocolate (10:00 to 19:00) and the Zoo (9:00 to 17:00)."
+     "text_en": "Monday: Kunsthaus, Landesmuseum, Rietberg and Haus Konstruktiv are closed. Lindt Home of Chocolate (10:00 to 19:00) and the Zoo (9:00 to 17:00) are open."
     },
     {
      "level": "info",
@@ -306,7 +312,7 @@
     {
      "time": "17:00",
      "title": "Tage der offenen Türchen",
-     "title_en": "Open Advent Doors (Tage der offenen Türchen)",
+     "title_en": "Days of the open little doors",
      "venue": "Schauspielhaus Zürich, Schiffbau Matchbox",
      "cat": "Advent",
      "note": "Adventsreihe des Jungen Schauspielhauses, Eintritt frei.",
@@ -316,7 +322,7 @@
     {
      "time": "17:30",
      "title": "Musikalischer Adventskalender",
-     "title_en": "Musical Advent Calendar",
+     "title_en": "Musical Advent calendar",
      "venue": "Opernhaus Zürich, Eingangsfoyer",
      "venue_en": "Zurich Opera House, entrance foyer",
      "cat": "Advent",
@@ -326,21 +332,22 @@
      "time": "19:00",
      "title": "Archives of Feelings (Gisèle Vienne)",
      "venue": "Schauspielhaus Zürich, Schiffbau Halle",
+     "venue_en": "Schauspielhaus Zürich, Schiffbau hall",
      "cat": "Show & Bühne",
-     "note": "Französisch mit deutschen und englischen Übertiteln. Migros-Theatermontag: laut Spielplan alle Karten 50 % günstiger.",
-     "note_en": "In French with German and English surtitles. Migros Theatre Monday: all tickets 50% off according to the schedule.",
-     "url": "https://www.schauspielhaus.ch/en/spielplan"
+     "note": "Französisch mit deutschen und englischen Übertiteln, Einführung 18:30. Migros-Theatermontag: laut Spielplan alle Karten 50 % günstiger.",
+     "note_en": "In French with German and English surtitles, introduction at 18:30. Migros Theatre Monday: all tickets 50% off according to the schedule.",
+     "url": "https://www.schauspielhaus.ch/en/spielplan/37889/archives-of-feelings"
     },
     {
      "time": "19:30",
      "title": "Liederabend Bryn Terfel «Land and Sea»",
-     "title_en": "Song recital Bryn Terfel «Land and Sea»",
+     "title_en": "Bryn Terfel song recital «Land and Sea»",
      "venue": "Opernhaus Zürich, Hauptbühne",
      "venue_en": "Zurich Opera House, main stage",
      "cat": "Klassik & Oper",
      "pick": true,
-     "note": "Mit Marie-Ève Scarfone am Klavier: Lieder aus Wales, England und Amerika, nach der Pause Seemannslieder mit Folkband und Sopranistin Hannah McKay.",
-     "note_en": "With Marie-Ève Scarfone at the piano: songs from Wales, England and America, after the interval maritime folk songs with a folk band and soprano Hannah McKay.",
+     "note": "Mit Marie-Ève Scarfone am Klavier: Lieder aus Wales, England und Amerika, nach der Pause Seemannslieder mit Folkband. Laut Spielplan Karten erhältlich.",
+     "note_en": "With Marie-Ève Scarfone at the piano: songs from Wales, England and America, sea shanties with a folk band after the interval. Tickets available according to the schedule.",
      "url": "https://www.opernhaus.ch/en/spielplan/calendar/liederabend-bryn-terfel-1/"
     },
     {
@@ -351,9 +358,9 @@
      "venue_en": "Tonhalle Zürich, main hall",
      "cat": "Klassik & Oper",
      "pick": true,
-     "note": "Werke von Bach, Messiaen, Franck, Hakim und anderen.",
-     "note_en": "Works by Bach, Messiaen, Franck, Hakim and others.",
-     "url": "https://bachtrack.com/de_DE/concert-event/organ-recital-wayne-marshall-tonhalle-grosser-saal-14-december-2026/453132"
+     "note": "Werke von Bach, Hakim, Messiaen, Mulet, Franck und anderen.",
+     "note_en": "Works by Bach, Hakim, Messiaen, Mulet, Franck and others.",
+     "url": "https://www.tonhalle-orchester.ch/en/concerts/kalender/"
     },
     {
      "time": "19:30",
@@ -381,18 +388,18 @@
      "title_en": "Monday Jazz with Journeys",
      "venue": "Restaurant Europa",
      "cat": "Konzert",
-     "note": "Jazz-Funk-Fusion der Band Journeys.",
-     "note_en": "Jazz-funk fusion by the band Journeys.",
+     "note": "Jazz-Funk-Fusion live im Restaurant.",
+     "note_en": "Live jazz-funk fusion in the restaurant.",
      "url": "https://zuri.net/de/zurich/agenda/14-12-2026"
     },
     {
      "time": "20:00",
      "title": "Die Leiden des jungen Werther",
-     "title_en": "The Sorrows of Young Werther",
+     "title_en": "Die Leiden des jungen Werther (The Sorrows of Young Werther)",
      "venue": "Schauspielhaus Zürich, Pfauen",
      "cat": "Show & Bühne",
-     "note": "Nach Goethe, Regie Pınar Karabulut. Einführung 19:30. Migros-Theatermontag: laut Spielplan alle Karten 50 % günstiger, wenige Karten.",
-     "note_en": "After Goethe, directed by Pınar Karabulut. Introduction at 19:30. Migros Theatre Monday: all tickets 50% off according to the schedule, few tickets left.",
+     "note": "Nach Goethe, auf Deutsch. Einführung 19:30. Migros-Theatermontag: laut Spielplan alle Karten 50 % günstiger, wenige Karten.",
+     "note_en": "After Goethe, in German. Introduction at 19:30. Migros Theatre Monday: all tickets 50% off according to the schedule, few tickets left.",
      "url": "https://www.schauspielhaus.ch/en/spielplan"
     }
    ]
@@ -412,12 +419,12 @@
     {
      "level": "info",
      "text": "Bedeckt und trocken bei 1 bis 8 °C, kaum Wind: guter Abend für einen Marktbummel. Polarzauber im HB heute bis 21 Uhr.",
-     "text_en": "Overcast and dry at 1 to 8 °C, hardly any wind: a good evening for a market stroll. Polarzauber in the main station open until 21:00 today."
+     "text_en": "Overcast and dry at 1 to 8 °C, hardly any wind: a good evening for a market stroll. Polarzauber at the main station open until 21:00 today."
     },
     {
      "level": "info",
-     "text": "Abendtipps für internationale Gäste: Der Zauberer von Oz im Pfauen mit englischen Übertiteln (20 Uhr) und Stand-up auf Englisch an der Weihnachtsallee (20 Uhr, laut Agenda Eintritt frei). Klassik: Manon Lescaut im Opernhaus (19 Uhr).",
-     "text_en": "Evening tips for international guests: Der Zauberer von Oz at the Pfauen with English surtitles (20:00) and English stand-up at the Weihnachtsallee (20:00, free entry according to the listings). Classical: Manon Lescaut at the Opera House (19:00)."
+     "text": "Abendtipps für internationale Gäste: Der Zauberer von Oz im Pfauen mit englischen Übertiteln (20 Uhr, laut Spielplan wenige Karten) und Stand-up auf Englisch an der Weihnachtsallee (20 Uhr, laut Agenda Eintritt frei). Klassik: Manon Lescaut im Opernhaus (19 Uhr).",
+     "text_en": "Evening tips for international guests: The Wizard of Oz at the Pfauen with English surtitles (20:00, few tickets left according to the schedule) and English stand-up at the Weihnachtsallee (20:00, free entry according to the listings). Classical: Manon Lescaut at the Opera House (19:00)."
     },
     {
      "level": "info",
@@ -429,22 +436,22 @@
     {
      "time": "17:30",
      "title": "Musikalischer Adventskalender",
-     "title_en": "Musical Advent Calendar",
+     "title_en": "Musical Advent calendar",
      "venue": "Opernhaus Zürich, Eingangsfoyer",
      "venue_en": "Zurich Opera House, entrance foyer",
      "cat": "Advent",
-     "url": "https://www.opernhaus.ch/en/spielplan/calendar/musikalischer_adventskalender/"
+     "url": "https://www.opernhaus.ch/en/spielplan/calendar/"
     },
     {
      "time": "17:30",
      "end": "18:30",
      "title": "Laternenführung «Weihnachten & Krippen»",
-     "title_en": "Lantern tour «Christmas & Nativity Scenes»",
+     "title_en": "Lantern tour «Christmas & nativity scenes»",
      "venue": "Landesmuseum Zürich",
      "venue_en": "Swiss National Museum (Landesmuseum)",
      "cat": "Familie",
-     "note": "Führung für Kinder mit Laternen auf der Suche nach den Bildern der Weihnachtsgeschichte.",
-     "note_en": "Lantern-lit tour for children, looking for the images of the Christmas story.",
+     "note": "Kinderführung mit Laternen zu den Bildern der Weihnachtsgeschichte.",
+     "note_en": "Children's tour with lanterns to the images of the Christmas story.",
      "url": "https://zuri.net/de/zurich/agenda/15-12-2026"
     },
     {
@@ -453,22 +460,21 @@
      "title": "Lea Gasser Low Drift",
      "venue": "Kulturclub Lebewohlfabrik",
      "cat": "Konzert",
-     "note": "Kammermusikalisches Ensemble mit Akkordeon, Bassklarinette, Cello und Bass, vom Jazz geprägt.",
-     "note_en": "Jazz-influenced chamber ensemble with accordion, bass clarinet, cello and bass.",
+     "note": "Jazzinspirierte Kammermusik mit Akkordeon, Bassklarinette, Cello und E-Bass.",
+     "note_en": "Jazz-inspired chamber music with accordion, bass clarinet, cello and electric bass.",
      "url": "https://zuri.net/de/zurich/agenda/15-12-2026"
     },
     {
      "time": "18:00",
      "end": "20:00",
      "title": "Underground Tour",
-     "title_en": "Underground Tour",
      "venue": "Zürich, Treffpunkt bei Buchung",
      "venue_en": "Zurich, meeting point on booking",
      "cat": "Kultur",
-     "note": "Stadtführung zu den römischen, karolingischen und mittelalterlichen Schichten Zürichs.",
-     "note_en": "City tour into the Roman, Carolingian and medieval layers of Zurich.",
-     "check": "Treffpunkt und Sprache in der Agenda nicht angegeben, Buchung über zuerichtour.ch.",
-     "check_en": "Meeting point and language not given in the listings, booking via zuerichtour.ch.",
+     "note": "Stadtführung zu römischen, karolingischen und mittelalterlichen Spuren unter dem Boden.",
+     "note_en": "City tour of Roman, Carolingian and medieval traces underground.",
+     "check": "Treffpunkt und Sprache in der Agenda nicht angegeben.",
+     "check_en": "Meeting point and language not given in the listings.",
      "url": "https://zuri.net/de/zurich/agenda/15-12-2026"
     },
     {
@@ -478,8 +484,8 @@
      "venue_en": "Zurich Opera House, main stage",
      "cat": "Klassik & Oper",
      "pick": true,
-     "note": "Weitere Vorstellungen am 18., 22. und 26.12.",
-     "note_en": "Further performances on 18, 22 and 26 Dec.",
+     "note": "Laut Spielplan Karten erhältlich.",
+     "note_en": "Tickets available according to the schedule.",
      "url": "https://www.opernhaus.ch/en/spielplan/calendar/manon-lescaut/"
     },
     {
@@ -487,19 +493,19 @@
      "title": "Gabriel Meyer: Remember Recital",
      "venue": "Kulturhaus Helferei",
      "cat": "Klassik & Oper",
-     "note": "Gesamtaufführung seines zehnteiligen Klavierzyklus «Remember: Piano Works, Vol. 1».",
-     "note_en": "Complete performance of his ten-part piano cycle «Remember: Piano Works, Vol. 1».",
+     "note": "Erstaufführung seines Klavierzyklus mit zehn eigenen Werken.",
+     "note_en": "First performance of his piano cycle of ten original works.",
      "url": "https://zuri.net/de/zurich/agenda/15-12-2026"
     },
     {
      "time": "20:00",
      "title": "Der Zauberer von Oz",
-     "title_en": "Der Zauberer von Oz (The Wizard of Oz)",
+     "title_en": "The Wizard of Oz",
      "venue": "Schauspielhaus Zürich, Pfauen",
      "cat": "Show & Bühne",
      "pick": true,
-     "note": "Regie Bastian Kraft. Mit englischen Übertiteln.",
-     "note_en": "Directed by Bastian Kraft. With English surtitles.",
+     "note": "Mit englischen Übertiteln. Laut Spielplan wenige Karten.",
+     "note_en": "With English surtitles. Few tickets left according to the schedule.",
      "url": "https://www.schauspielhaus.ch/en/spielplan/38226/der-zauberer-von-oz"
     },
     {
@@ -508,8 +514,8 @@
      "title": "Veronica Fusaro",
      "venue": "Kaufleuten",
      "cat": "Konzert",
-     "note": "Pop und Rock mit voller Band, Album «Looking for Connection».",
-     "note_en": "Pop and rock with full band, album «Looking for Connection».",
+     "note": "Konzert mit Band zum Album «Looking for Connection».",
+     "note_en": "Concert with band for the album «Looking for Connection».",
      "url": "https://zuri.net/de/zurich/agenda/15-12-2026"
     },
     {
@@ -521,9 +527,7 @@
      "cat": "Show & Bühne",
      "pick": true,
      "note": "Stand-up auf Englisch am Weihnachtsmarkt.",
-     "note_en": "Stand-up comedy in English at the Christmas market.",
-     "check": "Laut Agenda Eintritt frei; ob eine Reservation nötig ist, vorher prüfen.",
-     "check_en": "Free entry according to the listings; check beforehand whether a reservation is needed.",
+     "note_en": "English stand-up comedy at the Christmas market.",
      "url": "https://zuri.net/de/zurich/agenda/15-12-2026"
     },
     {
@@ -531,8 +535,8 @@
      "title": "Max Barskih",
      "venue": "Limmathaus (X-TRA)",
      "cat": "Konzert",
-     "note": "Ukrainischer Popsänger mit Hits und neuem Material.",
-     "note_en": "Ukrainian pop singer with hits and new material.",
+     "note": "Solokonzert des ukrainischen Popsängers mit Hits und neuer Musik.",
+     "note_en": "Solo concert by the Ukrainian pop singer with hits and new music.",
      "url": "https://zuri.net/de/zurich/agenda/15-12-2026"
     }
    ]
@@ -551,25 +555,25 @@
    "hints": [
     {
      "level": "info",
-     "text": "Bedeckt und trocken bei 0 bis 6 °C, kaum Wind: guter Abend für einen Marktbummel oder das ILLUMINARIUM im Landesmuseum (Lichtshows ab 17 Uhr).",
-     "text_en": "Overcast and dry at 0 to 6 °C, hardly any wind: a good evening for a market stroll or the ILLUMINARIUM at the Landesmuseum (light shows from 17:00)."
+     "text": "Bedeckt und trocken bei 0 bis 6 °C, kaum Wind: guter Abend für einen Marktbummel oder das ILLUMINARIUM im Landesmuseum (ab 17 Uhr).",
+     "text_en": "Overcast and dry at 0 to 6 °C, hardly any wind: a good evening for a market stroll or the ILLUMINARIUM at the Landesmuseum (from 17:00)."
     },
     {
      "level": "warn",
-     "text": "Elektra im Opernhaus (19:30, AMAG-Volksvorstellung) laut Spielplan ausverkauft, Restkarten nur an der Abendkasse nach Verfügbarkeit. Alternative für internationale Gäste: Das grosse Heft im Pfauen mit englischen Übertiteln (20 Uhr).",
-     "text_en": "Elektra at the Opera House (19:30, AMAG people's performance) sold out according to the schedule; remaining tickets only at the box office, subject to availability. Alternative for international guests: Das grosse Heft at the Pfauen with English surtitles (20:00)."
+     "text": "Elektra im Opernhaus (19:30) laut Spielplan ausverkauft. Alternative für internationale Gäste: Das grosse Heft im Pfauen mit englischen und französischen Übertiteln (20 Uhr).",
+     "text_en": "Elektra at the Opera House (19:30) is sold out according to the schedule. Alternative for international guests: Das grosse Heft at the Pfauen with English and French surtitles (20:00)."
     },
     {
      "level": "info",
-     "text": "Mittwoch: Kunsthaus-Sammlung für alle gratis (noch bis 31.12.2026), Haus Konstruktiv bis 20 Uhr offen. Heute erste Zürcher Vorstellung des Weihnachtsmusicals Der Geist der Weihnacht im Theater 11 (18:30, auf Deutsch).",
-     "text_en": "Wednesday: the Kunsthaus collection is free for everyone (until 31 Dec 2026), Haus Konstruktiv open until 20:00. Today the first Zurich performance of the Christmas musical Der Geist der Weihnacht at Theater 11 (18:30, in German)."
+     "text": "Heute erste Zürcher Vorstellung des Weihnachtsmusicals Der Geist der Weihnacht im Theater 11 (18:30). Mittwoch: Haus Konstruktiv bis 20 Uhr offen, Kunsthaus-Sammlung für alle gratis.",
+     "text_en": "Today the first Zurich performance of the Christmas musical Der Geist der Weihnacht at Theater 11 (18:30). Wednesday: Haus Konstruktiv open until 20:00, Kunsthaus collection free for everyone."
     }
    ],
    "events": [
     {
      "time": "17:30",
      "title": "Musikalischer Adventskalender",
-     "title_en": "Musical Advent Calendar",
+     "title_en": "Musical Advent calendar",
      "venue": "Opernhaus Zürich, Eingangsfoyer",
      "venue_en": "Zurich Opera House, entrance foyer",
      "cat": "Advent",
@@ -578,29 +582,31 @@
     {
      "time": "18:30",
      "title": "Der Geist der Weihnacht (Musical)",
-     "title_en": "Der Geist der Weihnacht (musical)",
+     "title_en": "Der Geist der Weihnacht (Christmas musical)",
      "venue": "Theater 11, Thurgauerstrasse 7",
      "cat": "Show & Bühne",
      "pick": true,
      "note": "Weihnachtsmusical nach Dickens' «A Christmas Carol», erstmals in Zürich, auf Deutsch. Spielzeit bis 27.12., keine Vorstellungen am 24. und 25.12.",
-     "note_en": "Christmas musical inspired by Dickens' «A Christmas Carol», for the first time in Zurich, in German. Runs until 27 Dec, no shows on 24 and 25 Dec.",
+     "note_en": "Christmas musical based on Dickens' «A Christmas Carol», in Zurich for the first time, in German. Runs until 27 Dec, no shows on 24 and 25 Dec.",
      "url": "https://www.myswitzerland.com/en/experiences/events/der-geist-der-weihnacht/"
     },
     {
      "time": "18:30",
+     "end": "23:00",
      "title": "Swiss Tenors: Gesang und Viergangmenü",
-     "title_en": "Swiss Tenors: song and four-course dinner",
+     "title_en": "Swiss Tenors: songs and four-course dinner",
      "venue": "Storchen Zürich, La Rôtisserie, Weinplatz 2",
      "cat": "Kulinarik",
      "pick": true,
-     "note": "Champagner-Apéro, Viergangmenü und Auftritt der Swiss Tenors, laut Ankündigung zum letzten Mal im Storchen. Laut Anbieter CHF 230 pro Person, weitere Getränke extra.",
-     "note_en": "Champagne aperitif, four-course menu and the Swiss Tenors, announced as their last appearance at the Storchen. CHF 230 per person according to the hotel, other drinks extra.",
+     "note": "Champagner-Apéro, Viergangmenü und Gesang der Swiss Tenors (Enrico Orlandi und Andri Calonder). Laut Anbieter CHF 230 pro Person, weitere Getränke extra.",
+     "note_en": "Champagne aperitif, four-course dinner and songs by the Swiss Tenors (Enrico Orlandi and Andri Calonder). CHF 230 per person according to the organiser, other drinks extra.",
      "url": "https://www.guidle.com/de/veranstaltungen/populaer/zuerich/swiss-tenors_AkcXYfd"
     },
     {
      "time": "19:00",
      "title": "Archives of Feelings (Gisèle Vienne)",
      "venue": "Schauspielhaus Zürich, Schiffbau Halle",
+     "venue_en": "Schauspielhaus Zürich, Schiffbau hall",
      "cat": "Show & Bühne",
      "note": "Französisch mit deutschen und englischen Übertiteln, danach Gespräch mit Gisèle Vienne und Ramona Mosse (ZHdK).",
      "note_en": "In French with German and English surtitles, followed by a talk with Gisèle Vienne and Ramona Mosse (ZHdK).",
@@ -608,13 +614,12 @@
     },
     {
      "time": "19:30",
-     "title": "Elektra (Richard Strauss), AMAG-Volksvorstellung",
-     "title_en": "Elektra (Richard Strauss), AMAG people's performance",
+     "title": "Elektra (Richard Strauss)",
      "venue": "Opernhaus Zürich, Hauptbühne",
      "venue_en": "Zurich Opera House, main stage",
      "cat": "Klassik & Oper",
-     "note": "Laut Spielplan ausverkauft, Restkarten an der Abendkasse nach Verfügbarkeit.",
-     "note_en": "Sold out according to the schedule; remaining tickets at the box office, subject to availability.",
+     "note": "Laut Spielplan ausverkauft.",
+     "note_en": "Sold out according to the schedule.",
      "url": "https://www.opernhaus.ch/en/spielplan/calendar/elektra-1/"
     },
     {
@@ -634,8 +639,8 @@
      "title_en": "Matthias Spillmann Trio with Anna-Lena Schnabel",
      "venue": "GZ Riesbach",
      "cat": "Konzert",
-     "note": "Jazztrio mit Saxofon, interpretiert Monk, Mingus und Eigenkompositionen.",
-     "note_en": "Jazz trio with saxophone playing Monk, Mingus and original compositions.",
+     "note": "Jazztrio mit Saxofon: Monk, Mingus und Eigenkompositionen.",
+     "note_en": "Jazz trio with saxophone: Monk, Mingus and original compositions.",
      "url": "https://zuri.net/de/zurich/agenda/16-12-2026"
     },
     {
@@ -655,8 +660,8 @@
      "title_en": "Hecht: Christmas show",
      "venue": "Limmathaus (X-TRA)",
      "cat": "Konzert",
-     "note": "Festliche Weihnachtsshow der Schweizer Band zum Abschluss ihres Konzertjahres.",
-     "note_en": "Festive Christmas show by the Swiss band to close their concert year.",
+     "note": "Festliche Weihnachtsshow der Schweizer Band.",
+     "note_en": "Festive Christmas show by the Swiss band.",
      "url": "https://zuri.net/de/zurich/agenda/16-12-2026"
     },
     {
@@ -664,8 +669,8 @@
      "title": "No Mercy: An Improv Comedy Show",
      "venue": "ComedyHaus",
      "cat": "Show & Bühne",
-     "note": "Improvisations-Gameshow mit Publikumsbeteiligung, auf Englisch, nur an diesem Abend.",
-     "note_en": "Improv game show with audience participation, in English, one night only.",
+     "note": "Improvisierte Gameshow auf Englisch, nur an diesem Abend.",
+     "note_en": "Improvised game show in English, one night only.",
      "url": "https://zuri.net/de/zurich/agenda/16-12-2026"
     }
    ]
@@ -684,13 +689,13 @@
    "hints": [
     {
      "level": "info",
-     "text": "Bedeckt und trocken bei 0 bis 5 °C, kaum Wind: gut für einen Marktbummel vor dem Konzert. Polarzauber im HB heute bis 22 Uhr.",
-     "text_en": "Overcast and dry at 0 to 5 °C, hardly any wind: good for a market stroll before a concert. Polarzauber in the main station open until 22:00 today."
+     "text": "Bedeckt und trocken bei 0 bis 5 °C, kaum Wind. Polarzauber im HB heute bis 22 Uhr.",
+     "text_en": "Overcast and dry at 0 to 5 °C, hardly any wind. Polarzauber at the main station open until 22:00 today."
     },
     {
      "level": "info",
-     "text": "Klassik-Abend: letzte Vorstellung von Das Rheingold im Opernhaus (19 Uhr) und das Tonhalle-Orchester mit dem Kebyart Saxophone Quartet (19:30, um 21:30 Ausklang im Konzertfoyer). Weihnachtskonzerte im Fraumünster um 19:30. Taxis zum Vorstellungsende früh vorbestellen.",
-     "text_en": "Classical evening: last performance of Das Rheingold at the Opera House (19:00) and the Tonhalle-Orchester with the Kebyart Saxophone Quartet (19:30, after-concert gathering in the concert foyer at 21:30). Christmas concerts at the Fraumünster at 19:30. Book taxis for the end of performances early."
+     "text": "Klassik-Abend: letzte Vorstellung von Das Rheingold im Opernhaus (19 Uhr), Tonhalle-Orchester mit dem Kebyart Saxophone Quartet (19:30), Weihnachtskonzerte im Fraumünster und Winterkonzert der Polyphonia im Neumünster (je 19:30). Taxis zum Vorstellungsende früh vorbestellen.",
+     "text_en": "Classical evening: last performance of Das Rheingold at the Opera House (19:00), Tonhalle-Orchester with the Kebyart Saxophone Quartet (19:30), Christmas concerts at the Fraumünster and the Polyphonia winter concert at the Neumünster (both 19:30). Pre-book taxis for the end of performances."
     },
     {
      "level": "info",
@@ -706,14 +711,14 @@
      "venue": "Tonhalle Zürich, Grosse Tonhalle",
      "venue_en": "Tonhalle Zürich, main hall",
      "cat": "Klassik & Oper",
-     "note": "Kurzes Mittagskonzert des Tonhalle-Orchesters aus dem Programm des Abends.",
-     "note_en": "Short midday concert by the Tonhalle-Orchester from the evening's programme.",
-     "url": "https://www.tonhalle-orchester.ch/en/concerts/kalender/jan-willem-de-vriend-kebyart-saxophone-quartet-2055633/"
+     "note": "Mittagskonzert des Tonhalle-Orchesters mit Mozart und Händel.",
+     "note_en": "Lunchtime concert by the Tonhalle-Orchester with Mozart and Handel.",
+     "url": "https://www.tonhalle-orchester.ch/en/concerts/kalender/"
     },
     {
      "time": "17:30",
      "title": "Musikalischer Adventskalender",
-     "title_en": "Musical Advent Calendar",
+     "title_en": "Musical Advent calendar",
      "venue": "Opernhaus Zürich, Eingangsfoyer",
      "venue_en": "Zurich Opera House, entrance foyer",
      "cat": "Advent",
@@ -725,9 +730,10 @@
      "title": "Champagne und Risotto",
      "title_en": "Champagne and risotto",
      "venue": "Weinhandlung Buonvini, Rämistrasse 15",
+     "venue_en": "Buonvini wine shop, Rämistrasse 15",
      "cat": "Kulinarik",
-     "note": "Fünf Winzer-Champagner mit passendem Essen.",
-     "note_en": "Five grower champagnes paired with food.",
+     "note": "Degustation von fünf Winzerchampagnern mit Risotto.",
+     "note_en": "Tasting of five grower champagnes with risotto.",
      "url": "https://zuri.net/de/zurich/agenda/17-12-2026"
     },
     {
@@ -738,29 +744,20 @@
      "venue_en": "Zurich Opera House, main stage",
      "cat": "Klassik & Oper",
      "pick": true,
-     "note": "Leitung Gianandrea Noseda, Regie Andreas Homoki. Letzter Termin der Serie.",
-     "note_en": "Conducted by Gianandrea Noseda, directed by Andreas Homoki. Last date of the run.",
+     "note": "Letzter Termin der Serie, laut Spielplan Karten erhältlich.",
+     "note_en": "Last date of the run, tickets available according to the schedule.",
      "url": "https://www.opernhaus.ch/en/spielplan/calendar/das-rheingold/"
-    },
-    {
-     "time": "19:00",
-     "title": "Archives of Feelings (Gisèle Vienne)",
-     "venue": "Schauspielhaus Zürich, Schiffbau Halle",
-     "cat": "Show & Bühne",
-     "note": "Französisch mit deutschen und englischen Übertiteln, danach Gespräch mit Gisèle Vienne und Ann Demeester (Kunsthaus Zürich).",
-     "note_en": "In French with German and English surtitles, followed by a talk with Gisèle Vienne and Ann Demeester (Kunsthaus Zürich).",
-     "url": "https://www.schauspielhaus.ch/en/spielplan"
     },
     {
      "time": "19:30",
      "title": "Tonhalle-Orchester mit Jan Willem de Vriend und Kebyart Saxophone Quartet",
-     "title_en": "Tonhalle-Orchester with Jan Willem de Vriend and the Kebyart Saxophone Quartet",
+     "title_en": "Tonhalle-Orchester with Jan Willem de Vriend and Kebyart Saxophone Quartet",
      "venue": "Tonhalle Zürich, Grosse Tonhalle",
      "venue_en": "Tonhalle Zürich, main hall",
      "cat": "Klassik & Oper",
      "pick": true,
-     "note": "Mozart, Vivaldi und Händel, teils für Saxophonquartett bearbeitet. Um 21:30 Ausklang im Konzertfoyer. Auch am 18.12.",
-     "note_en": "Mozart, Vivaldi and Handel, partly arranged for saxophone quartet. After-concert gathering in the concert foyer at 21:30. Also on 18 Dec.",
+     "note": "Mozart, Vivaldi und Händel. Auch am 18.12.",
+     "note_en": "Mozart, Vivaldi and Handel. Also on 18 Dec.",
      "url": "https://www.tonhalle-orchester.ch/en/concerts/kalender/jan-willem-de-vriend-kebyart-saxophone-quartet-2055633/"
     },
     {
@@ -771,30 +768,41 @@
      "venue": "Fraumünster",
      "cat": "Advent",
      "pick": true,
-     "note": "Traditionelle Weihnachtskonzerte unter den Chagall-Fenstern.",
-     "note_en": "Traditional Christmas concerts beneath the Chagall windows.",
+     "note": "Traditionelle Weihnachtskonzerte, Klassik. Auch am 18.12.",
+     "note_en": "Traditional Christmas concerts, classical. Also on 18 Dec.",
      "check": "Programm und Mitwirkende in der Agenda nicht angegeben, beim Fraumünster prüfen.",
      "check_en": "Programme and performers not given in the listings; check with the Fraumünster.",
      "url": "https://zuri.net/de/zurich/agenda/17-12-2026"
     },
     {
      "time": "19:30",
+     "end": "22:00",
+     "title": "Winterkonzert Universitätsorchester Polyphonia Zürich",
+     "title_en": "Winter concert of the Polyphonia university orchestra",
+     "venue": "Kirche Neumünster",
+     "venue_en": "Neumünster church",
+     "cat": "Klassik & Oper",
+     "note": "Werke von Williams, Chaminade und Dvořák.",
+     "note_en": "Works by Williams, Chaminade and Dvořák.",
+     "url": "https://zuri.net/de/zurich/agenda/17-12-2026"
+    },
+    {
+     "time": "19:30",
      "title": "BLISS: Merry Blissmas",
-     "title_en": "BLISS: Merry Blissmas",
      "venue": "Volkshaus Zürich, Stauffacherstrasse 60",
      "cat": "Show & Bühne",
-     "note": "Weihnachtsshow der A-cappella-Comedy-Gruppe mit Liedern, Humor und Sketches.",
-     "note_en": "Christmas show of the Swiss a cappella comedy group with songs, humour and sketches.",
+     "note": "Weihnachtsshow der Schweizer A-cappella-Comedy-Gruppe, auf Deutsch.",
+     "note_en": "Christmas show by the Swiss a cappella comedy group, in German.",
      "url": "https://www.myswitzerland.com/en-ie/experiences/events/bliss-merry-blissmas-4/"
     },
     {
      "time": "19:30",
      "title": "Der Geist der Weihnacht (Musical)",
-     "title_en": "Der Geist der Weihnacht (musical)",
+     "title_en": "Der Geist der Weihnacht (Christmas musical)",
      "venue": "Theater 11, Thurgauerstrasse 7",
      "cat": "Show & Bühne",
      "note": "Weihnachtsmusical nach Dickens' «A Christmas Carol», auf Deutsch. Spielzeit bis 27.12.",
-     "note_en": "Christmas musical inspired by Dickens' «A Christmas Carol», in German. Runs until 27 Dec.",
+     "note_en": "Christmas musical based on Dickens' «A Christmas Carol», in German. Runs until 27 Dec.",
      "url": "https://www.myswitzerland.com/en/experiences/events/der-geist-der-weihnacht/"
     },
     {
@@ -824,17 +832,17 @@
     {
      "level": "info",
      "text": "Leichter Nieselregen bei 0 bis 7 °C, unter 1 mm und kaum Wind: Schirm für alle Fälle mitgeben. Polarzauber im HB heute bis 22 Uhr.",
-     "text_en": "Light drizzle at 0 to 7 °C, under 1 mm and hardly any wind: hand out an umbrella just in case. Polarzauber in the main station open until 22:00 today."
+     "text_en": "Light drizzle at 0 to 7 °C, under 1 mm and hardly any wind: hand out an umbrella just in case. Polarzauber at the main station open until 22:00 today."
     },
     {
      "level": "warn",
      "text": "Freitagabend: ZSC Lions gegen SC Bern in der Swiss Life Arena (19:45), dazu um 19:30 das Weihnachtsmusical im Theater 11 und Hans Sigl im Spirgarten. Taxis früh vorbestellen.",
-     "text_en": "Friday evening: ZSC Lions vs SC Bern at the Swiss Life Arena (19:45), plus the Christmas musical at Theater 11 and Hans Sigl at the Spirgarten, both at 19:30. Book taxis early."
+     "text_en": "Friday evening: ZSC Lions vs SC Bern at the Swiss Life Arena (19:45), plus the Christmas musical at Theater 11 and Hans Sigl at the Spirgarten at 19:30. Pre-book taxis early."
     },
     {
      "level": "info",
-     "text": "Opernhaus laut Spielplan ohne Vorstellung auf der Hauptbühne. Klassik-Alternativen um 19:30: Tonhalle-Orchester mit dem Kebyart Saxophone Quartet und Weihnachtskonzerte im Fraumünster. Für Samstag vormerken: GC gegen FC Luzern im Letzigrund (18 Uhr).",
-     "text_en": "No performance on the Opera House main stage according to the schedule. Classical alternatives at 19:30: the Tonhalle-Orchester with the Kebyart Saxophone Quartet and Christmas concerts at the Fraumünster. Note for Saturday: GC vs FC Luzern at the Letzigrund (18:00)."
+     "text": "Opernhaus laut Spielplan ohne Vorstellung auf der Hauptbühne. Klassik-Alternativen um 19:30: Tonhalle-Orchester mit dem Kebyart Saxophone Quartet und Weihnachtskonzerte im Fraumünster. Für Samstag vormerken: GC gegen FC Luzern im Letzigrund (18 Uhr), laut Prognose kräftiger Regen (rund 19 mm).",
+     "text_en": "No performance on the Opera House main stage according to the schedule. Classical alternatives at 19:30: Tonhalle-Orchester with the Kebyart Saxophone Quartet and Christmas concerts at the Fraumünster. Note for Saturday: GC vs FC Luzern at the Letzigrund (18:00), heavy rain forecast (around 19 mm)."
     }
    ],
    "events": [
@@ -842,7 +850,7 @@
      "time": "11:30",
      "end": "12:30",
      "title": "Highlights: Objects in the spotlight (Führung auf Englisch)",
-     "title_en": "Highlights: objects in the spotlight (guided tour in English)",
+     "title_en": "Highlights: Objects in the spotlight (guided tour in English)",
      "venue": "Landesmuseum Zürich",
      "venue_en": "Swiss National Museum (Landesmuseum)",
      "cat": "Kultur",
@@ -858,14 +866,14 @@
      "venue": "Mère Catherine, Altstadt",
      "venue_en": "Mère Catherine, Old Town",
      "cat": "Kulinarik",
-     "note": "Austern und Champagner als Spezialangebot in der Altstadt.",
-     "note_en": "Oysters and champagne as a special offer in the Old Town.",
+     "note": "Austern und Schaumwein als Spezialangebot in der Altstadt.",
+     "note_en": "Oysters and sparkling wine as a special offer in the Old Town.",
      "url": "https://zuri.net/de/zurich/agenda/18-12-2026"
     },
     {
      "time": "17:30",
      "title": "Musikalischer Adventskalender",
-     "title_en": "Musical Advent Calendar",
+     "title_en": "Musical Advent calendar",
      "venue": "Opernhaus Zürich, Eingangsfoyer",
      "venue_en": "Zurich Opera House, entrance foyer",
      "cat": "Advent",
@@ -875,7 +883,6 @@
      "time": "18:00",
      "title": "The Beauty of Gemina Trio+",
      "venue": "Altes Krematorium, Friedhof Sihlfeld",
-     "venue_en": "Old crematorium, Sihlfeld cemetery",
      "cat": "Konzert",
      "note": "Stimmungsvolles Konzert im alten Krematorium, auch am 19.12.",
      "note_en": "Atmospheric concert in the old crematorium, also on 19 Dec.",
@@ -884,7 +891,7 @@
     {
      "time": "19:30",
      "title": "Tonhalle-Orchester mit Jan Willem de Vriend und Kebyart Saxophone Quartet",
-     "title_en": "Tonhalle-Orchester with Jan Willem de Vriend and the Kebyart Saxophone Quartet",
+     "title_en": "Tonhalle-Orchester with Jan Willem de Vriend and Kebyart Saxophone Quartet",
      "venue": "Tonhalle Zürich, Grosse Tonhalle",
      "venue_en": "Tonhalle Zürich, main hall",
      "cat": "Klassik & Oper",
@@ -896,11 +903,11 @@
     {
      "time": "19:30",
      "title": "Der Geist der Weihnacht (Musical)",
-     "title_en": "Der Geist der Weihnacht (musical)",
+     "title_en": "Der Geist der Weihnacht (Christmas musical)",
      "venue": "Theater 11, Thurgauerstrasse 7",
      "cat": "Show & Bühne",
      "note": "Weihnachtsmusical nach Dickens' «A Christmas Carol», auf Deutsch. Spielzeit bis 27.12.",
-     "note_en": "Christmas musical inspired by Dickens' «A Christmas Carol», in German. Runs until 27 Dec.",
+     "note_en": "Christmas musical based on Dickens' «A Christmas Carol», in German. Runs until 27 Dec.",
      "url": "https://www.myswitzerland.com/en/experiences/events/der-geist-der-weihnacht/"
     },
     {
@@ -908,9 +915,9 @@
      "title": "Hans Sigl: The Christmas Show",
      "venue": "Neues Theater Spirgarten, Lindenplatz 5",
      "cat": "Show & Bühne",
-     "note": "Weihnachtslesung des «Bergdoktor»-Schauspielers mit Live-Trio (Klavier, Kontrabass, Perkussion), auf Deutsch. Türöffnung eine Stunde vor Beginn.",
-     "note_en": "Christmas readings by the «Bergdoktor» actor with a live trio (piano, double bass, percussion), in German. Doors open one hour before the start.",
-     "url": "https://www.myswitzerland.com/en-ch/experiences/events/hans-sigl-the-christmas-show/"
+     "note": "Humorvolle Weihnachtslesung des «Bergdoktor»-Schauspielers mit Livemusik, auf Deutsch.",
+     "note_en": "Humorous Christmas reading by the «Bergdoktor» actor with live music, in German.",
+     "url": "https://www.myswitzerland.com/de-ch/erlebnisse/veranstaltungen/hans-sigl-the-christmas-show/"
     },
     {
      "time": "19:30",
@@ -920,8 +927,8 @@
      "venue": "Fraumünster",
      "cat": "Advent",
      "pick": true,
-     "note": "Traditionelle Weihnachtskonzerte unter den Chagall-Fenstern.",
-     "note_en": "Traditional Christmas concerts beneath the Chagall windows.",
+     "note": "Traditionelle Weihnachtskonzerte.",
+     "note_en": "Traditional Christmas concerts.",
      "check": "Programm und Mitwirkende in der Agenda nicht angegeben, beim Fraumünster prüfen.",
      "check_en": "Programme and performers not given in the listings; check with the Fraumünster.",
      "url": "https://zuri.net/de/zurich/agenda/18-12-2026"
@@ -933,8 +940,8 @@
      "venue": "Swiss Life Arena, Vulkanstrasse 130",
      "cat": "Sport",
      "pick": true,
-     "note": "Heimspiel der ZSC Lions.",
-     "note_en": "ZSC Lions home game.",
+     "note": "Heimspiel der ZSC Lions in der National League.",
+     "note_en": "ZSC Lions home game in the National League.",
      "url": "https://www.nau.ch/sport/zsc-lions/matches"
     },
     {
@@ -943,8 +950,8 @@
      "title_en": "Bewohner (guest performance)",
      "venue": "Schauspielhaus Zürich, Pfauen",
      "cat": "Show & Bühne",
-     "note": "Gastspiel im Pfauen, auch am 19.12.",
-     "note_en": "Guest performance at the Pfauen, also on 19 Dec.",
+     "note": "Puppentheater-Gastspiel im Pfauen, auch am 19.12.",
+     "note_en": "Guest puppet theatre performance at the Pfauen, also on 19 Dec.",
      "url": "https://www.schauspielhaus.ch/en/spielplan"
     }
    ]
@@ -1200,9 +1207,9 @@
   },
   {
    "date": "2026-12-20",
-   "title": "Hermanos Gutiérrez: Matinee und Abendkonzert",
-   "title_en": "Hermanos Gutiérrez: matinee and evening concert",
-   "venue": "Kaufleuten",
+   "title": "Hermanos Gutiérrez (20:00, laut Kaufleuten ausverkauft, zweites Konzert am 21.12.)",
+   "title_en": "Hermanos Gutiérrez (20:00, sold out according to Kaufleuten, second concert on 21 Dec)",
+   "venue": "Kaufleuten, Klubsaal",
    "url": "https://kaufleuten.ch/en/event/hermanos-gutierrez-kaufleuten-1-2026/"
   },
   {
@@ -1489,15 +1496,6 @@
    },
    {
     "date": "2026-12-13",
-    "time": "18:00",
-    "title": "Feliz Navidad: Weihnachten mit Semino Rossi",
-    "venue": "Kongresshaus Zürich",
-    "cat": "Konzert",
-    "url": "https://kongresshaus.ch/en/experience/event-calendar/feliz-navidad-christmas-with-semino-rossi-2026",
-    "title_en": "Feliz Navidad: Christmas with Semino Rossi"
-   },
-   {
-    "date": "2026-12-13",
     "time": "18:30",
     "title": "Winterzauber im Kerzenschein: SwissDuo in der Wasserkirche",
     "title_en": "Winter magic by candlelight: SwissDuo at the Wasserkirche",
@@ -1506,6 +1504,18 @@
     "note": "Klavier und Cello mit Klassik, Filmmusik und Weihnachtsliedern. Eintritt frei, Kollekte, Reservation per E-Mail laut Agenda.",
     "note_en": "Piano and cello with classics, film music and Christmas tunes. Free entry, collection; reservation by email according to the listings.",
     "url": "https://zuri.net/de/zurich/agenda/13-12-2026"
+   },
+   {
+    "date": "2026-12-13",
+    "title": "Feliz Navidad: Weihnachten mit Semino Rossi",
+    "venue": "Kongresshaus Zürich, Kongresssaal",
+    "cat": "Konzert",
+    "url": "https://kongresshaus.ch/en/experience/event-calendar/feliz-navidad-christmas-with-semino-rossi-2026",
+    "title_en": "Feliz Navidad: Christmas with Semino Rossi",
+    "note": "Türöffnung 17 Uhr.",
+    "note_en": "Doors 17:00.",
+    "check": "Beginn auf der Kongresshaus-Seite nicht angegeben.",
+    "check_en": "Start time not given on the Kongresshaus page."
    },
    {
     "date": "2026-12-14",
@@ -1646,15 +1656,14 @@
    },
    {
     "date": "2026-12-20",
-    "title": "Hermanos Gutiérrez: Matinee und Konzert",
-    "title_en": "Hermanos Gutiérrez: matinee and concert",
-    "venue": "Kaufleuten",
+    "title": "Hermanos Gutiérrez: Konzert",
+    "title_en": "Hermanos Gutiérrez: concert",
+    "venue": "Kaufleuten, Klubsaal",
     "cat": "Konzert",
-    "note": "Das Gitarrenduo spielt eine frühe Show und ein Abendkonzert.",
-    "note_en": "The guitar duo plays an early show and an evening concert.",
-    "check": "Uhrzeiten auf der Kaufleuten-Übersicht nicht angegeben.",
-    "check_en": "Times not given on the Kaufleuten overview.",
-    "url": "https://kaufleuten.ch/en/event/hermanos-gutierrez-kaufleuten-1-2026/"
+    "note": "Türöffnung 19 Uhr, Ende ca. 22 Uhr. Laut Kaufleuten ausverkauft (Ticketverlosung). Zweites Konzert am 21.12.",
+    "note_en": "Doors 19:00, ends approx. 22:00. Sold out according to Kaufleuten (ticket raffle). Second concert on 21 Dec.",
+    "url": "https://kaufleuten.ch/en/event/hermanos-gutierrez-kaufleuten-1-2026/",
+    "time": "20:00"
    },
    {
     "date": "2026-12-21",
@@ -1665,6 +1674,17 @@
     "url": "https://www.opernhaus.ch/en/spielplan/calendar/",
     "title_en": "2nd La Scintilla Concert",
     "venue_en": "Zurich Opera House, main stage"
+   },
+   {
+    "date": "2026-12-21",
+    "time": "20:00",
+    "title": "Der Zauberer von Oz mit englischen Übertiteln",
+    "title_en": "The Wizard of Oz with English surtitles",
+    "venue": "Schauspielhaus Zürich, Pfauen",
+    "cat": "Show & Bühne",
+    "note": "Migros-Theatermontag: laut Spielplan alle Karten 50 % günstiger, wenige Karten.",
+    "note_en": "Migros Theatre Monday: all tickets 50% off according to the schedule, few tickets left.",
+    "url": "https://www.schauspielhaus.ch/en/spielplan"
    },
    {
     "date": "2026-12-21",
@@ -1769,6 +1789,17 @@
    },
    {
     "date": "2026-12-30",
+    "time": "20:00",
+    "title": "Das grosse Heft mit englischen und französischen Übertiteln",
+    "title_en": "Das grosse Heft (The Notebook) with English and French surtitles",
+    "venue": "Schauspielhaus Zürich, Pfauen",
+    "cat": "Show & Bühne",
+    "note": "Einführung auf Englisch um 19:30.",
+    "note_en": "English introduction at 19:30.",
+    "url": "https://www.schauspielhaus.ch/en/spielplan"
+   },
+   {
+    "date": "2026-12-30",
     "until": "2027-01-03",
     "title": "Cinderella: Das Musical",
     "title_en": "Cinderella: the musical",
@@ -1849,10 +1880,10 @@
     "title": "Die Dreigroschenoper: Silvestervorstellung",
     "venue": "Schauspielhaus Zürich, Pfauen",
     "cat": "Show & Bühne",
-    "note": "Laut Spielplan mit Einführung um 19 Uhr und Champagner-Empfang nach der Vorstellung.",
+    "note": "Mit englischen Übertiteln. Laut Spielplan mit Einführung um 19 Uhr und Champagner-Empfang nach der Vorstellung.",
     "url": "https://www.schauspielhaus.ch/en/spielplan",
     "title_en": "Die Dreigroschenoper (The Threepenny Opera): New Year's Eve performance",
-    "note_en": "According to the schedule with an introduction at 19:00 and a champagne reception after the show."
+    "note_en": "With English surtitles. According to the schedule with an introduction at 19:00 and a champagne reception after the show."
    },
    {
     "date": "2026-12-31",
@@ -1865,6 +1896,17 @@
     "check_en": "Time not given in the Kongresshaus calendar; please check there.",
     "note": "Achtgangmenü, Live-Saxophon und Feuerwerk über dem Zürichsee.",
     "note_en": "Eight-course menu, live saxophone and fireworks over Lake Zurich."
+   },
+   {
+    "date": "2026-12-31",
+    "title": "Pierre Omer's Swing Revue",
+    "venue": "Bernhard Theater",
+    "cat": "Konzert",
+    "note": "Silvesterprogramm mit Swing.",
+    "note_en": "New Year's Eve programme with swing.",
+    "check": "Uhrzeit in der Quelle nicht angegeben.",
+    "check_en": "Time not given in the source.",
+    "url": "https://www.nume.ch/?p=12721"
    },
    {
     "date": "2027-01-01",
@@ -2228,10 +2270,6 @@
     "pick": true,
     "shows": [
      {
-      "cinema": "blue Cinema Abaton",
-      "times": "11:00"
-     },
-     {
       "cinema": "blue Cinema Corso",
       "times": "19:45"
      }
@@ -2262,19 +2300,17 @@
     "shows": [
      {
       "cinema": "Riffraff",
-      "times": "13:30, 16:20, 19:00, 20:00, 22:30"
+      "times": "16:20, 19:00, 20:00, 22:30"
      },
      {
       "cinema": "Houdini",
-      "times": "12:00, 17:30, 20:10"
+      "times": "17:30, 20:10"
      },
      {
       "cinema": "Arthouse Le Paris",
       "times": "20:15"
      }
-    ],
-    "note": "Rund drei Stunden Laufzeit (174 Minuten).",
-    "note_en": "Running time about three hours (174 minutes)."
+    ]
    },
    {
     "title": "The Hunger Games: Sunrise on the Reaping",
@@ -2299,16 +2335,34 @@
     "version": "En/de/fr",
     "shows": [
      {
-      "cinema": "blue Cinema Capitol",
-      "times": "13:00"
-     },
-     {
       "cinema": "blue Cinema Abaton",
       "times": "17:30, 20:30"
      },
      {
       "cinema": "blue Cinema Corso",
       "times": "17:30, 20:40"
+     },
+     {
+      "cinema": "Arena Cinemas",
+      "times": "18:10, 20:40"
+     }
+    ]
+   },
+   {
+    "title": "I Play Rocky",
+    "version": "En/de/fr",
+    "shows": [
+     {
+      "cinema": "blue Cinema Corso",
+      "times": "14:00, 17:15, 20:30"
+     },
+     {
+      "cinema": "Arena Cinemas",
+      "times": "20:50"
+     },
+     {
+      "cinema": "KinoKoni",
+      "times": "20:50"
      }
     ]
    },
@@ -2339,16 +2393,6 @@
     "note_en": "Part One screens earlier at 15:00 and 17:30, also at the Abaton."
    },
    {
-    "title": "I Play Rocky",
-    "version": "En/de/fr",
-    "shows": [
-     {
-      "cinema": "blue Cinema Corso",
-      "times": "14:00, 17:15, 20:30"
-     }
-    ]
-   },
-   {
     "title": "Wildwood",
     "version": "En/de",
     "shows": [
@@ -2377,20 +2421,20 @@
     ]
    },
    {
-    "title": "The Cat in the Hat",
+    "title": "Hexed",
     "version": "En/de/fr",
     "shows": [
      {
-      "cinema": "blue Cinema Capitol",
-      "times": "13:00, 17:45"
+      "cinema": "KinoKoni",
+      "times": "14:40, 17:10"
      },
      {
       "cinema": "Arena Cinemas",
-      "times": "10:45, 13:30"
+      "times": "15:30"
      },
      {
-      "cinema": "KinoKoni",
-      "times": "20:20"
+      "cinema": "blue Cinema Capitol",
+      "times": "18:15"
      }
     ]
    },
