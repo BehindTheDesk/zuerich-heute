@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-13T05:49:23+01:00",
+ "updated": "2026-12-13T13:44:30+01:00",
  "days": [
   {
    "date": "2026-12-13",
@@ -16,18 +16,18 @@
    "hints": [
     {
      "level": "warn",
-     "text": "Zürcher Silvesterlauf (50. Ausgabe): Limmatquai für Trams gesperrt, betroffene Tram- und Buslinien werden umgeleitet. Fahrplanwechsel: Haltestelle Bahnhofquai wieder in Betrieb, die Trams fahren dort wieder durchgehend. Verbindungen in der ZVV-App prüfen.",
-     "text_en": "Zurich Silvesterlauf (50th edition): Limmatquai closed to trams, affected tram and bus lines are diverted. Timetable change: the Bahnhofquai stop is back in service and trams run through again. Check connections in the ZVV app."
+     "text": "Zürcher Silvesterlauf (50. Ausgabe): Limmatquai für Trams gesperrt, betroffene Tram- und Buslinien werden umgeleitet. Ab heute neuer Fahrplan: Haltestelle Bahnhofquai wieder in Betrieb, die Linien 4, 11, 13, 14 und 17 fahren wieder ihre regulären Routen, die Baustellenlinien 50 und 51 entfallen. Verbindungen in der ZVV-App prüfen.",
+     "text_en": "Zurich Silvesterlauf (50th edition): Limmatquai closed to trams, affected tram and bus lines are diverted. New timetable from today: the Bahnhofquai stop is back in service, lines 4, 11, 13, 14 and 17 return to their regular routes and the temporary lines 50 and 51 are discontinued. Check connections in the ZVV app."
     },
     {
      "level": "info",
      "text": "Leichter Schneefall bei minus 1 bis 5 °C, rund 4,5 mm und Wind um 20 km/h: Schirm, warme Kleidung und feste Schuhe empfehlen. Kein Sonntagsverkauf in der Innenstadt (nächster am 20.12., 11 bis 18 Uhr).",
-     "text_en": "Light snowfall at minus 1 to 5 °C, around 4.5 mm and wind around 20 km/h: recommend umbrellas, warm clothing and sturdy shoes. No Sunday shopping in the city centre (next one on 20 Dec, 11:00 to 18:00)."
+     "text_en": "Light snowfall at minus 1 to 5 °C, about 4.5 mm and wind around 20 km/h: recommend an umbrella, warm clothes and sturdy shoes. No Sunday shopping in the city centre (next one on 20 Dec, 11:00 to 18:00)."
     },
     {
      "level": "info",
-     "text": "Opernhaus laut Spielplan ausverkauft: Romeo und Julia (14 Uhr) und Elektra (20:30), Restkarten nur nach Verfügbarkeit an der Abendkasse. Alternativen um 17 Uhr: Rossini in der Tonhalle (letzte Aufführung), Mozart im Fraumünster, Händel und Mozart im Grossmünster.",
-     "text_en": "Opera House sold out according to the schedule: Romeo und Julia (14:00) and Elektra (20:30), returns only at the box office if available. Alternatives at 17:00: Rossini at the Tonhalle (last performance), Mozart at the Fraumünster, Handel and Mozart at the Grossmünster."
+     "text": "Elektra im Opernhaus (20:30) laut Spielplan ausverkauft, Restkarten nur nach Verfügbarkeit an der Abendkasse. Alternativen um 17 Uhr: Rossini in der Tonhalle (letzte Aufführung), Mozart im Fraumünster, Händel und Mozart im Grossmünster. Um 18 Uhr Semino Rossi im Kongresshaus.",
+     "text_en": "Elektra at the Opera House (20:30) is sold out according to the schedule; returns only at the box office, subject to availability. Alternatives at 17:00: Rossini at the Tonhalle (last performance), Mozart at the Fraumünster, Handel and Mozart at the Grossmünster. At 18:00 Semino Rossi at the Kongresshaus."
     }
    ],
    "events": [
@@ -43,24 +43,13 @@
      "url": "https://www.stadt-zuerich.ch/vbz/de/fahrplan/verkehrsmeldungen/baustellen-veranstaltungen/baustellen-und-veranstaltungen/silvesterlauf-2026.html"
     },
     {
-     "time": "13:30",
-     "end": "15:00",
-     "title": "Mummenschanz: Adieu! (letzte Vorstellung)",
-     "title_en": "Mummenschanz: Adieu! (last show)",
-     "venue": "Theater 11, Thurgauerstrasse 7",
-     "cat": "Show & Bühne",
-     "note": "Letzte Zürcher Vorstellung der Abschiedstournee.",
-     "note_en": "Last Zurich show of the farewell tour.",
-     "url": "https://www.guidle.com/de/veranstaltungen/kleinkunst/zuerich/mummenschanz-adieu_A2ubw3U"
-    },
-    {
      "time": "15:45",
      "title": "Schweiz gegen Finnland (SWISS Ice Hockey Games)",
      "title_en": "Switzerland vs Finland (SWISS Ice Hockey Games)",
      "venue": "Swiss Life Arena, Vulkanstrasse 130",
      "cat": "Sport",
-     "note": "Türöffnung 10:30, um 11:45 Tschechien gegen Schweden.",
-     "note_en": "Doors 10:30, Czechia vs Sweden at 11:45.",
+     "note": "Abschluss des Heimturniers der Euro Hockey Tour gegen Weltmeister Finnland.",
+     "note_en": "Final game of the Euro Hockey Tour home tournament, against world champions Finland.",
      "url": "https://www.guidle.com/de/veranstaltungen/sport/zuerich/swiss-ice-hockey-games-2026_AMbNkvY"
     },
     {
@@ -98,6 +87,17 @@
      "url": "https://zuri.net/de/zurich/agenda/13-12-2026"
     },
     {
+     "time": "17:00",
+     "end": "19:00",
+     "title": "Händel und Mozart: «Cäcilien-Musik»",
+     "title_en": "Handel and Mozart: «St Cecilia music»",
+     "venue": "Grossmünster, Zwingliplatz 7",
+     "cat": "Klassik & Oper",
+     "note": "Mozarts Ode auf St. Cäcilia KV 592 und Händels Alexander-Fest.",
+     "note_en": "Mozart's Ode to St Cecilia K. 592 and Handel's Alexander's Feast.",
+     "url": "https://zuri.net/de/zurich/agenda/13-12-2026"
+    },
+    {
      "time": "17:30",
      "end": "21:00",
      "title": "Flamenco Dinner Show: LaDina Tanzcompagnie",
@@ -119,17 +119,15 @@
      "url": "https://www.schauspielhaus.ch/en/spielplan"
     },
     {
-     "time": "abends",
+     "time": "18:00",
      "title": "Feliz Navidad: Weihnachten mit Semino Rossi",
      "title_en": "Feliz Navidad: Christmas with Semino Rossi",
      "venue": "Kongresshaus Zürich, Kongresssaal",
      "venue_en": "Kongresshaus Zürich, Kongresssaal",
      "cat": "Konzert",
-     "note": "Weihnachtslieder mit Semino Rossi. Türöffnung 17 Uhr.",
-     "note_en": "Christmas songs with Semino Rossi. Doors 17:00.",
-     "check": "Beginn auf der Kongresshaus-Seite nicht angegeben.",
-     "check_en": "Start time not given on the Kongresshaus page.",
-     "url": "https://kongresshaus.ch/en/experience/event-calendar/feliz-navidad-christmas-with-semino-rossi-2026"
+     "note": "Weihnachtslieder und Sketche, mit Heinz-Erhardt-Darsteller Horst Freckmann. Türöffnung eine Stunde vor Beginn.",
+     "note_en": "Christmas songs and sketches, with Heinz Erhardt impersonator Horst Freckmann. Doors open one hour before the start.",
+     "url": "https://www.guidle.com/it/veranstaltungen/musik/zuerich/feliz-navidad-semino-rossi_AqWwArx"
     },
     {
      "time": "20:30",
@@ -1207,7 +1205,7 @@
    "date": "2026-12-21",
    "title": "The Michael Jackson Celebration",
    "venue": "Kongresshaus Zürich",
-   "url": "https://kongresshaus.ch/en/experience/event-calendar"
+   "url": "https://kongresshaus.ch/en/experience/event-calendar/the-michael-jackson-celebration-2"
   },
   {
    "date": "2026-12-23",
@@ -1474,6 +1472,17 @@
    },
    {
     "date": "2026-12-13",
+    "title": "Feliz Navidad: Weihnachten mit Semino Rossi",
+    "venue": "Kongresshaus Zürich, Kongresssaal",
+    "cat": "Konzert",
+    "url": "https://www.guidle.com/it/veranstaltungen/musik/zuerich/feliz-navidad-semino-rossi_AqWwArx",
+    "title_en": "Feliz Navidad: Christmas with Semino Rossi",
+    "note": "Weihnachtsshow mit Liedern und Sketchen, mit Heinz-Erhardt-Darsteller Horst Freckmann. Türöffnung eine Stunde vor Beginn.",
+    "note_en": "Christmas show with songs and sketches, with Heinz Erhardt impersonator Horst Freckmann. Doors open one hour before the start.",
+    "time": "18:00"
+   },
+   {
+    "date": "2026-12-13",
     "time": "18:30",
     "title": "Winterzauber im Kerzenschein: SwissDuo in der Wasserkirche",
     "title_en": "Winter magic by candlelight: SwissDuo at the Wasserkirche",
@@ -1482,18 +1491,6 @@
     "note": "Klavier und Cello mit Klassik, Filmmusik und Weihnachtsliedern. Eintritt frei, Kollekte, Reservation per E-Mail laut Agenda.",
     "note_en": "Piano and cello with classics, film music and Christmas tunes. Free entry, collection; reservation by email according to the listings.",
     "url": "https://zuri.net/de/zurich/agenda/13-12-2026"
-   },
-   {
-    "date": "2026-12-13",
-    "title": "Feliz Navidad: Weihnachten mit Semino Rossi",
-    "venue": "Kongresshaus Zürich, Kongresssaal",
-    "cat": "Konzert",
-    "url": "https://kongresshaus.ch/en/experience/event-calendar/feliz-navidad-christmas-with-semino-rossi-2026",
-    "title_en": "Feliz Navidad: Christmas with Semino Rossi",
-    "note": "Türöffnung 17 Uhr.",
-    "note_en": "Doors 17:00.",
-    "check": "Beginn auf der Kongresshaus-Seite nicht angegeben.",
-    "check_en": "Start time not given on the Kongresshaus page."
    },
    {
     "date": "2026-12-14",
@@ -1703,7 +1700,7 @@
     "venue": "Kongresshaus Zürich",
     "cat": "Show & Bühne",
     "check": "Uhrzeit im Kongresshaus-Kalender nicht angegeben.",
-    "url": "https://kongresshaus.ch/en/experience/event-calendar",
+    "url": "https://kongresshaus.ch/en/experience/event-calendar/the-michael-jackson-celebration-2",
     "check_en": "Time not given in the Kongresshaus calendar.",
     "note": "Tribute-Show von Sergio Cortés.",
     "note_en": "Tribute show by Sergio Cortés."
@@ -1994,9 +1991,9 @@
    {
     "date": "2026-12-13",
     "label": "3. Advent",
-    "text": "Fahrplanwechsel: Haltestelle Bahnhofquai wieder in Betrieb, die Trams fahren dort wieder durchgehend. Zürcher Silvesterlauf: Limmatquai für Trams gesperrt, betroffene Tram- und Buslinien werden umgeleitet. Swiss Life Arena: Tschechien gegen Schweden 11:45, Schweiz gegen Finnland 15:45 (Türöffnung 10:30). Im Opernhaus Romeo und Julia (14 Uhr) und Elektra (20:30) laut Spielplan ausverkauft, im Pfauen Die Dreigroschenoper um 18 Uhr. Um 17 Uhr Rossini in der Tonhalle, Adventskonzerte im Fraumünster und in St. Peter sowie Händel und Mozart im Grossmünster.",
+    "text": "Fahrplanwechsel: Haltestelle Bahnhofquai wieder in Betrieb, die Linien 4, 11, 13, 14 und 17 fahren wieder ihre regulären Routen, die Baustellenlinien 50 und 51 entfallen. Zürcher Silvesterlauf: Limmatquai für Trams gesperrt, Linien umgeleitet. Swiss Life Arena: Schweiz gegen Finnland um 15:45. Im Opernhaus Elektra (20:30) laut Spielplan ausverkauft, im Pfauen Die Dreigroschenoper um 18 Uhr. Um 17 Uhr Rossini in der Tonhalle, Adventskonzerte im Fraumünster und in St. Peter sowie Händel und Mozart im Grossmünster. Semino Rossi im Kongresshaus um 18 Uhr.",
     "url": "https://www.stadt-zuerich.ch/vbz/de/fahrplan/verkehrsmeldungen/baustellen-veranstaltungen/baustellen-und-veranstaltungen/silvesterlauf-2026.html",
-    "text_en": "Timetable change: the Bahnhofquai stop is back in service and trams run through again. Zurich Silvesterlauf: Limmatquai closed to trams, affected tram and bus lines are diverted. Swiss Life Arena: Czechia vs Sweden 11:45, Switzerland vs Finland 15:45 (doors 10:30). At the Opera House Romeo und Julia (14:00) and Elektra (20:30) are sold out according to the schedule; Die Dreigroschenoper at the Pfauen at 18:00. At 17:00 Rossini at the Tonhalle, Advent concerts at the Fraumünster and St. Peter, and Handel and Mozart at the Grossmünster.",
+    "text_en": "Timetable change: the Bahnhofquai stop is back in service, lines 4, 11, 13, 14 and 17 return to their regular routes, the temporary lines 50 and 51 are discontinued. Zurich Silvesterlauf: Limmatquai closed to trams, lines diverted. Swiss Life Arena: Switzerland vs Finland at 15:45. At the Opera House Elektra (20:30) is sold out according to the schedule; Die Dreigroschenoper at the Pfauen at 18:00. At 17:00 Rossini at the Tonhalle, Advent concerts at the Fraumünster and St. Peter, and Handel and Mozart at the Grossmünster. Semino Rossi at the Kongresshaus at 18:00.",
     "label_en": "3rd Sunday of Advent"
    },
    {
@@ -2306,8 +2303,8 @@
  "films": {
   "date": "2026-12-13",
   "source": "https://en.cinefile.ch/cinema/times/0",
-  "note": "Zeiten laut cinefile.ch, vor dem Kinobesuch beim Kino bestätigen.",
-  "note_en": "Times according to cinefile.ch, confirm with the cinema before going.",
+  "note": "Zeiten laut cinefile.ch (Stand Sonntagnachmittag, bereits gelaufene Vorstellungen nicht mehr aufgeführt), vor dem Kinobesuch beim Kino bestätigen.",
+  "note_en": "Times according to cinefile.ch (as of Sunday afternoon, screenings already shown are no longer listed); confirm with the cinema before going.",
   "items": [
    {
     "title": "The Odyssey",
@@ -2350,42 +2347,42 @@
     ]
    },
    {
-    "title": "The Hunger Games: Sunrise on the Reaping",
-    "version": "En/de/fr",
-    "shows": [
-     {
-      "cinema": "blue Cinema Abaton",
-      "times": "12:45, 13:45, 15:00, 17:15, 18:45, 20:15"
-     },
-     {
-      "cinema": "blue Cinema Corso",
-      "times": "13:30, 17:05, 20:00"
-     },
-     {
-      "cinema": "Arena Cinemas",
-      "times": "14:15, 17:00, 20:00, 20:25"
-     }
-    ],
-    "note": "Abaton und Arena zeigen den Film auch auf Deutsch, beim Buchen die Version prüfen.",
-    "note_en": "Abaton and Arena also show the film in German; check the version when booking."
-   },
-   {
     "title": "You Can See Everything",
     "version": "E/d/f",
     "shows": [
      {
       "cinema": "Riffraff",
-      "times": "10:40, 13:30, 16:20, 19:00, 20:00"
+      "times": "16:20, 19:00, 20:00"
      },
      {
       "cinema": "Houdini",
-      "times": "12:00, 17:30, 20:10"
+      "times": "17:30, 20:10"
      },
      {
       "cinema": "Arthouse Le Paris",
       "times": "20:15"
      }
     ]
+   },
+   {
+    "title": "The Hunger Games: Sunrise on the Reaping",
+    "version": "En/de/fr",
+    "shows": [
+     {
+      "cinema": "blue Cinema Corso",
+      "times": "17:05, 20:00"
+     },
+     {
+      "cinema": "Arena Cinemas",
+      "times": "14:15, 17:00, 20:00, 20:25"
+     },
+     {
+      "cinema": "KinoKoni",
+      "times": "17:20, 20:00"
+     }
+    ],
+    "note": "Läuft auch auf Deutsch, beim Buchen die englische Version wählen.",
+    "note_en": "Also shown in German; choose the English version when booking."
    },
    {
     "title": "Focker-in-Law",
@@ -2456,12 +2453,12 @@
     "version": "En/de/fr",
     "shows": [
      {
-      "cinema": "KinoKoni",
-      "times": "12:40, 18:30"
-     },
-     {
       "cinema": "blue Cinema Capitol",
       "times": "18:30, 20:45"
+     },
+     {
+      "cinema": "KinoKoni",
+      "times": "18:30"
      }
     ]
    },
@@ -2470,16 +2467,16 @@
     "version": "En/de/fr",
     "shows": [
      {
+      "cinema": "KinoKoni",
+      "times": "14:40, 17:20"
+     },
+     {
       "cinema": "Arena Cinemas",
-      "times": "10:50, 15:30"
+      "times": "15:30"
      },
      {
       "cinema": "blue Cinema Capitol",
-      "times": "13:30, 18:15"
-     },
-     {
-      "cinema": "KinoKoni",
-      "times": "14:40, 17:20"
+      "times": "18:15"
      }
     ],
     "note": "Läuft auch auf Deutsch, beim Buchen die englische Version wählen.",
@@ -2504,16 +2501,16 @@
     ]
    },
    {
-    "title": "Anatomy of a Murder",
+    "title": "The World According to Garp",
     "version": "E/d",
     "shows": [
      {
-      "cinema": "Filmpodium",
-      "times": "15:00"
+      "cinema": "Xenix",
+      "times": "20:15"
      }
     ],
-    "note": "Filmklassiker im Filmpodium.",
-    "note_en": "Film classic at the Filmpodium."
+    "note": "Filmklassiker im Xenix.",
+    "note_en": "Film classic at the Xenix."
    }
   ]
  }
