@@ -6,6 +6,14 @@
 <title>Zürich heute</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0e1a28">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" href="icons/favicon.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Zürich heute">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
@@ -951,14 +959,32 @@ footer { font-size: 12.5px; color: var(--muted); display: grid; gap: 2px; paddin
   function getJSON(url) {
     return fetch(url, { cache: "no-store" }).then(function (r) { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); });
   }
-  Promise.all([getJSON("data.json"), getJSON("churches.json").catch(function () { return null; })])
-    .then(function (res) {
-      state.data = res[0];
-      state.churches = res[1];
-      state.day = pickDefaultDay(state.data.days || []);
-      renderEverything();
-    })
-    .catch(function () { showError(); });
+  var loadedAt = 0;
+  function loadData(keepDay) {
+    return Promise.all([getJSON("data.json"), getJSON("churches.json").catch(function () { return null; })])
+      .then(function (res) {
+        var days = res[0].days || [];
+        var prev = state.day;
+        state.data = res[0];
+        state.churches = res[1];
+        var stillThere = keepDay && days.some(function (d) { return d.date === prev; });
+        if (!stillThere) state.day = pickDefaultDay(days);
+        loadedAt = Date.now();
+        renderEverything();
+      });
+  }
+  loadData(false).catch(function () { showError(); });
+
+  // Installed as an app, the page can stay open for days: fetch fresh data when it comes back to the foreground after 20 minutes or more.
+  document.addEventListener("visibilitychange", function () {
+    if (document.visibilityState !== "visible" || !loadedAt || Date.now() - loadedAt < 20 * 60 * 1000) return;
+    var sameDay = new Date(loadedAt).toDateString() === new Date().toDateString();
+    loadData(sameDay).catch(function () { /* keep showing what we have */ });
+  });
+
+  if ("serviceWorker" in navigator && window.isSecureContext) {
+    window.addEventListener("load", function () { navigator.serviceWorker.register("sw.js").catch(function () {}); });
+  }
 })();
 </script>
 </body>
