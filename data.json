@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-14T05:44:45+01:00",
+ "updated": "2026-12-14T13:41:16+01:00",
  "days": [
   {
    "date": "2026-12-14",
@@ -8,16 +8,16 @@
     "summary": "Leichter Nieselregen",
     "summary_en": "Light drizzle",
     "min": 4,
-    "max": 5,
+    "max": 6,
     "rain_mm": 0.5,
-    "wind_kmh": 9,
+    "wind_kmh": 12,
     "source": "https://meteo-ch.ch/de/previsions-15-jours/zurich.html"
    },
    "hints": [
     {
      "level": "info",
-     "text": "Leichter Nieselregen bei 4 bis 5 °C, rund 0,5 mm und Wind um 9 km/h: Schirm für alle Fälle bereithalten.",
-     "text_en": "Light drizzle at 4 to 5 °C, around 0.5 mm and wind around 9 km/h: keep an umbrella handy."
+     "text": "Leichter Nieselregen bei 4 bis 6 °C, rund 0,5 mm und Wind um 12 km/h: Schirm für alle Fälle bereithalten.",
+     "text_en": "Light drizzle at 4 to 6 °C, around 0.5 mm and wind around 12 km/h: keep an umbrella handy."
     },
     {
      "level": "info",
@@ -131,17 +131,17 @@
    "weather": {
     "summary": "Bedeckt",
     "summary_en": "Overcast",
-    "min": 2,
-    "max": 9,
+    "min": 1,
+    "max": 7,
     "rain_mm": 0.0,
-    "wind_kmh": 5,
+    "wind_kmh": 3,
     "source": "https://meteo-ch.ch/de/previsions-15-jours/zurich.html"
    },
    "hints": [
     {
      "level": "info",
-     "text": "Bedeckt und trocken bei 2 bis 9 °C, kaum Wind: guter Abend für einen Marktbummel. Polarzauber im HB heute bis 21 Uhr.",
-     "text_en": "Overcast and dry at 2 to 9 °C, hardly any wind: a good evening for a market stroll. Polarzauber at the main station open until 21:00 today."
+     "text": "Bedeckt und trocken bei 1 bis 7 °C, kaum Wind: guter Abend für einen Marktbummel. Polarzauber im HB heute bis 21 Uhr.",
+     "text_en": "Overcast and dry at 1 to 7 °C, hardly any wind: a good evening for a market stroll. Polarzauber at the main station open until 21:00 today."
     },
     {
      "level": "info",
@@ -269,7 +269,7 @@
     "summary": "Bedeckt",
     "summary_en": "Overcast",
     "min": 0,
-    "max": 5,
+    "max": 7,
     "rain_mm": 0.0,
     "wind_kmh": 3,
     "source": "https://meteo-ch.ch/de/previsions-15-jours/zurich.html"
@@ -277,8 +277,8 @@
    "hints": [
     {
      "level": "info",
-     "text": "Bedeckt und trocken bei 0 bis 5 °C, kaum Wind: guter Abend für einen Marktbummel oder das ILLUMINARIUM im Landesmuseum (ab 17 Uhr).",
-     "text_en": "Overcast and dry at 0 to 5 °C, hardly any wind: a good evening for a market stroll or the ILLUMINARIUM at the Landesmuseum (from 17:00)."
+     "text": "Bedeckt und trocken bei 0 bis 7 °C, kaum Wind: guter Abend für einen Marktbummel oder das ILLUMINARIUM im Landesmuseum (ab 17 Uhr).",
+     "text_en": "Overcast and dry at 0 to 7 °C, hardly any wind: a good evening for a market stroll or the ILLUMINARIUM at the Landesmuseum (from 17:00)."
     },
     {
      "level": "warn",
@@ -399,19 +399,19 @@
   {
    "date": "2026-12-17",
    "weather": {
-    "summary": "Leichter Nieselregen",
-    "summary_en": "Light drizzle",
-    "min": 1,
-    "max": 6,
-    "rain_mm": 0.6,
-    "wind_kmh": 6,
+    "summary": "Bedeckt",
+    "summary_en": "Overcast",
+    "min": 2,
+    "max": 7,
+    "rain_mm": 0.0,
+    "wind_kmh": 5,
     "source": "https://meteo-ch.ch/de/previsions-15-jours/zurich.html"
    },
    "hints": [
     {
      "level": "info",
-     "text": "Leichter Nieselregen bei 1 bis 6 °C, unter 1 mm und kaum Wind: Schirm für alle Fälle mitgeben. Polarzauber im HB heute bis 22 Uhr.",
-     "text_en": "Light drizzle at 1 to 6 °C, under 1 mm and hardly any wind: hand out an umbrella just in case. Polarzauber at the main station open until 22:00 today."
+     "text": "Bedeckt und trocken bei 2 bis 7 °C, kaum Wind: guter Abend für die Märkte. Polarzauber im HB heute bis 22 Uhr.",
+     "text_en": "Overcast and dry at 2 to 7 °C, hardly any wind: a good evening for the markets. Polarzauber at the main station open until 22:00 today."
     },
     {
      "level": "info",
@@ -539,19 +539,19 @@
   {
    "date": "2026-12-18",
    "weather": {
-    "summary": "Leichter Nieselregen",
-    "summary_en": "Light drizzle",
+    "summary": "Leichter Regen",
+    "summary_en": "Light rain",
     "min": 0,
-    "max": 7,
-    "rain_mm": 0.6,
-    "wind_kmh": 5,
+    "max": 6,
+    "rain_mm": 4.4,
+    "wind_kmh": 13,
     "source": "https://meteo-ch.ch/de/previsions-15-jours/zurich.html"
    },
    "hints": [
     {
      "level": "info",
-     "text": "Leichter Nieselregen bei 0 bis 7 °C, unter 1 mm und kaum Wind: Schirm für alle Fälle mitgeben. Polarzauber im HB heute bis 22 Uhr.",
-     "text_en": "Light drizzle at 0 to 7 °C, under 1 mm and hardly any wind: hand out an umbrella just in case. Polarzauber at the main station open until 22:00 today."
+     "text": "Leichter Regen bei 0 bis 6 °C, rund 4,4 mm und Wind um 13 km/h: Schirme bereitstellen, für Märkte den überdachten Polarzauber im HB empfehlen (heute bis 22 Uhr).",
+     "text_en": "Light rain at 0 to 6 °C, around 4.4 mm and wind around 13 km/h: have umbrellas ready; for markets recommend the covered Polarzauber at the main station (open until 22:00 today)."
     },
     {
      "level": "warn",
@@ -679,19 +679,19 @@
   {
    "date": "2026-12-19",
    "weather": {
-    "summary": "Bedeckt",
-    "summary_en": "Overcast",
-    "min": -1,
-    "max": 4,
-    "rain_mm": 0.0,
-    "wind_kmh": 8,
+    "summary": "Leichter Nieselregen",
+    "summary_en": "Light drizzle",
+    "min": 2,
+    "max": 7,
+    "rain_mm": 0.4,
+    "wind_kmh": 9,
     "source": "https://meteo-ch.ch/de/previsions-15-jours/zurich.html"
    },
    "hints": [
     {
      "level": "info",
-     "text": "Bedeckt und trocken bei minus 1 bis 4 °C, Wind um 8 km/h: warme Kleidung für Markt und Stadion empfehlen. Polarzauber im HB heute bis 22 Uhr.",
-     "text_en": "Overcast and dry at minus 1 to 4 °C, wind around 8 km/h: recommend warm clothing for markets and the stadium. Polarzauber at the main station open until 22:00 today."
+     "text": "Leichter Nieselregen bei 2 bis 7 °C, unter 1 mm und Wind um 9 km/h: Schirm und warme Kleidung für Markt und Stadion empfehlen. Polarzauber im HB heute bis 22 Uhr.",
+     "text_en": "Light drizzle at 2 to 7 °C, under 1 mm and wind around 9 km/h: recommend an umbrella and warm clothing for markets and the stadium. Polarzauber at the main station open until 22:00 today."
     },
     {
      "level": "warn",
@@ -822,17 +822,17 @@
    "weather": {
     "summary": "Leichter Nieselregen",
     "summary_en": "Light drizzle",
-    "min": 0,
+    "min": 1,
     "max": 5,
-    "rain_mm": 1.0,
-    "wind_kmh": 10,
+    "rain_mm": 1.6,
+    "wind_kmh": 26,
     "source": "https://meteo-ch.ch/de/previsions-15-jours/zurich.html"
    },
    "hints": [
     {
      "level": "info",
-     "text": "Leichter Nieselregen bei 0 bis 5 °C, rund 1 mm und Wind um 10 km/h: Schirm und warme Kleidung empfehlen.",
-     "text_en": "Light drizzle at 0 to 5 °C, around 1 mm and wind around 10 km/h: recommend an umbrella and warm clothing."
+     "text": "Leichter Nieselregen bei 1 bis 5 °C, rund 1,6 mm und spürbarer Wind um 26 km/h: winddichte Kleidung empfehlen, Schirme können umschlagen.",
+     "text_en": "Light drizzle at 1 to 5 °C, around 1.6 mm and a noticeable wind around 26 km/h: recommend windproof clothing; umbrellas may flip."
     },
     {
      "level": "info",
@@ -841,8 +841,8 @@
     },
     {
      "level": "warn",
-     "text": "Dichter Konzertabend: um 17 Uhr Messiah in der Tonhalle, Zürcher Sängerknaben im Fraumünster und Kerzenlicht-Konzert im Neumünster, um 18 Uhr Premiere La traviata im Opernhaus. Hermanos Gutiérrez im Kaufleuten laut Veranstalter ausverkauft. Taxis früh vorbestellen.",
-     "text_en": "Busy concert evening: at 17:00 Messiah at the Tonhalle, the Zurich Boys' Choir at the Fraumünster and a candlelight concert at the Neumünster, at 18:00 the premiere of La traviata at the Opera House. Hermanos Gutiérrez at Kaufleuten is sold out according to the organiser. Pre-book taxis early."
+     "text": "Dichter Konzertabend: um 17 Uhr Messiah in der Tonhalle, Zürcher Sängerknaben im Fraumünster und Kerzenlicht-Konzert im Neumünster. Premiere La traviata (18 Uhr) laut Spielplan ausverkauft, Restkarten nur an der Abendkasse. Hermanos Gutiérrez im Kaufleuten laut Veranstalter ausverkauft. Taxis früh vorbestellen.",
+     "text_en": "Busy concert evening: at 17:00 Messiah at the Tonhalle, the Zurich Boys' Choir at the Fraumünster and a candlelight concert at the Neumünster. The La traviata premiere (18:00) is sold out according to the schedule, returns only at the box office. Hermanos Gutiérrez at Kaufleuten is sold out according to the organiser. Pre-book taxis early."
     }
    ],
    "events": [
@@ -910,7 +910,8 @@
      "cat": "Advent",
      "note": "Weihnachtslieder und Mozarts Regina Coeli, zweites Konzert nach dem 19.12.",
      "note_en": "Christmas songs and Mozart's Regina Coeli, second concert after 19 Dec.",
-     "url": "https://zuri.net/de/zurich/agenda/20-12-2026"
+     "url": "https://zuri.net/de/zurich/agenda/20-12-2026",
+     "pick": true
     },
     {
      "time": "17:00",
@@ -940,9 +941,8 @@
      "venue": "Opernhaus Zürich, Hauptbühne",
      "venue_en": "Zurich Opera House, main stage",
      "cat": "Klassik & Oper",
-     "pick": true,
-     "note": "Regie Christof Loy, Leitung Alexander Soddy. Italienisch mit deutschen und englischen Übertiteln. Laut Spielplan nicht als ausverkauft markiert.",
-     "note_en": "Directed by Christof Loy, conducted by Alexander Soddy. Sung in Italian with German and English surtitles. Not marked as sold out in the schedule.",
+     "note": "Regie Christof Loy, Leitung Alexander Soddy. Italienisch mit deutschen und englischen Übertiteln. Laut Spielplan ausverkauft, Restkarten nach Verfügbarkeit an der Abendkasse.",
+     "note_en": "Directed by Christof Loy, conducted by Alexander Soddy. Sung in Italian with German and English surtitles. Sold out according to the schedule; returns at the box office subject to availability.",
      "url": "https://www.opernhaus.ch/en/spielplan/calendar/la-traviata-1/"
     },
     {
@@ -1603,11 +1603,10 @@
     "title": "Premiere: La traviata",
     "venue": "Opernhaus Zürich, Hauptbühne",
     "cat": "Klassik & Oper",
-    "note": "Italienisch mit deutschen und englischen Übertiteln, laut Spielplan nicht als ausverkauft markiert. Weitere Vorstellungen am 23.12. (20 Uhr), 29.12. (19 Uhr), 1.1. (19 Uhr) und 3.1. (13 Uhr, beide laut Spielplan ausverkauft) sowie 6.1. (19 Uhr).",
+    "note": "Italienisch mit deutschen und englischen Übertiteln, laut Spielplan ausverkauft, Restkarten nach Verfügbarkeit an der Abendkasse. Weitere Vorstellungen am 23.12. (20 Uhr), 29.12. (19 Uhr), 1.1. (19 Uhr) und 3.1. (13 Uhr, beide laut Spielplan ausverkauft) sowie 6.1. (19 Uhr).",
     "url": "https://www.opernhaus.ch/en/spielplan/calendar/la-traviata-1/",
     "venue_en": "Zurich Opera House, main stage",
-    "note_en": "Sung in Italian with German and English surtitles, not marked as sold out in the schedule. Further performances on 23 Dec (20:00), 29 Dec (19:00), 1 Jan (19:00) and 3 Jan (13:00, both sold out according to the schedule) and 6 Jan (19:00).",
-    "pick": true
+    "note_en": "Sung in Italian with German and English surtitles, sold out according to the schedule; returns at the box office subject to availability. Further performances on 23 Dec (20:00), 29 Dec (19:00), 1 Jan (19:00) and 3 Jan (13:00, both sold out according to the schedule) and 6 Jan (19:00)."
    },
    {
     "date": "2026-12-20",
@@ -1936,9 +1935,9 @@
    {
     "date": "2026-12-20",
     "label": "4. Advent",
-    "text": "Letzter Sonntagsverkauf 11 bis 18 Uhr. Um 17 Uhr Messiah in der Tonhalle und die Zürcher Sängerknaben im Fraumünster, um 18 Uhr Premiere von La traviata im Opernhaus. Uetliberg Winter Magic zum letzten Mal.",
+    "text": "Letzter Sonntagsverkauf 11 bis 18 Uhr. Um 17 Uhr Messiah in der Tonhalle und die Zürcher Sängerknaben im Fraumünster, um 18 Uhr Premiere von La traviata im Opernhaus (laut Spielplan ausverkauft). Uetliberg Winter Magic zum letzten Mal.",
     "url": "https://www.zuerich.com/de/besuchen/oeffnungszeiten-festtage",
-    "text_en": "Last Sunday shopping day, 11:00 to 18:00. At 17:00 Messiah at the Tonhalle and the Zurich Boys' Choir at the Fraumünster, at 18:00 the premiere of La traviata at the Opera House. Uetliberg Winter Magic for the last time.",
+    "text_en": "Last Sunday shopping day, 11:00 to 18:00. At 17:00 Messiah at the Tonhalle and the Zurich Boys' Choir at the Fraumünster, at 18:00 the premiere of La traviata at the Opera House (sold out according to the schedule). Uetliberg Winter Magic for the last time.",
     "label_en": "4th Sunday of Advent"
    },
    {
@@ -2287,19 +2286,19 @@
     "shows": [
      {
       "cinema": "Riffraff",
-      "times": "13:30, 16:20, 19:00, 20:00"
+      "times": "16:20, 19:00, 20:00"
      },
      {
       "cinema": "Houdini",
-      "times": "12:00, 17:30, 20:10"
+      "times": "17:30, 20:10"
      },
      {
-      "cinema": "Arthouse Le Paris",
-      "times": "20:15"
+      "cinema": "Metropol",
+      "times": "15:00, 19:00"
      }
     ],
-    "note": "Nathan Fielder und Lance Oppenheim, 174 Minuten.",
-    "note_en": "Nathan Fielder and Lance Oppenheim, 174 minutes."
+    "note": "Nathan Fielder und Lance Oppenheim, 174 Minuten. Auch im Arthouse Le Paris (20:15).",
+    "note_en": "Nathan Fielder and Lance Oppenheim, 174 minutes. Also at Arthouse Le Paris (20:15)."
    },
    {
     "title": "The Hunger Games: Sunrise on the Reaping",
@@ -2430,20 +2429,14 @@
     ]
    },
    {
-    "title": "Hexed",
+    "title": "The Cat in the Hat",
     "version": "En/de/fr",
     "shows": [
      {
       "cinema": "blue Cinema Capitol",
-      "times": "13:30, 18:30"
-     },
-     {
-      "cinema": "KinoKoni",
-      "times": "17:50"
+      "times": "18:00"
      }
-    ],
-    "note": "Animationsfilm. Läuft auch auf Deutsch, beim Buchen die englische Version wählen.",
-    "note_en": "Animated film. Also shown in German; choose the English version when booking."
+    ]
    },
    {
     "title": "Good Will Hunting",
