@@ -1,131 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-14T13:41:16+01:00",
+ "updated": "2026-12-15T05:43:15+01:00",
  "days": [
-  {
-   "date": "2026-12-14",
-   "weather": {
-    "summary": "Leichter Nieselregen",
-    "summary_en": "Light drizzle",
-    "min": 4,
-    "max": 6,
-    "rain_mm": 0.5,
-    "wind_kmh": 12,
-    "source": "https://meteo-ch.ch/de/previsions-15-jours/zurich.html"
-   },
-   "hints": [
-    {
-     "level": "info",
-     "text": "Leichter Nieselregen bei 4 bis 6 °C, rund 0,5 mm und Wind um 12 km/h: Schirm für alle Fälle bereithalten.",
-     "text_en": "Light drizzle at 4 to 6 °C, around 0.5 mm and wind around 12 km/h: keep an umbrella handy."
-    },
-    {
-     "level": "info",
-     "text": "Montag: Kunsthaus, Landesmuseum, Rietberg und Haus Konstruktiv geschlossen. Offen sind Lindt Home of Chocolate (10 bis 19 Uhr) und der Zoo (9 bis 17 Uhr).",
-     "text_en": "Monday: Kunsthaus, Landesmuseum, Rietberg and Haus Konstruktiv are closed. Lindt Home of Chocolate (10:00 to 19:00) and the Zoo (9:00 to 17:00) are open."
-    },
-    {
-     "level": "info",
-     "text": "Seit dem Fahrplanwechsel vom 13.12. ist die Tramhaltestelle Bahnhofquai wieder in Betrieb, die Trams fahren wieder durchgehend. Abends Klassik um 19:30: Bryn Terfel im Opernhaus und Orgelrezital Wayne Marshall in der Tonhalle.",
-     "text_en": "Since the timetable change on 13 Dec the Bahnhofquai tram stop is back in service and trams run through again. Classical at 19:30: Bryn Terfel at the Opera House and Wayne Marshall's organ recital at the Tonhalle."
-    }
-   ],
-   "events": [
-    {
-     "time": "17:00",
-     "title": "Tage der offenen Türchen",
-     "title_en": "Days of the open little doors",
-     "venue": "Schauspielhaus Zürich, Schiffbau Matchbox",
-     "cat": "Advent",
-     "note": "Adventsreihe des Jungen Schauspielhauses, Eintritt frei.",
-     "note_en": "Advent series of the Junges Schauspielhaus, free entry.",
-     "url": "https://www.schauspielhaus.ch/en/spielplan"
-    },
-    {
-     "time": "17:30",
-     "title": "Musikalischer Adventskalender",
-     "title_en": "Musical Advent calendar",
-     "venue": "Opernhaus Zürich, Eingangsfoyer",
-     "venue_en": "Zurich Opera House, entrance foyer",
-     "cat": "Advent",
-     "url": "https://www.opernhaus.ch/en/spielplan/calendar/"
-    },
-    {
-     "time": "19:00",
-     "title": "Archives of Feelings (Gisèle Vienne)",
-     "venue": "Schauspielhaus Zürich, Schiffbau Halle",
-     "venue_en": "Schauspielhaus Zürich, Schiffbau hall",
-     "cat": "Show & Bühne",
-     "note": "Französisch mit deutschen und englischen Übertiteln, Einführung 18:30. Migros-Theatermontag: laut Spielplan alle Karten 50 % günstiger.",
-     "note_en": "In French with German and English surtitles, introduction at 18:30. Migros Theatre Monday: all tickets 50% off according to the schedule.",
-     "url": "https://www.schauspielhaus.ch/en/spielplan/37889/archives-of-feelings"
-    },
-    {
-     "time": "19:30",
-     "title": "Liederabend Bryn Terfel «Land and Sea»",
-     "title_en": "Bryn Terfel song recital «Land and Sea»",
-     "venue": "Opernhaus Zürich, Hauptbühne",
-     "venue_en": "Zurich Opera House, main stage",
-     "cat": "Klassik & Oper",
-     "pick": true,
-     "note": "Mit Marie-Ève Scarfone am Klavier: Lieder aus Wales, England und Amerika, nach der Pause Seemannslieder mit Folkband. Laut Spielplan Karten erhältlich.",
-     "note_en": "With Marie-Ève Scarfone at the piano: songs from Wales, England and America, sea shanties with a folk band after the interval. Tickets available according to the schedule.",
-     "url": "https://www.opernhaus.ch/en/spielplan/calendar/liederabend-bryn-terfel-1/"
-    },
-    {
-     "time": "19:30",
-     "title": "Orgelrezital Wayne Marshall",
-     "title_en": "Organ recital Wayne Marshall",
-     "venue": "Tonhalle Zürich, Grosser Saal",
-     "venue_en": "Tonhalle Zürich, main hall",
-     "cat": "Klassik & Oper",
-     "pick": true,
-     "note": "Werke von Bach, Hakim, Messiaen, Mulet, Franck und anderen.",
-     "note_en": "Works by Bach, Hakim, Messiaen, Mulet, Franck and others.",
-     "url": "https://www.tonhalle-orchester.ch/en/concerts/kalender/"
-    },
-    {
-     "time": "19:30",
-     "title": "Sébastien Tellier",
-     "venue": "Limmathaus (X-TRA)",
-     "cat": "Konzert",
-     "note": "Der französische Musiker live mit seinem Album «Kiss The Beast».",
-     "note_en": "The French musician live with his album «Kiss The Beast».",
-     "url": "https://zuri.net/de/zurich/agenda/14-12-2026"
-    },
-    {
-     "time": "19:30",
-     "end": "22:00",
-     "title": "European Outdoor Film Tour 26/27",
-     "venue": "Volkshaus Zürich, Stauffacherstrasse 60",
-     "cat": "Kultur",
-     "note": "Abend mit Outdoor- und Abenteuer-Dokumentarfilmen.",
-     "note_en": "Evening of outdoor and adventure documentaries.",
-     "url": "https://zuri.net/de/zurich/agenda/14-12-2026"
-    },
-    {
-     "time": "19:30",
-     "end": "22:00",
-     "title": "Monday Jazz mit Journeys",
-     "title_en": "Monday Jazz with Journeys",
-     "venue": "Restaurant Europa",
-     "cat": "Konzert",
-     "note": "Jazz-Funk-Fusion live im Restaurant.",
-     "note_en": "Live jazz-funk fusion in the restaurant.",
-     "url": "https://zuri.net/de/zurich/agenda/14-12-2026"
-    },
-    {
-     "time": "20:00",
-     "title": "Die Leiden des jungen Werther",
-     "title_en": "Die Leiden des jungen Werther (The Sorrows of Young Werther)",
-     "venue": "Schauspielhaus Zürich, Pfauen",
-     "cat": "Show & Bühne",
-     "note": "Nach Goethe, auf Deutsch. Einführung 19:30. Migros-Theatermontag: laut Spielplan alle Karten 50 % günstiger, wenige Karten.",
-     "note_en": "After Goethe, in German. Introduction at 19:30. Migros Theatre Monday: all tickets 50% off according to the schedule, few tickets left.",
-     "url": "https://www.schauspielhaus.ch/en/spielplan"
-    }
-   ]
-  },
   {
    "date": "2026-12-15",
    "weather": {
@@ -150,8 +26,8 @@
     },
     {
      "level": "info",
-     "text": "Ab morgen läuft das Weihnachtsmusical Der Geist der Weihnacht im Theater 11 (bis 27.12.).",
-     "text_en": "From tomorrow the Christmas musical Der Geist der Weihnacht runs at Theater 11 (until 27 Dec)."
+     "text": "Seit dem Fahrplanwechsel am 13.12. ist die Tramhaltestelle Bahnhofquai wieder in Betrieb, die Trams fahren wieder durchgehend. Bei Routenfragen die ZVV-App prüfen. Ab morgen läuft Der Geist der Weihnacht im Theater 11.",
+     "text_en": "Since the timetable change on 13 Dec the Bahnhofquai tram stop is back in service and trams run through again. Check the ZVV app for route questions. From tomorrow Der Geist der Weihnacht runs at Theater 11."
     }
    ],
    "events": [
@@ -956,6 +832,139 @@
      "url": "https://kaufleuten.ch/en/event/hermanos-gutierrez-kaufleuten-1-2026/"
     }
    ]
+  },
+  {
+   "date": "2026-12-21",
+   "weather": {
+    "summary": "Schneeschauer",
+    "summary_en": "Snow showers",
+    "min": 1,
+    "max": 3,
+    "rain_mm": 2.0,
+    "wind_kmh": 17,
+    "source": "https://meteo-ch.ch/de/previsions-15-jours/zurich.html"
+   },
+   "hints": [
+    {
+     "level": "warn",
+     "text": "Schneeschauer bei 1 bis 3 °C, rund 2 mm und Wind um 17 km/h: warme, wasserfeste Kleidung und rutschfeste Schuhe empfehlen, Taxis früher bestellen.",
+     "text_en": "Snow showers at 1 to 3 °C, around 2 mm and wind around 17 km/h: recommend warm, waterproof clothing and non-slip shoes, order taxis earlier."
+    },
+    {
+     "level": "info",
+     "text": "Montag: Kunsthaus, Rietberg und Haus Konstruktiv geschlossen. Das Landesmuseum ist heute ausnahmsweise 10 bis 17 Uhr offen.",
+     "text_en": "Monday: Kunsthaus, Rietberg and Haus Konstruktiv closed. The Landesmuseum is open today as an exception, 10:00 to 17:00."
+    },
+    {
+     "level": "info",
+     "text": "Abendtipps: Weihnachten mit Mozart in der Tonhalle (17:30), 2. La Scintilla Konzert im Opernhaus (19 Uhr) und Der Zauberer von Oz im Pfauen mit englischen Übertiteln (20 Uhr, laut Spielplan wenige Karten).",
+     "text_en": "Evening tips: Christmas with Mozart at the Tonhalle (17:30), the 2nd La Scintilla Concert at the Opera House (19:00) and The Wizard of Oz at the Pfauen with English surtitles (20:00, few tickets left according to the schedule)."
+    }
+   ],
+   "events": [
+    {
+     "time": "10:30",
+     "end": "12:30",
+     "title": "Weihnachten & Krippen: Winterlicht im Glas",
+     "title_en": "Christmas & nativity scenes: winter light in a glass",
+     "venue": "Landesmuseum Zürich",
+     "venue_en": "Swiss National Museum (Landesmuseum)",
+     "cat": "Familie",
+     "note": "Führung zu ausgewählten Krippen und zu Bräuchen rund um Advent und Winter.",
+     "note_en": "Guided tour of selected nativity scenes and of Advent and winter customs.",
+     "url": "https://zuri.net/de/zurich/agenda/21-12-2026"
+    },
+    {
+     "time": "17:30",
+     "title": "Musikalischer Adventskalender",
+     "title_en": "Musical Advent calendar",
+     "venue": "Opernhaus Zürich, Eingangsfoyer",
+     "venue_en": "Zurich Opera House, entrance foyer",
+     "cat": "Advent",
+     "url": "https://www.opernhaus.ch/en/spielplan/calendar/"
+    },
+    {
+     "time": "17:30",
+     "title": "Weihnachten mit Mozart",
+     "title_en": "Christmas with Mozart",
+     "venue": "Tonhalle Zürich",
+     "cat": "Klassik & Oper",
+     "pick": true,
+     "note": "Festliches Mozart-Konzert der Zürcher Symphoniker unter der Leitung von Heiko Mathias Förster.",
+     "note_en": "Festive Mozart concert by the Zürcher Symphoniker conducted by Heiko Mathias Förster.",
+     "url": "https://zuri.net/de/zurich/agenda/21-12-2026"
+    },
+    {
+     "time": "19:00",
+     "title": "2. La Scintilla Konzert",
+     "title_en": "2nd La Scintilla Concert",
+     "venue": "Opernhaus Zürich, Hauptbühne",
+     "venue_en": "Zurich Opera House, main stage",
+     "cat": "Klassik & Oper",
+     "pick": true,
+     "check": "Programm im Spielplan nicht angegeben.",
+     "check_en": "Programme not given in the schedule.",
+     "url": "https://www.opernhaus.ch/en/spielplan/calendar/"
+    },
+    {
+     "time": "19:30",
+     "title": "Der Geist der Weihnacht (Musical)",
+     "title_en": "Der Geist der Weihnacht (Christmas musical)",
+     "venue": "Theater 11, Thurgauerstrasse 7",
+     "cat": "Show & Bühne",
+     "note": "Weihnachtsmusical nach Dickens' «A Christmas Carol», auf Deutsch. Spielzeit bis 27.12.",
+     "note_en": "Christmas musical based on Dickens' «A Christmas Carol», in German. Runs until 27 Dec.",
+     "url": "https://www.myswitzerland.com/en/experiences/events/der-geist-der-weihnacht/"
+    },
+    {
+     "time": "19:30",
+     "end": "20:30",
+     "title": "Adventsmusik im Kerzenschein",
+     "title_en": "Advent music by candlelight",
+     "venue": "Kirche St. Josef, Röntgenstrasse 80",
+     "venue_en": "St. Josef Church, Röntgenstrasse 80",
+     "cat": "Advent",
+     "note": "Adventskonzert mit Casals' «El Pessebre».",
+     "note_en": "Advent concert featuring Casals' «El Pessebre».",
+     "check": "Beschreibung in der Agenda unvollständig.",
+     "check_en": "Description incomplete in the listing.",
+     "url": "https://zuri.net/de/zurich/agenda/21-12-2026"
+    },
+    {
+     "time": "20:00",
+     "title": "Der Zauberer von Oz",
+     "title_en": "The Wizard of Oz",
+     "venue": "Schauspielhaus Zürich, Pfauen",
+     "cat": "Show & Bühne",
+     "pick": true,
+     "note": "Mit englischen Übertiteln. Migros-Theatermontag: laut Spielplan alle Karten 50 Prozent günstiger, wenige Karten.",
+     "note_en": "With English surtitles. Migros Theatre Monday: all tickets 50% off according to the schedule, few tickets left.",
+     "url": "https://www.schauspielhaus.ch/en/spielplan"
+    },
+    {
+     "time": "abends",
+     "title": "Hermanos Gutiérrez: zweites Konzert",
+     "title_en": "Hermanos Gutiérrez: second concert",
+     "venue": "Kaufleuten",
+     "cat": "Konzert",
+     "note": "Zweiter Abend nach dem ausverkauften Konzert vom 20.12., laut Kaufleuten mit Ticketverlosung.",
+     "note_en": "Second night after the sold-out concert on 20 Dec; Kaufleuten lists a ticket raffle.",
+     "check": "Beginn und Saal für den 21.12. nicht angegeben (am 20.12. Beginn 20 Uhr im Klubsaal).",
+     "check_en": "Start time and hall not given for 21 Dec (on 20 Dec: 20:00 in the Klubsaal).",
+     "url": "https://kaufleuten.ch/en/event/hermanos-gutierrez-kaufleuten-1-2026/"
+    },
+    {
+     "time": "abends",
+     "title": "The Michael Jackson Celebration",
+     "venue": "Kongresshaus Zürich",
+     "cat": "Show & Bühne",
+     "note": "Live-Tribute-Show von Sergio Cortés.",
+     "note_en": "Live tribute show by Sergio Cortés.",
+     "check": "Uhrzeit im Kongresshaus-Kalender nicht angegeben.",
+     "check_en": "Time not given in the Kongresshaus calendar.",
+     "url": "https://kongresshaus.ch/en/experience/event-calendar"
+    }
+   ]
   }
  ],
  "running": [
@@ -1178,20 +1187,6 @@
  ],
  "preview": [
   {
-   "date": "2026-12-21",
-   "title": "Hermanos Gutiérrez: zweites Konzert",
-   "title_en": "Hermanos Gutiérrez: second concert",
-   "venue": "Kaufleuten, Klubsaal",
-   "url": "https://kaufleuten.ch/en/event/hermanos-gutierrez-kaufleuten-1-2026/"
-  },
-  {
-   "date": "2026-12-21",
-   "title": "The Michael Jackson Celebration mit Sergio Cortés",
-   "title_en": "The Michael Jackson Celebration with Sergio Cortés",
-   "venue": "Kongresshaus Zürich",
-   "url": "https://kongresshaus.ch/en/experience/event-calendar"
-  },
-  {
    "date": "2026-12-23",
    "title": "ZSC Lions gegen EHC Biel-Bienne (19:45)",
    "title_en": "ZSC Lions vs EHC Biel-Bienne (19:45)",
@@ -1206,12 +1201,18 @@
    "url": "https://www.tonhalle-orchester.ch/en/concerts/kalender/"
   },
   {
+   "date": "2026-12-28",
+   "title": "The Harlem Gospel Singers (19:30)",
+   "venue": "Theater 11, Thurgauerstrasse 7",
+   "url": "https://www.myswitzerland.com/en-my/experiences/events/the-harlem-gospel-singers-1/"
+  },
+  {
    "date": "2026-12-29",
    "title": "La traviata (19:00, mit deutschen und englischen Übertiteln)",
    "title_en": "La traviata (19:00, with German and English surtitles)",
    "venue": "Opernhaus Zürich",
-   "venue_en": "Zurich Opera House",
-   "url": "https://www.opernhaus.ch/en/spielplan/calendar/la-traviata-1/"
+   "url": "https://www.opernhaus.ch/en/spielplan/calendar/la-traviata-1/",
+   "venue_en": "Zurich Opera House"
   },
   {
    "date": "2026-12-30",
@@ -1225,13 +1226,20 @@
    "title": "Silvesterzauber am See: Glockengeläut 23:40, Feuerwerk 00:20 bis 00:35",
    "title_en": "New Year's Eve by the lake: church bells 23:40, fireworks 00:20 to 00:35",
    "venue": "Seebecken, Bürkliplatz bis General-Guisan-Quai",
-   "venue_en": "Lake basin, Bürkliplatz to General-Guisan-Quai",
-   "url": "https://www.zuerich.com/de/besuchen/silvester-in-zuerich"
+   "url": "https://www.zuerich.com/de/besuchen/silvester-in-zuerich",
+   "venue_en": "Lake basin, Bürkliplatz to General-Guisan-Quai"
   },
   {
    "date": "2027-01-02",
    "title": "ZSC Lions gegen EV Zug (19:45)",
    "title_en": "ZSC Lions vs EV Zug (19:45)",
+   "venue": "Swiss Life Arena, Altstetten",
+   "url": "https://www.nau.ch/sport/zsc-lions/matches"
+  },
+  {
+   "date": "2027-01-08",
+   "title": "ZSC Lions gegen HC Lugano (19:45)",
+   "title_en": "ZSC Lions vs HC Lugano (19:45)",
    "venue": "Swiss Life Arena, Altstetten",
    "url": "https://www.nau.ch/sport/zsc-lions/matches"
   }
@@ -1277,7 +1285,9 @@
     "venue_en": "Niederdorf, Old Town lanes",
     "note_en": "Around 70 huts, fire shows on Zwingliplatz and Hirschenplatz, «Pink Noël» in the Rosenhof.",
     "dates_en": "19 Nov to 23 Dec 2026",
-    "hours_en": "Mon to Thu 11:00 to 21:00, Fri and Sat 11:00 to 22:00, Sun 11:00 to 20:00"
+    "hours_en": "Mon to Thu 11:00 to 21:00, Fri and Sat 11:00 to 22:00, Sun 11:00 to 20:00",
+    "check": "zuri.net nennt für alle Tage 11 bis 21 Uhr, auch Fr, Sa und So.",
+    "check_en": "zuri.net lists 11:00 to 21:00 for every day, including Fri, Sat and Sun."
    },
    {
     "title": "Singing Christmas Tree",
@@ -1405,18 +1415,6 @@
     "title_en": "Musical Advent Calendar",
     "venue_en": "Zurich Opera House, mostly in the entrance foyer",
     "note_en": "Daily at 17:30, on 20 Dec on the Studio Stage."
-   },
-   {
-    "date": "2026-12-14",
-    "time": "19:30",
-    "title": "Orgelrezital Wayne Marshall",
-    "title_en": "Organ recital: Wayne Marshall",
-    "venue": "Tonhalle Zürich, Grosser Saal",
-    "venue_en": "Tonhalle Zürich, main hall",
-    "cat": "Klassik & Oper",
-    "note": "Werke von Bach, Messiaen, Franck und anderen.",
-    "note_en": "Works by Bach, Messiaen, Franck and others.",
-    "url": "https://bachtrack.com/de_DE/concert-event/organ-recital-wayne-marshall-tonhalle-grosser-saal-14-december-2026/453132"
    },
    {
     "date": "2026-12-16",
@@ -1555,6 +1553,17 @@
    {
     "date": "2026-12-20",
     "time": "17:00",
+    "title": "Christmas Classics von Tim Burton",
+    "title_en": "Christmas Classics by Tim Burton",
+    "venue": "Kulturhaus Helferei",
+    "cat": "Konzert",
+    "note": "Orchesterkonzert mit Musik aus Tim-Burton-Filmen.",
+    "note_en": "Orchestral concert with music from Tim Burton films.",
+    "url": "https://zuri.net/de/zurich/agenda/20-12-2026"
+   },
+   {
+    "date": "2026-12-20",
+    "time": "17:00",
     "title": "Händels Messiah",
     "venue": "Tonhalle Zürich, Grosser Saal",
     "cat": "Klassik & Oper",
@@ -1588,17 +1597,6 @@
    },
    {
     "date": "2026-12-20",
-    "time": "17:00",
-    "title": "Christmas Classics von Tim Burton",
-    "title_en": "Christmas Classics by Tim Burton",
-    "venue": "Kulturhaus Helferei",
-    "cat": "Konzert",
-    "note": "Orchesterkonzert mit Musik aus Tim-Burton-Filmen.",
-    "note_en": "Orchestral concert with music from Tim Burton films.",
-    "url": "https://zuri.net/de/zurich/agenda/20-12-2026"
-   },
-   {
-    "date": "2026-12-20",
     "time": "18:00",
     "title": "Premiere: La traviata",
     "venue": "Opernhaus Zürich, Hauptbühne",
@@ -1621,6 +1619,18 @@
    },
    {
     "date": "2026-12-21",
+    "time": "17:30",
+    "title": "Weihnachten mit Mozart",
+    "title_en": "Christmas with Mozart",
+    "venue": "Tonhalle Zürich",
+    "cat": "Klassik & Oper",
+    "pick": true,
+    "note": "Festliches Mozart-Konzert der Zürcher Symphoniker unter Heiko Mathias Förster.",
+    "note_en": "Festive Mozart concert by the Zürcher Symphoniker under Heiko Mathias Förster.",
+    "url": "https://zuri.net/de/zurich/agenda/21-12-2026"
+   },
+   {
+    "date": "2026-12-21",
     "time": "19:00",
     "title": "2. La Scintilla Konzert",
     "venue": "Opernhaus Zürich, Hauptbühne",
@@ -1628,6 +1638,18 @@
     "url": "https://www.opernhaus.ch/en/spielplan/calendar/",
     "title_en": "2nd La Scintilla Concert",
     "venue_en": "Zurich Opera House, main stage"
+   },
+   {
+    "date": "2026-12-21",
+    "time": "19:30",
+    "title": "Adventsmusik im Kerzenschein",
+    "title_en": "Advent music by candlelight",
+    "venue": "Kirche St. Josef, Röntgenstrasse 80",
+    "venue_en": "St. Josef Church, Röntgenstrasse 80",
+    "cat": "Advent",
+    "note": "Adventskonzert mit Casals' «El Pessebre».",
+    "note_en": "Advent concert featuring Casals' «El Pessebre».",
+    "url": "https://zuri.net/de/zurich/agenda/21-12-2026"
    },
    {
     "date": "2026-12-21",
@@ -1639,6 +1661,18 @@
     "note": "Migros-Theatermontag: laut Spielplan alle Karten 50 % günstiger, wenige Karten.",
     "note_en": "Migros Theatre Monday: all tickets 50% off according to the schedule, few tickets left.",
     "url": "https://www.schauspielhaus.ch/en/spielplan"
+   },
+   {
+    "date": "2026-12-21",
+    "title": "Hermanos Gutiérrez: zweites Konzert",
+    "title_en": "Hermanos Gutiérrez: second concert",
+    "venue": "Kaufleuten",
+    "cat": "Konzert",
+    "note": "Laut Kaufleuten mit Ticketverlosung.",
+    "note_en": "Kaufleuten lists a ticket raffle.",
+    "check": "Beginn und Saal für den 21.12. nicht angegeben.",
+    "check_en": "Start time and hall not given for 21 Dec.",
+    "url": "https://kaufleuten.ch/en/event/hermanos-gutierrez-kaufleuten-1-2026/"
    },
    {
     "date": "2026-12-21",
@@ -1657,10 +1691,10 @@
     "venue": "Kongresshaus Zürich",
     "cat": "Konzert",
     "note": "Film mit live gespielter Musik eines Sinfonieorchesters.",
-    "check": "Uhrzeit im Kongresshaus-Kalender nicht angegeben.",
+    "check": "Uhrzeit nicht angegeben; im Kongresshaus-Kalender vom 15.12. nicht mehr aufgeführt, Durchführung beim Veranstalter prüfen.",
     "url": "https://kongresshaus.ch/en/experience/event-calendar",
     "note_en": "The film with its score played live by a symphony orchestra.",
-    "check_en": "Time not given in the Kongresshaus calendar."
+    "check_en": "Time not given; no longer listed in the Kongresshaus calendar on 15 Dec, check with the organiser."
    },
    {
     "date": "2026-12-23",
@@ -2237,11 +2271,32 @@
   }
  ],
  "films": {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "source": "https://en.cinefile.ch/cinema/times/0",
   "note": "Zeiten laut cinefile.ch, vor dem Kinobesuch beim Kino bestätigen.",
   "note_en": "Times according to cinefile.ch; confirm with the cinema before going.",
   "items": [
+   {
+    "title": "Dune: Part Three",
+    "version": "En/de/fr",
+    "pick": true,
+    "shows": [
+     {
+      "cinema": "blue Cinema Abaton",
+      "times": "19:00, 19:30, 20:00"
+     },
+     {
+      "cinema": "Arena Cinemas",
+      "times": "19:00, 19:30, 20:00, 20:15"
+     },
+     {
+      "cinema": "blue Cinema Corso",
+      "times": "19:30"
+     }
+    ],
+    "note": "Auch im Houdini (20:30) und im KinoKoni (20:00). Teil 1 und 2 laufen heute im Abaton (12:15 und 15:45).",
+    "note_en": "Also at Houdini (20:30) and KinoKoni (20:00). Parts 1 and 2 are showing at the Abaton today (12:15 and 15:45)."
+   },
    {
     "title": "Wild Horse Nine",
     "version": "E/d/f",
@@ -2260,25 +2315,8 @@
       "times": "20:40"
      }
     ],
-    "note": "Neuer Film von Martin McDonagh.",
-    "note_en": "New film by Martin McDonagh."
-   },
-   {
-    "title": "The Odyssey",
-    "version": "En/de/fr",
-    "pick": true,
-    "shows": [
-     {
-      "cinema": "blue Cinema Abaton",
-      "times": "16:30"
-     },
-     {
-      "cinema": "blue Cinema Corso",
-      "times": "19:45"
-     }
-    ],
-    "note": "Christopher Nolan, 172 Minuten. In der Arena nur auf Deutsch.",
-    "note_en": "Christopher Nolan, 172 minutes. Only in German at the Arena."
+    "note": "Neuer Film von Martin McDonagh. Auch im KinoKoni (20:20).",
+    "note_en": "New film by Martin McDonagh. Also at KinoKoni (20:20)."
    },
    {
     "title": "You Can See Everything",
@@ -2286,39 +2324,37 @@
     "shows": [
      {
       "cinema": "Riffraff",
-      "times": "16:20, 19:00, 20:00"
+      "times": "13:30, 16:20, 19:00, 20:00"
      },
      {
       "cinema": "Houdini",
-      "times": "17:30, 20:10"
+      "times": "12:00, 17:30, 20:10"
      },
      {
       "cinema": "Metropol",
       "times": "15:00, 19:00"
      }
     ],
-    "note": "Nathan Fielder und Lance Oppenheim, 174 Minuten. Auch im Arthouse Le Paris (20:15).",
-    "note_en": "Nathan Fielder and Lance Oppenheim, 174 minutes. Also at Arthouse Le Paris (20:15)."
+    "note": "Nathan Fielder und Lance Oppenheim, 174 Minuten. Läuft heute auch in Arena, Abaton, Arthouse Piccadilly, Arthouse Le Paris und KinoKoni.",
+    "note_en": "Nathan Fielder and Lance Oppenheim, 174 minutes. Also showing today at Arena, Abaton, Arthouse Piccadilly, Arthouse Le Paris and KinoKoni."
    },
    {
     "title": "The Hunger Games: Sunrise on the Reaping",
     "version": "En/de/fr",
     "shows": [
      {
-      "cinema": "blue Cinema Corso",
-      "times": "13:55, 17:00, 20:15"
-     },
-     {
       "cinema": "blue Cinema Abaton",
-      "times": "14:00, 15:30, 16:45, 19:15, 20:30"
+      "times": "14:00, 15:15, 16:40, 20:15"
      },
      {
-      "cinema": "Arena Cinemas",
-      "times": "14:10, 17:00, 20:00, 20:25"
+      "cinema": "blue Cinema Corso",
+      "times": "14:00, 17:00, 20:00"
+     },
+     {
+      "cinema": "KinoKoni",
+      "times": "17:20, 20:30"
      }
-    ],
-    "note": "Läuft auch auf Deutsch, beim Buchen die englische Version wählen.",
-    "note_en": "Also shown in German; choose the English version when booking."
+    ]
    },
    {
     "title": "I Play Rocky",
@@ -2336,29 +2372,25 @@
       "cinema": "KinoKoni",
       "times": "20:50"
      }
-    ],
-    "note": "Läuft auch auf Deutsch, beim Buchen die englische Version wählen.",
-    "note_en": "Also shown in German; choose the English version when booking."
+    ]
    },
    {
     "title": "Focker-in-Law",
     "version": "En/de/fr",
     "shows": [
      {
-      "cinema": "blue Cinema Corso",
-      "times": "17:30, 20:40"
-     },
-     {
       "cinema": "blue Cinema Abaton",
-      "times": "17:30, 20:45"
+      "times": "17:45"
      },
      {
       "cinema": "Arena Cinemas",
       "times": "18:10, 20:40"
+     },
+     {
+      "cinema": "blue Cinema Corso",
+      "times": "20:45"
      }
-    ],
-    "note": "Läuft auch auf Deutsch, beim Buchen die englische Version wählen.",
-    "note_en": "Also shown in German; choose the English version when booking."
+    ]
    },
    {
     "title": "Ebenezer",
@@ -2366,15 +2398,13 @@
     "shows": [
      {
       "cinema": "Metropol",
-      "times": "14:30, 20:20"
+      "times": "14:30, 17:25"
      },
      {
       "cinema": "Arena Cinemas",
       "times": "15:40, 18:10, 20:55"
      }
-    ],
-    "note": "Läuft auch auf Deutsch, beim Buchen die englische Version wählen.",
-    "note_en": "Also shown in German; choose the English version when booking."
+    ]
    },
    {
     "title": "Wildwood",
@@ -2387,10 +2417,6 @@
      {
       "cinema": "Arena Cinemas",
       "times": "17:45, 20:35"
-     },
-     {
-      "cinema": "Houdini",
-      "times": "20:30"
      }
     ]
    },
@@ -2398,10 +2424,6 @@
     "title": "Behemoth!",
     "version": "En/de/fr",
     "shows": [
-     {
-      "cinema": "KinoKoni",
-      "times": "17:30"
-     },
      {
       "cinema": "blue Cinema Capitol",
       "times": "20:40"
@@ -2419,6 +2441,10 @@
     "version": "En/de/fr",
     "shows": [
      {
+      "cinema": "KinoKoni",
+      "times": "17:20"
+     },
+     {
       "cinema": "Houdini",
       "times": "18:20"
      },
@@ -2429,26 +2455,30 @@
     ]
    },
    {
-    "title": "The Cat in the Hat",
+    "title": "Hexed",
     "version": "En/de/fr",
     "shows": [
      {
       "cinema": "blue Cinema Capitol",
-      "times": "18:00"
+      "times": "13:30, 18:30"
+     },
+     {
+      "cinema": "KinoKoni",
+      "times": "17:20"
      }
     ]
    },
    {
-    "title": "Good Will Hunting",
+    "title": "The Birdcage",
     "version": "E/d",
     "shows": [
      {
       "cinema": "Xenix",
-      "times": "20:30"
+      "times": "17:45"
      }
     ],
-    "note": "Klassiker von Gus Van Sant (1997).",
-    "note_en": "Classic by Gus Van Sant (1997)."
+    "note": "Klassiker von 1996.",
+    "note_en": "Classic from 1996."
    }
   ]
  }
