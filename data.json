@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-16T05:43:27+01:00",
+ "updated": "2026-12-16T13:41:52+01:00",
  "days": [
   {
    "date": "2026-12-16",
@@ -8,21 +8,21 @@
     "summary": "Bedeckt",
     "summary_en": "Overcast",
     "min": 0,
-    "max": 7,
+    "max": 6,
     "rain_mm": 0.0,
-    "wind_kmh": 3,
+    "wind_kmh": 5,
     "source": "https://meteo-ch.ch/de/previsions-15-jours/zurich.html"
    },
    "hints": [
     {
      "level": "info",
-     "text": "Bedeckt und trocken bei 0 bis 7 °C, kaum Wind: guter Abend für einen Marktbummel oder das ILLUMINARIUM im Landesmuseum (ab 17 Uhr).",
-     "text_en": "Overcast and dry at 0 to 7 °C, hardly any wind: a good evening for a market stroll or the ILLUMINARIUM at the Landesmuseum (from 17:00)."
+     "text": "Bedeckt und trocken bei 0 bis 6 °C, kaum Wind: guter Abend für einen Marktbummel oder das ILLUMINARIUM im Landesmuseum (ab 17 Uhr).",
+     "text_en": "Overcast and dry at 0 to 6 °C, hardly any wind: a good evening for a market stroll or the ILLUMINARIUM at the Landesmuseum (from 17:00)."
     },
     {
-     "level": "warn",
-     "text": "Letzte Elektra im Opernhaus (19:30) laut Spielplan ausverkauft, Restkarten nur nach Verfügbarkeit an der Abendkasse. Alternativen: Weihnachtsmusical Der Geist der Weihnacht im Theater 11 (18:30, heute erste Zürcher Vorstellung) oder Das grosse Heft im Pfauen mit englischen Übertiteln (20 Uhr).",
-     "text_en": "The last Elektra at the Opera House (19:30) is sold out according to the schedule, returns only at the box office if available. Alternatives: the Christmas musical Der Geist der Weihnacht at Theater 11 (18:30, first Zurich performance today) or Das grosse Heft at the Pfauen with English surtitles (20:00)."
+     "level": "info",
+     "text": "Abends: Elektra im Opernhaus (19:30, Restkarten beim Opernhaus prüfen), das Weihnachtsmusical Der Geist der Weihnacht im Theater 11 (18:30, heute erste Zürcher Vorstellung) und Das grosse Heft im Pfauen mit englischen Übertiteln (20 Uhr). Swiss Tenors im Storchen laut Anbieter zum letzten Mal.",
+     "text_en": "Tonight: Elektra at the Opera House (19:30, check remaining tickets with the Opera House), the Christmas musical Der Geist der Weihnacht at Theater 11 (18:30, first Zurich performance today) and Das grosse Heft at the Pfauen with English surtitles (20:00). Swiss Tenors at the Storchen for the last time, according to the organiser."
     },
     {
      "level": "info",
@@ -59,8 +59,8 @@
      "venue": "Storchen Zürich, La Rôtisserie, Weinplatz 2",
      "cat": "Kulinarik",
      "pick": true,
-     "note": "Champagner-Apéro, Viergangmenü und Gesang der Swiss Tenors (Enrico Orlandi und Andri Calonder). Laut Anbieter CHF 230 pro Person, weitere Getränke extra.",
-     "note_en": "Champagne aperitif, four-course dinner and songs by the Swiss Tenors (Enrico Orlandi and Andri Calonder). CHF 230 per person according to the organiser, other drinks extra.",
+     "note": "Champagner-Apéro, Viergangmenü und Gesang der Swiss Tenors (Enrico Orlandi und Andri Calonder), laut Anbieter zum letzten Mal im Storchen. CHF 230 pro Person, weitere Getränke extra.",
+     "note_en": "Champagne aperitif, four-course dinner and songs by the Swiss Tenors (Enrico Orlandi and Andri Calonder), for the last time at the Storchen according to the organiser. CHF 230 per person, other drinks extra.",
      "url": "https://www.guidle.com/de/veranstaltungen/populaer/zuerich/swiss-tenors_AkcXYfd"
     },
     {
@@ -79,9 +79,11 @@
      "venue": "Opernhaus Zürich, Hauptbühne",
      "venue_en": "Zurich Opera House, main stage",
      "cat": "Klassik & Oper",
-     "note": "Letzte Vorstellung der Serie, laut Spielplan ausverkauft. Restkarten nach Verfügbarkeit an der Abendkasse.",
-     "note_en": "Last performance of the run, sold out according to the schedule. Returns at the box office if available.",
-     "url": "https://www.opernhaus.ch/en/spielplan/calendar/elektra-1/"
+     "note": "Im Spielplan als AMAG-Volksvorstellung aufgeführt.",
+     "note_en": "Listed in the schedule as the AMAG people's performance.",
+     "url": "https://www.opernhaus.ch/en/spielplan/calendar/elektra-1/",
+     "check": "Ticketstatus im Spielplan ohne Vermerk, Restkarten beim Opernhaus prüfen.",
+     "check_en": "No ticket status shown in the schedule, check remaining tickets with the Opera House."
     },
     {
      "time": "19:30",
@@ -143,7 +145,7 @@
     "min": 0,
     "max": 7,
     "rain_mm": 0.0,
-    "wind_kmh": 5,
+    "wind_kmh": 6,
     "source": "https://meteo-ch.ch/de/previsions-15-jours/zurich.html"
    },
    "hints": [
@@ -280,17 +282,17 @@
    "weather": {
     "summary": "Bedeckt",
     "summary_en": "Overcast",
-    "min": -1,
-    "max": 7,
+    "min": 1,
+    "max": 6,
     "rain_mm": 0.0,
-    "wind_kmh": 5,
+    "wind_kmh": 8,
     "source": "https://meteo-ch.ch/de/previsions-15-jours/zurich.html"
    },
    "hints": [
     {
      "level": "info",
-     "text": "Bedeckt und trocken bei -1 bis 7 °C, kaum Wind: kalter Abend, warme Kleidung für Markt und Stadion empfehlen. Polarzauber im HB heute bis 22 Uhr.",
-     "text_en": "Overcast and dry at -1 to 7 °C, hardly any wind: a cold evening, recommend warm clothing for markets and the stadium. Polarzauber at the main station open until 22:00 today."
+     "text": "Bedeckt und trocken bei 1 bis 6 °C, wenig Wind: warme Kleidung für Markt und Stadion empfehlen. Polarzauber im HB heute bis 22 Uhr.",
+     "text_en": "Overcast and dry at 1 to 6 °C, light wind: recommend warm clothing for the markets and the stadium. Polarzauber at the main station open until 22:00 today."
     },
     {
      "level": "warn",
@@ -420,27 +422,27 @@
    "weather": {
     "summary": "Leichter Nieselregen",
     "summary_en": "Light drizzle",
-    "min": 1,
+    "min": 2,
     "max": 6,
-    "rain_mm": 0.7,
-    "wind_kmh": 5,
+    "rain_mm": 0.1,
+    "wind_kmh": 4,
     "source": "https://meteo-ch.ch/de/previsions-15-jours/zurich.html"
    },
    "hints": [
     {
      "level": "info",
-     "text": "Leichter Nieselregen bei 1 bis 6 °C, unter 1 mm und kaum Wind: Schirm und warme Kleidung für Markt und Stadion empfehlen. Polarzauber im HB heute bis 22 Uhr.",
-     "text_en": "Light drizzle at 1 to 6 °C, under 1 mm and hardly any wind: recommend an umbrella and warm clothing for markets and the stadium. Polarzauber at the main station open until 22:00 today."
+     "text": "Leichter Nieselregen bei 2 bis 6 °C, kaum Niederschlag (0,1 mm) und kaum Wind: warme Kleidung für Markt und Stadion empfehlen. Polarzauber im HB heute bis 22 Uhr.",
+     "text_en": "Light drizzle at 2 to 6 °C, hardly any precipitation (0.1 mm) and hardly any wind: recommend warm clothing for the markets and the stadium. Polarzauber at the main station open until 22:00 today."
     },
     {
      "level": "warn",
-     "text": "Abends: GC gegen FC Luzern im Letzigrund (18 Uhr) und ab 21 Uhr VERKNIPT Stadion im Hallenstadion, ein Indoor-Rave mit rund 15'000 Gästen bis 6 Uhr früh. Taxis und Rückfahrten Richtung Altstetten und Oerlikon früh einplanen.",
-     "text_en": "Evening: GC vs FC Luzern at the Letzigrund (18:00) and from 21:00 VERKNIPT Stadion at the Hallenstadion, an indoor rave with around 15,000 guests until 6:00. Plan taxis and returns towards Altstetten and Oerlikon early."
+     "text": "Abends: GC gegen FC Luzern im Letzigrund (18 Uhr) und ab 21 Uhr VERKNIPT Stadion im Hallenstadion, ein Indoor-Rave mit rund 15'000 Gästen. Taxis und Rückfahrten Richtung Altstetten und Oerlikon früh einplanen.",
+     "text_en": "Evening: GC vs FC Luzern at the Letzigrund (18:00) and from 21:00 VERKNIPT Stadion at the Hallenstadion, an indoor rave with around 15,000 guests. Plan taxis and returns towards Altstetten and Oerlikon early."
     },
     {
      "level": "info",
-     "text": "Romeo und Julia im Opernhaus (19 Uhr) laut Spielplan ausverkauft. Alternativen: Zürcher Sängerknaben im Fraumünster (18:30), Lea Desandre und Thomas Dunford (19 Uhr) und Archives of Feelings im Schiffbau mit englischer Einführung um 18:30.",
-     "text_en": "Romeo und Julia at the Opera House (19:00) is sold out according to the schedule. Alternatives: the Zurich Boys' Choir at the Fraumünster (18:30), Lea Desandre and Thomas Dunford (19:00) and Archives of Feelings at the Schiffbau with an English introduction at 18:30."
+     "text": "Romeo und Julia im Opernhaus (19 Uhr) laut Spielplan ausverkauft, Restkarten nach Verfügbarkeit an der Abendkasse. Alternativen: Zürcher Sängerknaben im Fraumünster (18:30), Lea Desandre und Thomas Dunford (19 Uhr) und Archives of Feelings im Schiffbau mit englischer Einführung um 18:30.",
+     "text_en": "Romeo und Julia at the Opera House (19:00) is sold out according to the schedule, returns at the box office if available. Alternatives: the Zurich Boys' Choir at the Fraumünster (18:30), Lea Desandre and Thomas Dunford (19:00) and Archives of Feelings at the Schiffbau with an English introduction at 18:30."
     }
    ],
    "events": [
@@ -559,19 +561,19 @@
   {
    "date": "2026-12-20",
    "weather": {
-    "summary": "Leichter Nieselregen",
-    "summary_en": "Light drizzle",
-    "min": 1,
+    "summary": "Schneeschauer",
+    "summary_en": "Snow showers",
+    "min": 0,
     "max": 4,
-    "rain_mm": 3.5,
-    "wind_kmh": 8,
+    "rain_mm": 4.1,
+    "wind_kmh": 7,
     "source": "https://meteo-ch.ch/de/previsions-15-jours/zurich.html"
    },
    "hints": [
     {
-     "level": "info",
-     "text": "Leichter Nieselregen bei 1 bis 4 °C, rund 3,5 mm: Schirme bereitstellen, für Märkte den überdachten Polarzauber im HB empfehlen (heute bis 21 Uhr).",
-     "text_en": "Light drizzle at 1 to 4 °C, around 3.5 mm: have umbrellas ready; for markets recommend the covered Polarzauber at the main station (open until 21:00 today)."
+     "level": "warn",
+     "text": "Schneeschauer bei 0 bis 4 °C und rund 4 mm Niederschlag: Schirme bereitstellen, Gäste auf möglicherweise rutschige Wege hinweisen und für Märkte den überdachten Polarzauber im HB empfehlen (heute bis 21 Uhr).",
+     "text_en": "Snow showers at 0 to 4 °C with around 4 mm of precipitation: have umbrellas ready, warn guests that paths may be slippery and for markets recommend the covered Polarzauber at the main station (open until 21:00 today)."
     },
     {
      "level": "info",
@@ -614,8 +616,8 @@
      "title_en": "Das grosse Heft (The Notebook)",
      "venue": "Schauspielhaus Zürich, Pfauen",
      "cat": "Show & Bühne",
-     "note": "Mit englischen und französischen Übertiteln.",
-     "note_en": "With English and French surtitles.",
+     "note": "Mit englischen und französischen Übertiteln, Einführung um 14:30.",
+     "note_en": "With English and French surtitles, introduction at 14:30.",
      "url": "https://www.schauspielhaus.ch/en/spielplan"
     },
     {
@@ -631,8 +633,8 @@
     {
      "time": "17:00",
      "end": "19:00",
-     "title": "Händels Messiah",
-     "title_en": "Handel's Messiah",
+     "title": "Händels Messiah mit dem Schweizer Jugendchor",
+     "title_en": "Handel's Messiah with the Swiss Youth Choir",
      "venue": "Tonhalle Zürich",
      "cat": "Klassik & Oper",
      "pick": true,
@@ -700,19 +702,19 @@
   {
    "date": "2026-12-21",
    "weather": {
-    "summary": "Bedeckt",
-    "summary_en": "Overcast",
+    "summary": "Nieselregen",
+    "summary_en": "Drizzle",
     "min": 1,
-    "max": 6,
-    "rain_mm": 0.0,
-    "wind_kmh": 4,
+    "max": 4,
+    "rain_mm": 5.7,
+    "wind_kmh": 13,
     "source": "https://meteo-ch.ch/de/previsions-15-jours/zurich.html"
    },
    "hints": [
     {
-     "level": "info",
-     "text": "Bedeckt und trocken bei 1 bis 6 °C, kaum Wind: angenehm für Stadtbummel und die letzten Markttage.",
-     "text_en": "Overcast and dry at 1 to 6 °C, hardly any wind: pleasant for a city stroll and the last market days."
+     "level": "warn",
+     "text": "Nieselregen bei 1 bis 4 °C, rund 6 mm Niederschlag und Wind um 13 km/h: Schirme bereitstellen, für Abendtermine Taxis früh vorbestellen.",
+     "text_en": "Drizzle at 1 to 4 °C, around 6 mm of precipitation and wind around 13 km/h: have umbrellas ready and pre-book taxis early for evening plans."
     },
     {
      "level": "info",
@@ -721,8 +723,8 @@
     },
     {
      "level": "info",
-     "text": "Abendtipps: Weihnachten mit Mozart in der Tonhalle (17:30), 2. La Scintilla Konzert im Opernhaus (19 Uhr) und Der Zauberer von Oz im Pfauen mit englischen Übertiteln (20 Uhr, laut Spielplan wenige Karten).",
-     "text_en": "Evening tips: Christmas with Mozart at the Tonhalle (17:30), the 2nd La Scintilla Concert at the Opera House (19:00) and The Wizard of Oz at the Pfauen with English surtitles (20:00, few tickets left according to the schedule)."
+     "text": "Abendtipps: Weihnachten mit Mozart in der Tonhalle (17:30) und 2. La Scintilla Konzert im Opernhaus (19 Uhr). Der Zauberer von Oz im Pfauen (20 Uhr, englische Übertitel) ist laut Spielplan ausverkauft, Restkarten an der Abendkasse.",
+     "text_en": "Evening tips: Christmas with Mozart at the Tonhalle (17:30) and the 2nd La Scintilla Concert at the Opera House (19:00). The Wizard of Oz at the Pfauen (20:00, English surtitles) is sold out according to the schedule, returns at the box office."
     }
    ],
    "events": [
@@ -812,9 +814,8 @@
      "title_en": "The Wizard of Oz",
      "venue": "Schauspielhaus Zürich, Pfauen",
      "cat": "Show & Bühne",
-     "pick": true,
-     "note": "Mit englischen Übertiteln. Migros-Theatermontag: laut Spielplan alle Karten 50 Prozent günstiger, wenige Karten.",
-     "note_en": "With English surtitles. Migros Theatre Monday: all tickets 50% off according to the schedule, few tickets left.",
+     "note": "Mit englischen Übertiteln. Migros-Theatermontag mit 50 Prozent auf alle Karten. Laut Spielplan ausverkauft, Restkarten an der Abendkasse.",
+     "note_en": "With English surtitles. Migros Theatre Monday with 50% off all tickets. Sold out according to the schedule, returns at the box office.",
      "url": "https://www.schauspielhaus.ch/en/spielplan"
     },
     {
@@ -834,19 +835,19 @@
   {
    "date": "2026-12-22",
    "weather": {
-    "summary": "Schneeschauer",
-    "summary_en": "Snow showers",
-    "min": -1,
-    "max": 4,
-    "rain_mm": 7.2,
-    "wind_kmh": 9,
+    "summary": "Bedeckt",
+    "summary_en": "Overcast",
+    "min": 0,
+    "max": 2,
+    "rain_mm": 0.0,
+    "wind_kmh": 4,
     "source": "https://meteo-ch.ch/de/previsions-15-jours/zurich.html"
    },
    "hints": [
     {
-     "level": "warn",
-     "text": "Schneeschauer bei -1 bis 4 °C und rund 7 mm Niederschlag: Schirme bereitstellen, Gäste auf möglicherweise glatte Wege hinweisen und für Taxis mehr Zeit einplanen. Für Märkte den überdachten Polarzauber im HB empfehlen (heute bis 21 Uhr).",
-     "text_en": "Snow showers at -1 to 4 °C with around 7 mm of precipitation: have umbrellas ready, warn guests that paths may be slippery and allow extra time for taxis. For markets recommend the covered Polarzauber at the main station (open until 21:00 today)."
+     "level": "info",
+     "text": "Bedeckt und trocken bei 0 bis 2 °C, kaum Wind: kalter Tag, warme Kleidung für Märkte und Stadtbummel empfehlen. Polarzauber im HB heute bis 21 Uhr.",
+     "text_en": "Overcast and dry at 0 to 2 °C, hardly any wind: a cold day, recommend warm clothing for markets and city walks. Polarzauber at the main station open until 21:00 today."
     },
     {
      "level": "info",
@@ -1531,13 +1532,13 @@
    {
     "date": "2026-12-20",
     "time": "17:00",
-    "title": "Händels Messiah",
+    "title": "Händels Messiah mit dem Schweizer Jugendchor",
     "venue": "Tonhalle Zürich, Grosser Saal",
     "cat": "Klassik & Oper",
     "pick": true,
     "note": "Schweizer Jugendchor und La Cetra Barockorchester Basel, Leitung Nicolas Fink, mit Miriam Feuersinger.",
-    "url": "https://bachtrack.com/de_DE/venue/tonhalle-zurich",
-    "title_en": "Handel's Messiah",
+    "url": "https://www.srf.ch/radio-srf-2-kultur/srf-kulturclub/20-dezember-2026-der-schweizer-jugendchor-singt-haendel-in-der-tonhalle-zuerich",
+    "title_en": "Handel's Messiah with the Swiss Youth Choir",
     "venue_en": "Tonhalle Zürich, main hall",
     "note_en": "Swiss Youth Choir and La Cetra Baroque Orchestra Basel, conducted by Nicolas Fink, with Miriam Feuersinger."
    },
@@ -1637,8 +1638,8 @@
     "title_en": "The Wizard of Oz with English surtitles",
     "venue": "Schauspielhaus Zürich, Pfauen",
     "cat": "Show & Bühne",
-    "note": "Migros-Theatermontag: laut Spielplan alle Karten 50 % günstiger, wenige Karten.",
-    "note_en": "Migros Theatre Monday: all tickets 50% off according to the schedule, few tickets left.",
+    "note": "Migros-Theatermontag mit 50 Prozent auf alle Karten. Laut Spielplan ausverkauft, Restkarten an der Abendkasse.",
+    "note_en": "Migros Theatre Monday with 50% off all tickets. Sold out according to the schedule, returns at the box office.",
     "url": "https://www.schauspielhaus.ch/en/spielplan"
    },
    {
@@ -1748,10 +1749,10 @@
     "title": "Der Zauberer von Oz mit englischen Übertiteln",
     "venue": "Schauspielhaus Zürich, Pfauen",
     "cat": "Show & Bühne",
-    "note": "Laut Spielplan wenige Karten.",
+    "note": "Laut Spielplan ausverkauft, Restkarten an der Abendkasse.",
     "url": "https://www.schauspielhaus.ch/en/spielplan/38226/der-zauberer-von-oz",
     "title_en": "Der Zauberer von Oz (The Wizard of Oz) with English surtitles",
-    "note_en": "Few tickets left according to the schedule."
+    "note_en": "Sold out according to the schedule, returns at the box office."
    },
    {
     "date": "2026-12-27",
@@ -1944,6 +1945,17 @@
     "title_en": "Alice in Wonderland (children's opera)",
     "venue_en": "Zurich Opera House, main stage",
     "note_en": "In German with German surtitles."
+   },
+   {
+    "date": "2027-01-02",
+    "time": "20:00",
+    "title": "Der Zauberer von Oz mit englischen Übertiteln",
+    "title_en": "Der Zauberer von Oz (The Wizard of Oz) with English surtitles",
+    "venue": "Schauspielhaus Zürich, Pfauen",
+    "cat": "Show & Bühne",
+    "note": "Laut Spielplan wenige Karten.",
+    "note_en": "Few tickets left according to the schedule.",
+    "url": "https://www.schauspielhaus.ch/en/spielplan"
    }
   ],
   "holidays": [
@@ -2442,8 +2454,14 @@
      {
       "cinema": "blue Cinema Capitol",
       "times": "18:30"
+     },
+     {
+      "cinema": "Xenix",
+      "times": "18:15"
      }
-    ]
+    ],
+    "note": "Im Xenix laut Programm mit deutschen Untertiteln (E/d).",
+    "note_en": "At Xenix with German subtitles only (E/d) according to the programme."
    },
    {
     "title": "The Cat in the Hat",
