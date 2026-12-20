@@ -1,23 +1,24 @@
 {
  "version": 1,
- "updated": "2026-12-20T05:43:10+01:00",
+ "updated": "2026-12-20T13:43:20+01:00",
  "days": [
   {
    "date": "2026-12-20",
    "weather": {
-    "summary": "Regenschauer",
-    "summary_en": "Rain showers",
+    "summary": "Starker Nieselregen",
+    "summary_en": "Heavy drizzle",
     "min": 2,
-    "max": 7,
-    "rain_mm": 7.6,
+    "max": 6,
+    "rain_mm": 7.4,
     "wind_kmh": 8,
-    "source": "https://meteo-ch.ch/de/previsions-15-jours/zurich.html"
+    "source": "https://meteo-ch.ch/de/previsions-15-jours/zurich.html",
+    "sunset": "16:37"
    },
    "hints": [
     {
      "level": "warn",
-     "text": "Regenschauer bei 2 bis 7 °C und rund 8 mm Niederschlag: Schirme bereitstellen und für Märkte den überdachten Polarzauber im HB empfehlen (heute bis 21 Uhr).",
-     "text_en": "Rain showers at 2 to 7 °C and around 8 mm of rain: have umbrellas ready and recommend the covered Polarzauber at the main station for markets (open until 21:00 today)."
+     "text": "Starker Nieselregen bei 2 bis 6 °C und rund 7 mm Niederschlag: Schirme bereitstellen und für Märkte den überdachten Polarzauber im HB empfehlen (heute bis 21 Uhr). Sonnenuntergang um 16:37.",
+     "text_en": "Heavy drizzle at 2 to 6 °C and around 7 mm of rain: have umbrellas ready and recommend the covered Polarzauber at the main station for markets (open until 21:00 today). Sunset at 16:37."
     },
     {
      "level": "info",
@@ -26,8 +27,8 @@
     },
     {
      "level": "warn",
-     "text": "Dichter Konzertabend: um 17 Uhr Messiah in der Tonhalle, Zürcher Sängerknaben im Fraumünster und Kerzenlicht-Konzert im Neumünster. Die Premiere von La traviata (18 Uhr) ist laut Spielplan inzwischen ausverkauft, Hermanos Gutiérrez im Kaufleuten laut Veranstalter ebenfalls. Taxis früh vorbestellen.",
-     "text_en": "Busy concert evening: at 17:00 Messiah at the Tonhalle, the Zurich Boys' Choir at the Fraumünster and a candlelight concert at the Neumünster. The La traviata premiere (18:00) is now sold out according to the schedule, and so is Hermanos Gutiérrez at Kaufleuten according to the organiser. Pre-book taxis early."
+     "text": "Dichter Konzertabend: um 17 Uhr Messiah in der Tonhalle, Zürcher Sängerknaben im Fraumünster und Kerzenlicht-Konzert im Neumünster. Für die Premiere von La traviata (18 Uhr) zeigt der Spielplan wieder Karten, Hermanos Gutiérrez im Kaufleuten ist laut Veranstalter ausverkauft. Taxis früh vorbestellen.",
+     "text_en": "Busy concert evening: at 17:00 Messiah at the Tonhalle, the Zurich Boys' Choir at the Fraumünster and a candlelight concert at the Neumünster. The schedule now shows tickets again for the La traviata premiere (18:00); Hermanos Gutiérrez at Kaufleuten is sold out according to the organiser. Pre-book taxis early."
     }
    ],
    "events": [
@@ -115,9 +116,11 @@
      "venue_en": "Zurich Opera House, main stage",
      "cat": "Klassik & Oper",
      "pick": true,
-     "note": "Italienisch mit deutschen und englischen Übertiteln. Laut Spielplan (Stand 19.12.) ausverkauft, Restkarten nach Verfügbarkeit an der Abendkasse.",
-     "note_en": "Sung in Italian with German and English surtitles. Sold out according to the schedule (as of 19 Dec), returns subject to availability at the box office.",
-     "url": "https://www.opernhaus.ch/en/spielplan/calendar/la-traviata-1/"
+     "note": "Italienisch mit deutschen und englischen Übertiteln. Laut Spielplan (Stand 20.12.) Karten erhältlich.",
+     "note_en": "Sung in Italian with German and English surtitles. Tickets available according to the schedule (as of 20 Dec).",
+     "url": "https://www.opernhaus.ch/en/spielplan/calendar/la-traviata-1/",
+     "check": "Am Vortag war die Vorstellung als ausverkauft gemeldet, Verfügbarkeit kurzfristig beim Opernhaus bestätigen.",
+     "check_en": "The day before, the performance was listed as sold out; confirm availability with the Opera House at short notice."
     },
     {
      "time": "20:00",
@@ -144,19 +147,19 @@
   {
    "date": "2026-12-21",
    "weather": {
-    "summary": "Leichter Nieselregen",
-    "summary_en": "Light drizzle",
+    "summary": "Nieselregen",
+    "summary_en": "Drizzle",
     "min": 2,
-    "max": 6,
-    "rain_mm": 0.6,
+    "max": 5,
+    "rain_mm": 2.0,
     "wind_kmh": 11,
     "source": "https://meteo-ch.ch/de/previsions-15-jours/zurich.html"
    },
    "hints": [
     {
      "level": "info",
-     "text": "Leichter Nieselregen bei 2 bis 6 °C und kaum Niederschlag (0,6 mm), Wind um 11 km/h.",
-     "text_en": "Light drizzle at 2 to 6 °C with little rain (0.6 mm), wind around 11 km/h."
+     "text": "Nieselregen bei 2 bis 5 °C und rund 2 mm Niederschlag, Wind um 11 km/h: Schirme bereitstellen.",
+     "text_en": "Drizzle at 2 to 5 °C and around 2 mm of rain, wind around 11 km/h: have umbrellas ready."
     },
     {
      "level": "info",
@@ -275,19 +278,19 @@
   {
    "date": "2026-12-22",
    "weather": {
-    "summary": "Leichter Schneefall",
-    "summary_en": "Light snow",
+    "summary": "Bedeckt",
+    "summary_en": "Overcast",
     "min": 0,
     "max": 3,
-    "rain_mm": 2.1,
-    "wind_kmh": 9,
+    "rain_mm": 0.0,
+    "wind_kmh": 5,
     "source": "https://meteo-ch.ch/de/previsions-15-jours/zurich.html"
    },
    "hints": [
     {
-     "level": "warn",
-     "text": "Leichter Schneefall bei 0 bis 3 °C und rund 2 mm Niederschlag: Gäste auf möglicherweise rutschige Wege hinweisen, Schirme bereitstellen und für Abendtermine Taxis früh vorbestellen.",
-     "text_en": "Light snow at 0 to 3 °C and around 2 mm of precipitation: warn guests about possibly slippery paths, have umbrellas ready and pre-book taxis early for evening plans."
+     "level": "info",
+     "text": "Bedeckt und trocken bei 0 bis 3 °C, kaum Wind: Gästen warme Kleidung empfehlen.",
+     "text_en": "Overcast and dry at 0 to 3 °C with hardly any wind: recommend warm clothing to guests."
     },
     {
      "level": "info",
@@ -382,16 +385,16 @@
     "summary": "Leichter Nieselregen",
     "summary_en": "Light drizzle",
     "min": 2,
-    "max": 6,
-    "rain_mm": 1.5,
-    "wind_kmh": 8,
+    "max": 5,
+    "rain_mm": 1.0,
+    "wind_kmh": 13,
     "source": "https://meteo-ch.ch/de/previsions-15-jours/zurich.html"
    },
    "hints": [
     {
      "level": "info",
-     "text": "Letzter Markttag für Bellevue Noël, Dörfli, Singing Christmas Tree und Weihnachtsallee. Polarzauber und Münsterhof bleiben bis 24.12. offen. Leichter Nieselregen bei 2 bis 6 °C.",
-     "text_en": "Last market day for Bellevue Noël, Dörfli, the Singing Christmas Tree and the Weihnachtsallee. Polarzauber and Münsterhof stay open until 24 Dec. Light drizzle at 2 to 6 °C."
+     "text": "Letzter Markttag für Bellevue Noël, Dörfli, Singing Christmas Tree und Weihnachtsallee. Polarzauber und Münsterhof bleiben bis 24.12. offen. Leichter Nieselregen bei 2 bis 5 °C.",
+     "text_en": "Last market day for Bellevue Noël, Dörfli, the Singing Christmas Tree and the Weihnachtsallee. Polarzauber and Münsterhof stay open until 24 Dec. Light drizzle at 2 to 5 °C."
     },
     {
      "level": "warn",
@@ -400,8 +403,8 @@
     },
     {
      "level": "info",
-     "text": "La traviata (20 Uhr) laut Spielplan ausverkauft. Mit Karten laut Spielplan: Die Dreigroschenoper mit englischen Übertiteln im Pfauen (19:30).",
-     "text_en": "La traviata (20:00) is sold out according to the schedule. With tickets according to the schedule: Die Dreigroschenoper with English surtitles at the Pfauen (19:30)."
+     "text": "Mit Karten laut Spielplan: La traviata im Opernhaus (20 Uhr) und Die Dreigroschenoper mit englischen Übertiteln im Pfauen (19:30).",
+     "text_en": "With tickets according to the schedule: La traviata at the Opera House (20:00) and Die Dreigroschenoper with English surtitles at the Pfauen (19:30)."
     }
    ],
    "events": [
@@ -493,9 +496,11 @@
      "venue": "Opernhaus Zürich, Hauptbühne",
      "venue_en": "Zurich Opera House, main stage",
      "cat": "Klassik & Oper",
-     "note": "Laut Spielplan ausverkauft, Restkarten nach Verfügbarkeit an der Abendkasse.",
-     "note_en": "Sold out according to the schedule, returns subject to availability at the box office.",
-     "url": "https://www.opernhaus.ch/en/spielplan/calendar/la-traviata-1/"
+     "note": "Italienisch mit deutschen und englischen Übertiteln. Laut Spielplan (Stand 20.12.) Karten erhältlich.",
+     "note_en": "Sung in Italian with German and English surtitles. Tickets available according to the schedule (as of 20 Dec).",
+     "url": "https://www.opernhaus.ch/en/spielplan/calendar/la-traviata-1/",
+     "check": "Verfügbarkeit kurzfristig beim Opernhaus bestätigen.",
+     "check_en": "Confirm availability with the Opera House at short notice."
     },
     {
      "time": "20:30",
@@ -512,12 +517,12 @@
   {
    "date": "2026-12-24",
    "weather": {
-    "summary": "Leichter Nieselregen",
-    "summary_en": "Light drizzle",
-    "min": 3,
-    "max": 10,
-    "rain_mm": 0.4,
-    "wind_kmh": 22,
+    "summary": "Starker Nieselregen",
+    "summary_en": "Heavy drizzle",
+    "min": 4,
+    "max": 6,
+    "rain_mm": 16.9,
+    "wind_kmh": 23,
     "source": "https://meteo-ch.ch/de/previsions-15-jours/zurich.html"
    },
    "hints": [
@@ -527,9 +532,9 @@
      "text_en": "Christmas Eve: public holiday from midday. Polarzauber at the main station 11:00 to 16:00, last day at Münsterhof. Kunsthaus 10:00 to 16:00, Lindt Home of Chocolate until 16:00, ShopVille at the main station 9:00 to 18:00. No performance at the Opera House."
     },
     {
-     "level": "info",
-     "text": "Mild, aber windig: 3 bis 10 °C, Wind um 22 km/h, kaum Niederschlag.",
-     "text_en": "Mild but windy: 3 to 10 °C, wind around 22 km/h, hardly any rain."
+     "level": "warn",
+     "text": "Starker Regen mit rund 17 mm Niederschlag bei 4 bis 6 °C und Wind um 23 km/h: Schirme bereitstellen und für den Abend Taxis früh vorbestellen.",
+     "text_en": "Heavy rain with around 17 mm at 4 to 6 °C and wind around 23 km/h: have umbrellas ready and pre-book taxis early for the evening."
     },
     {
      "level": "info",
@@ -608,10 +613,10 @@
    "weather": {
     "summary": "Leichter Nieselregen",
     "summary_en": "Light drizzle",
-    "min": 3,
+    "min": 4,
     "max": 6,
-    "rain_mm": 2.4,
-    "wind_kmh": 16,
+    "rain_mm": 2.9,
+    "wind_kmh": 6,
     "source": "https://meteo-ch.ch/de/previsions-15-jours/zurich.html"
    },
    "hints": [
@@ -704,24 +709,24 @@
   {
    "date": "2026-12-26",
    "weather": {
-    "summary": "Leichter Nieselregen",
-    "summary_en": "Light drizzle",
-    "min": 0,
-    "max": 3,
-    "rain_mm": 0.6,
-    "wind_kmh": 5,
+    "summary": "Bedeckt",
+    "summary_en": "Overcast",
+    "min": 5,
+    "max": 7,
+    "rain_mm": 0.0,
+    "wind_kmh": 8,
     "source": "https://meteo-ch.ch/de/previsions-15-jours/zurich.html"
    },
    "hints": [
     {
      "level": "warn",
-     "text": "Stephanstag ist Feiertag. Im Opernhaus Manon Lescaut (13 Uhr, letzte Vorstellung) und Romeo und Julia (19:30), laut Spielplan beide ausverkauft. Lindt Home of Chocolate geschlossen, ShopVille im HB 9 bis 20 Uhr.",
-     "text_en": "St Stephen's Day is a public holiday. At the Opera House Manon Lescaut (13:00, last performance) and Romeo und Julia (19:30), both sold out according to the schedule. Lindt Home of Chocolate closed, ShopVille at the main station 9:00 to 20:00."
+     "text": "Stephanstag ist Feiertag. Im Opernhaus Manon Lescaut (13 Uhr, letzte Vorstellung, laut Spielplan ausverkauft) und Romeo und Julia (19:30, laut Spielplan Karten). Lindt Home of Chocolate geschlossen, ShopVille im HB 9 bis 20 Uhr.",
+     "text_en": "St Stephen's Day is a public holiday. At the Opera House Manon Lescaut (13:00, last performance, sold out according to the schedule) and Romeo und Julia (19:30, tickets according to the schedule). Lindt Home of Chocolate closed, ShopVille at the main station 9:00 to 20:00."
     },
     {
      "level": "info",
-     "text": "Kalt bei 0 bis 3 °C mit leichtem Nieselregen (0,6 mm) und kaum Wind: Gästen warme Kleidung empfehlen.",
-     "text_en": "Cold at 0 to 3 °C with light drizzle (0.6 mm) and hardly any wind: recommend warm clothing to guests."
+     "text": "Bedeckt und trocken bei 5 bis 7 °C, kaum Wind.",
+     "text_en": "Overcast and dry at 5 to 7 °C with hardly any wind."
     },
     {
      "level": "info",
@@ -840,9 +845,10 @@
      "venue": "Opernhaus Zürich, Hauptbühne",
      "venue_en": "Zurich Opera House, main stage",
      "cat": "Klassik & Oper",
-     "note": "Ballett von Cathy Marston. Laut Spielplan ausverkauft, Restkarten nach Verfügbarkeit an der Abendkasse. Letzte Vorstellung am 27.12.",
-     "note_en": "Ballet by Cathy Marston. Sold out according to the schedule, returns subject to availability at the box office. Last performance on 27 Dec.",
-     "url": "https://www.opernhaus.ch/en/spielplan/calendar/romeo-und-julia-1/"
+     "note": "Ballett von Cathy Marston. Laut Spielplan (Stand 20.12.) Karten erhältlich. Letzte Vorstellung am 27.12. um 20 Uhr, laut Spielplan ausverkauft.",
+     "note_en": "Ballet by Cathy Marston. Tickets available according to the schedule (as of 20 Dec). Last performance on 27 Dec at 20:00, sold out according to the schedule.",
+     "url": "https://www.opernhaus.ch/en/spielplan/calendar/romeo-und-julia-1/",
+     "pick": true
     }
    ]
   }
@@ -1044,14 +1050,14 @@
    "title_en": "Huîtres & Bulles at Philosophe",
    "venue": "Mère Catherine, Altstadt",
    "venue_en": "Mère Catherine, Old Town",
-   "dates": "laut Agenda u. a. 19., 20., 24. und 25.12.2026, jeweils 15 bis 22 Uhr",
-   "dates_en": "according to the listings incl. 19, 20, 24 and 25 Dec 2026, 15:00 to 22:00",
+   "dates": "laut Agenda u. a. 19., 20., 24., 25. und 26.12.2026, jeweils 15 bis 22 Uhr",
+   "dates_en": "according to the listings incl. 19, 20, 24, 25 and 26 Dec 2026, 15:00 to 22:00",
    "cat": "Kulinarik",
    "note": "Austern und Weine, dazu ein Austern-Spezialangebot mit Champagner.",
    "note_en": "Oysters and wines, plus an oyster special with champagne.",
    "check": "Laufzeit und Ruhetage in der Agenda nicht angegeben.",
    "check_en": "Run and closing days not given in the listings.",
-   "url": "https://zuri.net/de/zurich/agenda/25-12-2026"
+   "url": "https://zuri.net/de/zurich/agenda/26-12-2026"
   }
  ],
  "preview": [
@@ -1348,10 +1354,12 @@
     "title": "Premiere: La traviata",
     "venue": "Opernhaus Zürich, Hauptbühne",
     "cat": "Klassik & Oper",
-    "note": "Italienisch mit deutschen und englischen Übertiteln. Laut Spielplan (Stand 19.12.) ausverkauft, Restkarten nach Verfügbarkeit an der Abendkasse. Auch die Vorstellungen am 23.12. und 29.12. sind laut Spielplan ausverkauft; Januar-Termine beim Opernhaus prüfen.",
+    "note": "Italienisch mit deutschen und englischen Übertiteln. Laut Spielplan (Stand 20.12.) Karten erhältlich, ebenso am 23.12. Ausverkauft laut Spielplan: 29.12., 1.1. und 3.1. (Restkarten nach Verfügbarkeit an der Abendkasse). Am 6.1. wieder Karten.",
     "url": "https://www.opernhaus.ch/en/spielplan/calendar/la-traviata-1/",
     "venue_en": "Zurich Opera House, main stage",
-    "note_en": "Sung in Italian with German and English surtitles. Sold out according to the schedule (as of 19 Dec), returns subject to availability at the box office. The performances on 23 and 29 Dec are also sold out according to the schedule; check January dates with the Opera House."
+    "note_en": "Sung in Italian with German and English surtitles. Tickets available according to the schedule (as of 20 Dec), also on 23 Dec. Sold out according to the schedule: 29 Dec, 1 Jan and 3 Jan (returns subject to availability at the box office). Tickets again on 6 Jan.",
+    "check": "Verfügbarkeit kurzfristig beim Opernhaus bestätigen.",
+    "check_en": "Confirm availability with the Opera House at short notice."
    },
    {
     "date": "2026-12-20",
@@ -1485,9 +1493,11 @@
     "venue": "Opernhaus Zürich, Hauptbühne",
     "venue_en": "Zurich Opera House, main stage",
     "cat": "Klassik & Oper",
-    "note": "Laut Spielplan (Stand 19.12.) ausverkauft, Restkarten nach Verfügbarkeit an der Abendkasse. Auch der 29.12. ist laut Spielplan ausverkauft.",
-    "note_en": "Sold out according to the schedule (as of 19 Dec), returns subject to availability at the box office. 29 Dec is also sold out according to the schedule.",
-    "url": "https://www.opernhaus.ch/en/spielplan/calendar/la-traviata-1/"
+    "note": "Laut Spielplan (Stand 20.12.) Karten erhältlich. Der 29.12. ist laut Spielplan ausverkauft.",
+    "note_en": "Tickets available according to the schedule (as of 20 Dec). 29 Dec is sold out according to the schedule.",
+    "url": "https://www.opernhaus.ch/en/spielplan/calendar/la-traviata-1/",
+    "check": "Verfügbarkeit kurzfristig beim Opernhaus bestätigen.",
+    "check_en": "Confirm availability with the Opera House at short notice."
    },
    {
     "date": "2026-12-24",
@@ -1566,8 +1576,8 @@
     "venue": "Opernhaus Zürich, Hauptbühne",
     "venue_en": "Zurich Opera House, main stage",
     "cat": "Klassik & Oper",
-    "note": "Laut Spielplan ausverkauft, Restkarten nach Verfügbarkeit an der Abendkasse. Letzte Vorstellung am 27.12. um 20 Uhr, ebenfalls ausverkauft.",
-    "note_en": "Sold out according to the schedule, returns subject to availability at the box office. Last performance on 27 Dec at 20:00, also sold out.",
+    "note": "Laut Spielplan (Stand 20.12.) Karten erhältlich. Letzte Vorstellung am 27.12. um 20 Uhr, laut Spielplan ausverkauft (Restkarten nach Verfügbarkeit an der Abendkasse).",
+    "note_en": "Tickets available according to the schedule (as of 20 Dec). Last performance on 27 Dec at 20:00, sold out according to the schedule (returns subject to availability at the box office).",
     "url": "https://www.opernhaus.ch/en/spielplan/calendar/romeo-und-julia-1/"
    },
    {
@@ -1792,15 +1802,26 @@
     "note": "Laut Spielplan wenige Karten.",
     "note_en": "Few tickets left according to the schedule.",
     "url": "https://www.schauspielhaus.ch/en/spielplan"
+   },
+   {
+    "date": "2027-01-06",
+    "time": "19:00",
+    "title": "La traviata (Giuseppe Verdi)",
+    "venue": "Opernhaus Zürich, Hauptbühne",
+    "venue_en": "Zurich Opera House, main stage",
+    "cat": "Klassik & Oper",
+    "note": "Italienisch mit deutschen und englischen Übertiteln. Laut Spielplan Karten erhältlich.",
+    "note_en": "Sung in Italian with German and English surtitles. Tickets available according to the schedule.",
+    "url": "https://www.opernhaus.ch/en/spielplan/calendar/la-traviata-1/"
    }
   ],
   "holidays": [
    {
     "date": "2026-12-20",
     "label": "4. Advent",
-    "text": "Letzter Sonntagsverkauf 11 bis 18 Uhr. Um 17 Uhr Messiah in der Tonhalle und die Zürcher Sängerknaben im Fraumünster, um 18 Uhr Premiere von La traviata im Opernhaus (laut Spielplan inzwischen ausverkauft). Uetliberg Winter Magic zum letzten Mal.",
+    "text": "Letzter Sonntagsverkauf 11 bis 18 Uhr. Um 17 Uhr Messiah in der Tonhalle und die Zürcher Sängerknaben im Fraumünster, um 18 Uhr Premiere von La traviata im Opernhaus (laut Spielplan Karten). Uetliberg Winter Magic zum letzten Mal.",
     "url": "https://www.zuerich.com/de/besuchen/oeffnungszeiten-festtage",
-    "text_en": "Last Sunday shopping 11:00 to 18:00. At 17:00 Messiah at the Tonhalle and the Zurich Boys' Choir at the Fraumünster, at 18:00 the La traviata premiere at the Opera House (now sold out according to the schedule). Last day of Uetliberg Winter Magic.",
+    "text_en": "Last Sunday shopping 11:00 to 18:00. At 17:00 Messiah at the Tonhalle and the Zurich Boys' Choir at the Fraumünster, at 18:00 the La traviata premiere at the Opera House (tickets according to the schedule). Last day of Uetliberg Winter Magic.",
     "label_en": "4th Sunday of Advent"
    },
    {
@@ -1814,9 +1835,9 @@
    {
     "date": "2026-12-24",
     "label": "Heiligabend",
-    "text": "Heiligabend ist in Zürich ab Mittag Feiertag. Polarzauber im HB 11 bis 16 Uhr, Münsterhof offen. Kunsthaus 10 bis 16 Uhr. Keine Vorstellung im Opernhaus. Circus Conelli um 11 und 15 Uhr. Messe auf Englisch um 19 Uhr in St. Anton, mit Krippenspiel. Lindt Home of Chocolate bis 16 Uhr. ShopVille im HB 9 bis 18 Uhr.",
+    "text": "Heiligabend ist in Zürich ab Mittag Feiertag. Polarzauber im HB 11 bis 16 Uhr, Münsterhof offen. Kunsthaus 10 bis 16 Uhr. Keine Vorstellung im Opernhaus. Circus Conelli um 11 und 15 Uhr. Messe auf Englisch um 19 Uhr in St. Anton, mit Krippenspiel. Lindt Home of Chocolate bis 16 Uhr. ShopVille im HB 9 bis 18 Uhr. Laut Prognose starker Regen und Wind, Taxis früh vorbestellen.",
     "url": "https://www.swissactivities.com/en-ch/christmas-markets/zurich/",
-    "text_en": "Christmas Eve is a public holiday in Zurich from midday. Polarzauber at the main station 11:00 to 16:00, Münsterhof open. Kunsthaus 10:00 to 16:00. No performance at the Opera House. Circus Conelli at 11:00 and 15:00. Mass in English at 19:00 at St. Anton's Church, with a Nativity Play. Lindt Home of Chocolate until 16:00. ShopVille at the main station 9:00 to 18:00.",
+    "text_en": "Christmas Eve is a public holiday in Zurich from midday. Polarzauber at the main station 11:00 to 16:00, Münsterhof open. Kunsthaus 10:00 to 16:00. No performance at the Opera House. Circus Conelli at 11:00 and 15:00. Mass in English at 19:00 at St. Anton's Church, with a Nativity Play. Lindt Home of Chocolate until 16:00. ShopVille at the main station 9:00 to 18:00. Heavy rain and wind forecast; pre-book taxis early.",
     "label_en": "Christmas Eve"
    },
    {
@@ -1830,9 +1851,9 @@
    {
     "date": "2026-12-26",
     "label": "Stephanstag",
-    "text": "Feiertag. Opernhaus mit Manon Lescaut (13 Uhr, letzte Vorstellung) und Romeo und Julia (19:30), laut Spielplan beide ausverkauft. Circus Conelli um 11, 15 und 19 Uhr. Lindt Home of Chocolate geschlossen. ShopVille im HB 9 bis 20 Uhr. In der Tonhalle festliche Matinee um 11:15.",
+    "text": "Feiertag. Opernhaus mit Manon Lescaut (13 Uhr, letzte Vorstellung, laut Spielplan ausverkauft) und Romeo und Julia (19:30, laut Spielplan Karten). Circus Conelli um 11, 15 und 19 Uhr. Lindt Home of Chocolate geschlossen. ShopVille im HB 9 bis 20 Uhr. In der Tonhalle festliche Matinee um 11:15.",
     "url": "https://www.opernhaus.ch/en/spielplan/calendar/",
-    "text_en": "Public holiday. Opera House with Manon Lescaut (13:00, last performance) and Romeo und Julia (19:30), both sold out according to the schedule. Circus Conelli at 11:00, 15:00 and 19:00. Lindt Home of Chocolate closed. ShopVille at the main station 9:00 to 20:00. Festive matinee at the Tonhalle at 11:15.",
+    "text_en": "Public holiday. Opera House with Manon Lescaut (13:00, last performance, sold out according to the schedule) and Romeo und Julia (19:30, tickets according to the schedule). Circus Conelli at 11:00, 15:00 and 19:00. Lindt Home of Chocolate closed. ShopVille at the main station 9:00 to 20:00. Festive matinee at the Tonhalle at 11:15.",
     "label_en": "St Stephen's Day"
    },
    {
@@ -2112,19 +2133,19 @@
     "shows": [
      {
       "cinema": "blue Cinema Abaton",
-      "times": "10:00, 13:30, 16:15, 17:00, 19:45, 20:15, 20:45"
+      "times": "16:15, 17:00, 19:45, 20:15, 20:45"
      },
      {
       "cinema": "blue Cinema Corso",
-      "times": "13:15, 16:45, 20:15"
+      "times": "16:45, 20:15"
      },
      {
       "cinema": "Houdini",
-      "times": "14:10, 17:20, 20:30, 20:40"
+      "times": "17:20, 20:30, 20:40"
      }
     ],
-    "note": "Auch in der Arena (10:50, 13:50, 16:25, 17:10, 19:50, 20:30), im Capitol (17:15, 20:00) und im KinoKoni (15:40, 16:30, 20:00).",
-    "note_en": "Also at Arena (10:50, 13:50, 16:25, 17:10, 19:50, 20:30), Capitol (17:15, 20:00) and KinoKoni (15:40, 16:30, 20:00)."
+    "note": "Auch in der Arena (13:50, 16:25, 17:10, 19:50, 20:30), im Capitol (17:15, 20:00) und im KinoKoni (15:40, 16:30, 20:00).",
+    "note_en": "Also at Arena (13:50, 16:25, 17:10, 19:50, 20:30), Capitol (17:15, 20:00) and KinoKoni (15:40, 16:30, 20:00)."
    },
    {
     "title": "Avengers: Doomsday",
@@ -2133,19 +2154,19 @@
     "shows": [
      {
       "cinema": "blue Cinema Abaton",
-      "times": "11:00, 12:45, 13:40 (3D), 16:30, 17:00 (3D), 20:15"
+      "times": "13:40, 16:30, 17:00 (3D), 20:15"
      },
      {
       "cinema": "Arena Cinemas",
-      "times": "10:40, 13:45 (3D), 13:50, 16:40, 17:00 (3D), 17:15, 20:10, 20:15 (3D), 20:30"
+      "times": "13:45 (3D), 13:50, 16:40, 17:00 (3D), 17:15, 20:10, 20:15 (3D), 20:30"
      },
      {
       "cinema": "blue Cinema Corso",
-      "times": "13:25 (3D), 16:55 (3D), 20:30 (3D)"
+      "times": "16:55 (3D), 20:30 (3D)"
      }
     ],
-    "note": "Auch im Metropol (12:30, 16:15, 20:00), Capitol (13:30, 16:45, 20:30) und KinoKoni (14:20, 16:20, 19:40).",
-    "note_en": "Also at Metropol (12:30, 16:15, 20:00), Capitol (13:30, 16:45, 20:30) and KinoKoni (14:20, 16:20, 19:40)."
+    "note": "Auch im Metropol (16:15, 20:00), Capitol (16:45, 20:30) und KinoKoni (14:20, 16:20, 19:40).",
+    "note_en": "Also at Metropol (16:15, 20:00), Capitol (16:45, 20:30) and KinoKoni (14:20, 16:20, 19:40)."
    },
    {
     "title": "Wild Horse Nine",
@@ -2164,8 +2185,8 @@
       "times": "20:40"
      }
     ],
-    "note": "Neuer Film von Martin McDonagh, ab 16. Auch im KinoKoni (20:40).",
-    "note_en": "New film by Martin McDonagh, age 16+. Also at KinoKoni (20:40)."
+    "note": "Neuer Film von Martin McDonagh. Auch im KinoKoni (20:40).",
+    "note_en": "New film by Martin McDonagh. Also at KinoKoni (20:40)."
    },
    {
     "title": "You Can See Everything",
@@ -2173,7 +2194,7 @@
     "shows": [
      {
       "cinema": "Riffraff",
-      "times": "10:30, 13:30, 16:50, 19:10"
+      "times": "16:50, 19:10"
      },
      {
       "cinema": "Houdini",
@@ -2184,8 +2205,8 @@
       "times": "20:15"
      }
     ],
-    "note": "Nathan Fielder und Lance Oppenheim, 174 Minuten. Auch im Arthouse Movie (14:00), Metropol (12:55, 19:30), Arena (17:10, 19:50) und KinoKoni (13:30, 19:50).",
-    "note_en": "Nathan Fielder and Lance Oppenheim, 174 minutes. Also at Arthouse Movie (14:00), Metropol (12:55, 19:30), Arena (17:10, 19:50) and KinoKoni (13:30, 19:50)."
+    "note": "Auch im Arthouse Movie (14:00), Metropol (19:30), Arena (17:10, 19:50) und KinoKoni (19:50).",
+    "note_en": "Also at Arthouse Movie (14:00), Metropol (19:30), Arena (17:10, 19:50) and KinoKoni (19:50)."
    },
    {
     "title": "The Hunger Games: Sunrise on the Reaping",
@@ -2193,11 +2214,11 @@
     "shows": [
      {
       "cinema": "blue Cinema Abaton",
-      "times": "10:15, 14:00, 17:30, 20:00, 20:30"
+      "times": "14:00, 17:30, 20:00, 20:30"
      },
      {
       "cinema": "blue Cinema Capitol",
-      "times": "13:30, 16:30, 20:00"
+      "times": "16:30, 20:00"
      },
      {
       "cinema": "blue Cinema Corso",
@@ -2234,16 +2255,14 @@
       "times": "17:15"
      },
      {
-      "cinema": "Arena Cinemas",
-      "times": "18:10, 20:40"
+      "cinema": "KinoKoni",
+      "times": "17:50"
      },
      {
-      "cinema": "blue Cinema Capitol",
-      "times": "20:50"
+      "cinema": "Arena Cinemas",
+      "times": "18:10, 20:40"
      }
-    ],
-    "note": "Auch im KinoKoni (17:50).",
-    "note_en": "Also at KinoKoni (17:50)."
+    ]
    },
    {
     "title": "The Only Living Pickpocket in New York",
@@ -2267,19 +2286,17 @@
       "cinema": "Arena Cinemas",
       "times": "18:35"
      }
-    ]
+    ],
+    "note": "Von Ti West. Die übrigen Vorstellungen heute laufen auf Deutsch.",
+    "note_en": "By Ti West. Today's other screenings are in German."
    },
    {
-    "title": "The Cat in the Hat",
-    "version": "En/de/fr",
+    "title": "Hexed",
+    "version": "EN/de/fr",
     "shows": [
      {
       "cinema": "Arena Cinemas",
-      "times": "10:45, 15:40"
-     },
-     {
-      "cinema": "KinoKoni",
-      "times": "13:40"
+      "times": "15:20"
      }
     ]
    },
@@ -2303,7 +2320,9 @@
       "cinema": "Filmpodium",
       "times": "15:00"
      }
-    ]
+    ],
+    "note": "Klassiker von Michael Powell und Emeric Pressburger (1946).",
+    "note_en": "Classic by Michael Powell and Emeric Pressburger (1946)."
    }
   ]
  }
