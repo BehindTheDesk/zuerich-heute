@@ -1,16 +1,16 @@
 {
  "version": 1,
- "updated": "2026-12-22T05:42:56+01:00",
+ "updated": "2026-12-22T13:42:53+01:00",
  "days": [
   {
    "date": "2026-12-22",
    "weather": {
     "summary": "Bedeckt",
     "summary_en": "Overcast",
-    "min": -1,
+    "min": 0,
     "max": 3,
     "rain_mm": 0.0,
-    "wind_kmh": 4,
+    "wind_kmh": 5,
     "sunset": "16:38",
     "source": "https://meteo-ch.ch/de/previsions-15-jours/zurich.html"
    },
@@ -22,8 +22,8 @@
     },
     {
      "level": "info",
-     "text": "Bedeckt und trocken bei minus 1 bis 3 °C, kaum Wind, Sonnenuntergang 16:38: Gästen für die Märkte warme Kleidung empfehlen. Morgen letzter Tag für Bellevue Noël, Dörfli, Singing Christmas Tree und Weihnachtsallee.",
-     "text_en": "Overcast and dry at minus 1 to 3 °C with hardly any wind, sunset 16:38: recommend warm clothing for the markets. Tomorrow is the last day for Bellevue Noël, Dörfli, Singing Christmas Tree and Weihnachtsallee."
+     "text": "Bedeckt und trocken bei 0 bis 3 °C, kaum Wind, Sonnenuntergang 16:38: Gästen für die Märkte warme Kleidung empfehlen. Morgen letzter Tag für Bellevue Noël, Dörfli, Singing Christmas Tree und Weihnachtsallee.",
+     "text_en": "Overcast and dry at 0 to 3 °C with hardly any wind, sunset 16:38: recommend warm clothing for the markets. Tomorrow is the last day for Bellevue Noël, Dörfli, Singing Christmas Tree and Weihnachtsallee."
     },
     {
      "level": "info",
@@ -142,18 +142,17 @@
    "weather": {
     "summary": "Leichter Nieselregen",
     "summary_en": "Light drizzle",
-    "min": 2,
-    "max": 6,
-    "rain_mm": 0.5,
-    "wind_kmh": 10,
-    "sunset": "16:39",
+    "min": 1,
+    "max": 5,
+    "rain_mm": 1.3,
+    "wind_kmh": 8,
     "source": "https://meteo-ch.ch/de/previsions-15-jours/zurich.html"
    },
    "hints": [
     {
      "level": "info",
-     "text": "Letzter Markttag für Bellevue Noël, Dörfli, Singing Christmas Tree und Weihnachtsallee. Polarzauber und Münsterhof bleiben bis 24.12. offen. Leichter Nieselregen bei 2 bis 6 °C.",
-     "text_en": "Last market day for Bellevue Noël, Dörfli, the Singing Christmas Tree and the Weihnachtsallee. Polarzauber and Münsterhof stay open until 24 Dec. Light drizzle at 2 to 6 °C."
+     "text": "Letzter Markttag für Bellevue Noël, Dörfli, Singing Christmas Tree und Weihnachtsallee. Polarzauber und Münsterhof bleiben bis 24.12. offen. Am Vormittag etwas Regen, laut MeteoNews am Nachmittag trocken mit etwas Sonne, 1 bis 5 °C.",
+     "text_en": "Last market day for Bellevue Noël, Dörfli, the Singing Christmas Tree and the Weihnachtsallee. Polarzauber and Münsterhof stay open until 24 Dec. A little rain in the morning, according to MeteoNews dry with some sun in the afternoon, 1 to 5 °C."
     },
     {
      "level": "warn",
@@ -162,8 +161,8 @@
     },
     {
      "level": "info",
-     "text": "La traviata (20 Uhr) ist laut Spielplan inzwischen ausverkauft, Restkarten nur nach Verfügbarkeit an der Abendkasse. Alternativen: Die Dreigroschenoper mit englischen Übertiteln (19:30, laut Spielplan Karten) und Weihnachten mit Mozart in der Tonhalle (13 und 16:30 Uhr).",
-     "text_en": "La traviata (20:00) is now sold out according to the schedule, returns only subject to availability at the box office. Alternatives: Die Dreigroschenoper with English surtitles (19:30, tickets according to the schedule) and Christmas with Mozart at the Tonhalle (13:00 and 16:30)."
+     "text": "La traviata (20 Uhr): Der Kalender des Opernhauses zeigt ausverkauft, die Stückseite noch Karten. Vor einer Zusage beim Opernhaus bestätigen. Alternativen: Die Dreigroschenoper mit englischen Übertiteln (19:30, laut Spielplan Karten) und Weihnachten mit Mozart in der Tonhalle (13 und 16:30 Uhr).",
+     "text_en": "La traviata (20:00): the Opera House calendar shows sold out, while the production page still shows tickets. Confirm with the Opera House before promising seats. Alternatives: Die Dreigroschenoper with English surtitles (19:30, tickets according to the schedule) and Christmas with Mozart at the Tonhalle (13:00 and 16:30)."
     }
    ],
    "events": [
@@ -264,11 +263,11 @@
      "venue": "Opernhaus Zürich, Hauptbühne",
      "venue_en": "Zurich Opera House, main stage",
      "cat": "Klassik & Oper",
-     "note": "Italienisch mit deutschen und englischen Übertiteln. Laut Spielplan (Stand 21.12.) ausverkauft, Restkarten nach Verfügbarkeit an der Abendkasse.",
-     "note_en": "Sung in Italian with German and English surtitles. Sold out according to the schedule (as of 21 Dec), returns subject to availability at the box office.",
-     "url": "https://www.opernhaus.ch/en/spielplan/calendar/",
-     "check": "Verfügbarkeit ändert laufend, kurzfristig beim Opernhaus bestätigen.",
-     "check_en": "Availability keeps changing; confirm with the Opera House at short notice."
+     "note": "Italienisch mit deutschen und englischen Übertiteln. Der Kalender zeigt ausverkauft, die Stückseite noch Karten.",
+     "note_en": "Sung in Italian with German and English surtitles. The calendar shows sold out, the production page still shows tickets.",
+     "url": "https://www.opernhaus.ch/en/spielplan/calendar/la-traviata-1/",
+     "check": "Angaben widersprechen sich, Verfügbarkeit kurzfristig beim Opernhaus bestätigen.",
+     "check_en": "Sources disagree; confirm availability with the Opera House at short notice."
     },
     {
      "time": "20:30",
@@ -287,11 +286,10 @@
    "weather": {
     "summary": "Leichter Nieselregen",
     "summary_en": "Light drizzle",
-    "min": 2,
-    "max": 8,
-    "rain_mm": 0.2,
-    "wind_kmh": 14,
-    "sunset": "16:39",
+    "min": 3,
+    "max": 9,
+    "rain_mm": 0.4,
+    "wind_kmh": 15,
     "source": "https://meteo-ch.ch/de/previsions-15-jours/zurich.html"
    },
    "hints": [
@@ -302,8 +300,8 @@
     },
     {
      "level": "warn",
-     "text": "Taxis für den Abend früh vorbestellen. Die Prognose ist milder geworden: leichter Nieselregen bei 2 bis 8 °C, kaum Niederschlag. Für Fragen nach weissen Weihnachten: MeteoSchweiz erwartet im Flachland keinen Schnee.",
-     "text_en": "Pre-book taxis early for the evening. The forecast has eased: light drizzle at 2 to 8 °C, hardly any rain. If guests ask about a white Christmas: MeteoSwiss expects no snow at low altitude."
+     "text": "Taxis für den Abend früh vorbestellen. Mild und grau: leichter Nieselregen bei 3 bis 9 °C, kaum Niederschlag, laut MeteoNews mässiger Südwestwind. Schnee ist für die Stadt nicht in Sicht.",
+     "text_en": "Pre-book taxis early for the evening. Mild and grey: light drizzle at 3 to 9 °C, hardly any rain, moderate south-westerly wind according to MeteoNews. No snow in sight for the city."
     },
     {
      "level": "info",
@@ -405,13 +403,12 @@
   {
    "date": "2026-12-25",
    "weather": {
-    "summary": "Leichter Regen",
-    "summary_en": "Light rain",
-    "min": 3,
-    "max": 7,
-    "rain_mm": 9.7,
-    "wind_kmh": 8,
-    "sunset": "16:40",
+    "summary": "Starker Nieselregen",
+    "summary_en": "Heavy drizzle",
+    "min": 5,
+    "max": 8,
+    "rain_mm": 2.5,
+    "wind_kmh": 6,
     "source": "https://meteo-ch.ch/de/previsions-15-jours/zurich.html"
    },
    "hints": [
@@ -427,8 +424,8 @@
     },
     {
      "level": "info",
-     "text": "Regentag: rund 10 mm bei 3 bis 7 °C, Schirme bereitstellen. Offen sind Landesmuseum (10 bis 17 Uhr), Zoo (9 bis 17 Uhr), Dolder Eisbahn (9 bis 17:45 Uhr) und Hürlimannbad (9 bis 22 Uhr). Tipp für Musikfreunde: Bach um 14:30 im Grossmünster.",
-     "text_en": "Rainy day: around 10 mm at 3 to 7 °C, have umbrellas ready. Open: Landesmuseum (10:00 to 17:00), Zoo (9:00 to 17:00), Dolder ice rink (9:00 to 17:45) and Hürlimannbad spa (9:00 to 22:00). Tip for music lovers: Bach at 14:30 at the Grossmünster."
+     "text": "Starker Nieselregen, rund 2,5 mm bei 5 bis 8 °C: Schirme bereitstellen. Offen sind Landesmuseum (10 bis 17 Uhr), Zoo (9 bis 17 Uhr), Dolder Eisbahn (9 bis 17:45 Uhr) und Hürlimannbad (9 bis 22 Uhr). Tipp für Musikfreunde: Bach um 14:30 im Grossmünster.",
+     "text_en": "Heavy drizzle, around 2.5 mm at 5 to 8 °C: have umbrellas ready. Open: Landesmuseum (10:00 to 17:00), Zoo (9:00 to 17:00), Dolder ice rink (9:00 to 17:45) and Hürlimannbad spa (9:00 to 22:00). Tip for music lovers: Bach at 14:30 at the Grossmünster."
     }
    ],
    "events": [
@@ -532,13 +529,12 @@
   {
    "date": "2026-12-26",
    "weather": {
-    "summary": "Regenschauer",
-    "summary_en": "Rain showers",
+    "summary": "Bedeckt",
+    "summary_en": "Overcast",
     "min": 1,
     "max": 7,
-    "rain_mm": 1.7,
-    "wind_kmh": 11,
-    "sunset": "16:40",
+    "rain_mm": 0.0,
+    "wind_kmh": 5,
     "source": "https://meteo-ch.ch/de/previsions-15-jours/zurich.html"
    },
    "hints": [
@@ -554,8 +550,8 @@
     },
     {
      "level": "info",
-     "text": "Alternativen in der Tonhalle: Festtags-Matinee (11:15) und Nussknacker (15 Uhr). Einzelne Regenschauer bei 1 bis 7 °C. Das ZVV-Nachtnetz fährt in der Nacht auf Sonntag wieder.",
-     "text_en": "Alternatives at the Tonhalle: festive matinee (11:15) and The Nutcracker (15:00). A few rain showers at 1 to 7 °C. The ZVV night network runs again in the night to Sunday."
+     "text": "Alternativen in der Tonhalle: Festtags-Matinee (11:15) und Nussknacker (15 Uhr). Bedeckt und trocken bei 1 bis 7 °C. Das ZVV-Nachtnetz fährt in der Nacht auf Sonntag wieder.",
+     "text_en": "Alternatives at the Tonhalle: festive matinee (11:15) and The Nutcracker (15:00). Overcast and dry at 1 to 7 °C. The ZVV night network runs again in the night to Sunday."
     }
    ],
    "events": [
@@ -676,13 +672,12 @@
   {
    "date": "2026-12-27",
    "weather": {
-    "summary": "Regenschauer",
-    "summary_en": "Rain showers",
-    "min": 0,
+    "summary": "Nieselregen",
+    "summary_en": "Drizzle",
+    "min": 1,
     "max": 5,
-    "rain_mm": 4.0,
-    "wind_kmh": 14,
-    "sunset": "16:41",
+    "rain_mm": 2.7,
+    "wind_kmh": 6,
     "source": "https://meteo-ch.ch/de/previsions-15-jours/zurich.html"
    },
    "hints": [
@@ -698,8 +693,8 @@
     },
     {
      "level": "info",
-     "text": "Regenschauer bei 0 bis 5 °C und rund 4 mm Niederschlag: Schirme bereitstellen.",
-     "text_en": "Rain showers at 0 to 5 °C and around 4 mm of rain: have umbrellas ready."
+     "text": "Nieselregen bei 1 bis 5 °C und rund 3 mm Niederschlag: Schirme bereitstellen.",
+     "text_en": "Drizzle at 1 to 5 °C and around 3 mm of rain: have umbrellas ready."
     }
    ],
    "events": [
@@ -824,10 +819,10 @@
    "weather": {
     "summary": "Bedeckt",
     "summary_en": "Overcast",
-    "min": -1,
-    "max": 6,
+    "min": 1,
+    "max": 3,
     "rain_mm": 0.0,
-    "wind_kmh": 10,
+    "wind_kmh": 4,
     "source": "https://meteo-ch.ch/de/previsions-15-jours/zurich.html"
    },
    "hints": [
@@ -838,8 +833,8 @@
     },
     {
      "level": "info",
-     "text": "Nach drei Tagen mit geschlossenen Läden wieder normaler Werktag. Bedeckt und trocken bei minus 1 bis 6 °C.",
-     "text_en": "Back to a normal working day after three days with shops closed. Overcast and dry at minus 1 to 6 °C."
+     "text": "Nach drei Tagen mit geschlossenen Läden wieder normaler Werktag. Bedeckt und trocken bei 1 bis 3 °C.",
+     "text_en": "Back to a normal working day after three days with shops closed. Overcast and dry at 1 to 3 °C."
     },
     {
      "level": "info",
@@ -1178,14 +1173,6 @@
  ],
  "preview": [
   {
-   "date": "2026-12-29",
-   "title": "La traviata (19:00, laut Spielplan Karten)",
-   "title_en": "La traviata (19:00, tickets according to the schedule)",
-   "venue": "Opernhaus Zürich",
-   "venue_en": "Zurich Opera House",
-   "url": "https://www.opernhaus.ch/en/spielplan/calendar/"
-  },
-  {
    "date": "2026-12-30",
    "title": "Silvesterkonzert mit Wayne Marshall (19:30, auch am 31.12. um 19:00)",
    "title_en": "New Year's Eve concert with Wayne Marshall (19:30, also on 31 Dec at 19:00)",
@@ -1221,6 +1208,14 @@
    "title_en": "ZSC Lions vs HC Lugano (19:45)",
    "venue": "Swiss Life Arena, Altstetten",
    "url": "https://www.nau.ch/sport/zsc-lions/matches"
+  },
+  {
+   "date": "2027-01-09",
+   "title": "La traviata (19:30, laut Spielplan Karten, Opernkinotag mit Live-Übertragung in ausgewählte Kinos)",
+   "title_en": "La traviata (19:30, tickets according to the schedule, Opera Cinema Day with live broadcast to selected cinemas)",
+   "venue": "Opernhaus Zürich",
+   "venue_en": "Zurich Opera House",
+   "url": "https://www.opernhaus.ch/en/spielplan/calendar/la-traviata-1/"
   },
   {
    "date": "2027-01-13",
@@ -1448,11 +1443,11 @@
     "venue": "Opernhaus Zürich, Hauptbühne",
     "venue_en": "Zurich Opera House, main stage",
     "cat": "Klassik & Oper",
-    "note": "Laut Spielplan (Stand 21.12.) ausverkauft, Restkarten nach Verfügbarkeit an der Abendkasse. Am 29.12. um 19 Uhr zeigt der Spielplan Karten.",
-    "note_en": "Sold out according to the schedule (as of 21 Dec), returns subject to availability at the box office. The schedule shows tickets for 29 Dec at 19:00.",
-    "url": "https://www.opernhaus.ch/en/spielplan/calendar/",
-    "check": "Verfügbarkeit ändert laufend, kurzfristig beim Opernhaus bestätigen.",
-    "check_en": "Availability keeps changing; confirm with the Opera House at short notice."
+    "note": "Der Kalender zeigt ausverkauft, die Stückseite noch Karten. Am 29.12., 1.1., 3.1. und 6.1. laut Spielplan ausverkauft, Karten am 9.1. (19:30).",
+    "note_en": "The calendar shows sold out, the production page still shows tickets. Sold out according to the schedule on 29 Dec, 1 Jan, 3 Jan and 6 Jan; tickets for 9 Jan (19:30).",
+    "url": "https://www.opernhaus.ch/en/spielplan/calendar/la-traviata-1/",
+    "check": "Angaben widersprechen sich, Verfügbarkeit kurzfristig beim Opernhaus bestätigen.",
+    "check_en": "Sources disagree; confirm availability with the Opera House at short notice."
    },
    {
     "date": "2026-12-24",
@@ -1696,11 +1691,11 @@
     "venue": "Opernhaus Zürich, Hauptbühne",
     "venue_en": "Zurich Opera House, main stage",
     "cat": "Klassik & Oper",
-    "note": "Laut Spielplan (Stand 21.12.) Karten erhältlich. Die Vorstellungen am 1.1. und 3.1. sind ausverkauft.",
-    "note_en": "Tickets available according to the schedule (as of 21 Dec). The performances on 1 Jan and 3 Jan are sold out.",
+    "note": "Laut Spielplan ausverkauft, Restkarten nach Verfügbarkeit an der Abendkasse. Auch die Vorstellungen am 1.1., 3.1. und 6.1. sind ausverkauft.",
+    "note_en": "Sold out according to the schedule, returns subject to availability at the box office. The performances on 1, 3 and 6 Jan are also sold out.",
     "check": "Verfügbarkeit ändert laufend, kurzfristig beim Opernhaus bestätigen.",
     "check_en": "Availability keeps changing; confirm with the Opera House at short notice.",
-    "url": "https://www.opernhaus.ch/en/spielplan/calendar/"
+    "url": "https://www.opernhaus.ch/en/spielplan/calendar/la-traviata-1/"
    },
    {
     "date": "2026-12-30",
@@ -1920,8 +1915,8 @@
     "venue": "Opernhaus Zürich, Hauptbühne",
     "venue_en": "Zurich Opera House, main stage",
     "cat": "Klassik & Oper",
-    "note": "Italienisch mit deutschen und englischen Übertiteln. Laut Spielplan Karten erhältlich.",
-    "note_en": "Sung in Italian with German and English surtitles. Tickets available according to the schedule.",
+    "note": "Italienisch mit deutschen und englischen Übertiteln. Laut Spielplan ausverkauft, Restkarten nach Verfügbarkeit an der Abendkasse.",
+    "note_en": "In Italian with German and English surtitles. Sold out according to the schedule, returns subject to availability at the box office.",
     "url": "https://www.opernhaus.ch/en/spielplan/calendar/la-traviata-1/"
    }
   ],
@@ -2292,15 +2287,15 @@
     "shows": [
      {
       "cinema": "blue Cinema Abaton",
-      "times": "13:30, 17:00, 19:45, 20:30"
+      "times": "17:00, 19:45, 20:30"
      },
      {
       "cinema": "blue Cinema Corso",
-      "times": "13:15, 16:45, 20:15"
+      "times": "16:45, 20:15"
      },
      {
       "cinema": "Houdini",
-      "times": "14:10, 17:20, 20:30, 20:40"
+      "times": "14:10, 17:20, 20:30"
      }
     ],
     "note": "Auch in der Arena (13:50, 16:25, 17:10, 19:50, 20:30), im Capitol (17:15, 20:00) und im KinoKoni (13:40, 20:00).",
@@ -2313,7 +2308,7 @@
     "shows": [
      {
       "cinema": "blue Cinema Abaton",
-      "times": "12:45, 14:00 (3D), 16:15, 16:30, 17:00 (3D), 20:15"
+      "times": "14:00 (3D), 16:15, 16:30, 17:00 (3D), 20:15"
      },
      {
       "cinema": "Arena Cinemas",
@@ -2321,11 +2316,11 @@
      },
      {
       "cinema": "blue Cinema Corso",
-      "times": "13:25 (3D), 16:55 (3D), 20:30 (3D)"
+      "times": "16:55 (3D), 20:30 (3D)"
      }
     ],
-    "note": "Auch im Capitol (13:30, 16:45, 20:30), Metropol (16:15, 20:00) und KinoKoni (13:50, 17:10, 19:40).",
-    "note_en": "Also at Capitol (13:30, 16:45, 20:30), Metropol (16:15, 20:00) and KinoKoni (13:50, 17:10, 19:40)."
+    "note": "Auch im Capitol (16:45), Metropol (16:15, 20:00) und KinoKoni (13:50, 17:10, 19:40).",
+    "note_en": "Also at Capitol (16:45), Metropol (16:15, 20:00) and KinoKoni (13:50, 17:10, 19:40)."
    },
    {
     "title": "Wild Horse Nine",
@@ -2353,7 +2348,7 @@
     "shows": [
      {
       "cinema": "Riffraff",
-      "times": "13:30, 19:10, 20:00"
+      "times": "19:10, 20:00"
      },
      {
       "cinema": "Houdini",
@@ -2384,8 +2379,8 @@
       "times": "20:00"
      }
     ],
-    "note": "Auch im KinoKoni (20:10).",
-    "note_en": "Also at KinoKoni (20:10)."
+    "note": "Auch im KinoKoni (20:10) und in der Arena (20:25).",
+    "note_en": "Also at KinoKoni (20:10) and Arena (20:25)."
    },
    {
     "title": "I Play Rocky",
