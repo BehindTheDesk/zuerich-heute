@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-24T05:43:51+01:00",
+ "updated": "2026-12-24T13:42:54+01:00",
  "days": [
   {
    "date": "2026-12-24",
@@ -17,8 +17,8 @@
    "hints": [
     {
      "level": "warn",
-     "text": "Heiligabend: viele Läden schliessen gegen 16 Uhr, Sihlcity und Glatt um 17 Uhr, ShopVille im HB offen 9 bis 18 Uhr. Letzter Tag für Polarzauber (11 bis 16 Uhr) und Münsterhof. Kunsthaus und FIFA Museum bis 16 Uhr, Landesmuseum bis 14 Uhr, Rietberg geschlossen.",
-     "text_en": "Christmas Eve: many shops close around 16:00, Sihlcity and Glatt at 17:00, ShopVille at the main station open 9:00 to 18:00. Last day for Polarzauber (11:00 to 16:00) and Münsterhof. Kunsthaus and FIFA Museum until 16:00, Landesmuseum until 14:00, Rietberg closed."
+     "text": "Heiligabend: viele Läden schliessen gegen 16 Uhr, ShopVille im HB offen bis 18 Uhr. Polarzauber im HB noch bis 16 Uhr, Münsterhof letzter Tag. Kunsthaus, FIFA Museum und Zoo bis 16 Uhr, Landesmuseum und Dolder Eisbahn nur bis 14 Uhr, Rietberg geschlossen.",
+     "text_en": "Christmas Eve: many shops close around 16:00, ShopVille at the main station open until 18:00. Polarzauber at the main station until 16:00, last day at Münsterhof. Kunsthaus, FIFA Museum and Zoo until 16:00, Landesmuseum and Dolder ice rink only until 14:00, Rietberg closed."
     },
     {
      "level": "warn",
@@ -34,15 +34,6 @@
    "events": [
     {
      "time": "11:00",
-     "title": "Circus Conelli",
-     "venue": "Bauschänzli, Stadthausquai 2",
-     "cat": "Show & Bühne",
-     "note": "Weihnachtszirkus. Laut Spielplan Karten für 11 Uhr, die Vorstellung um 15 Uhr ist ausverkauft.",
-     "note_en": "Christmas circus. Tickets for 11:00 according to the schedule, the 15:00 show is sold out.",
-     "url": "https://circus-conelli.ch/circus-vorstellung/"
-    },
-    {
-     "time": "11:00",
      "end": "16:00",
      "title": "Polarzauber im HB: letzter Tag",
      "title_en": "Polarzauber at the main station: last day",
@@ -52,16 +43,6 @@
      "note": "Überdachter Weihnachtsmarkt, heute verkürzt bis 16 Uhr. Auch der Münsterhof hat heute seinen letzten Tag.",
      "note_en": "Covered Christmas market, open until 16:00 today. Münsterhof also has its last day today.",
      "url": "https://www.swissactivities.com/en-ch/christmas-markets/zurich/"
-    },
-    {
-     "time": "12:00",
-     "title": "Weihnachtszauber im Sonnenberg",
-     "title_en": "Christmas magic at the Sonnenberg",
-     "venue": "Restaurant Sonnenberg, Hitzigweg 15",
-     "cat": "Kulinarik",
-     "note": "Festliches Weihnachtsmenü mit Willkommensdrink: Mittag 12 bis 15 Uhr, Abendessen ab 17:30.",
-     "note_en": "Festive Christmas menu with welcome drink: lunch 12:00 to 15:00, dinner from 17:30.",
-     "url": "https://zurichguru.com/guide/christmas-in-zurich/"
     },
     {
      "time": "15:00",
@@ -76,6 +57,27 @@
      "check": "Betrieb an Heiligabend beim Lokal bestätigen.",
      "check_en": "Confirm opening on Christmas Eve with the restaurant.",
      "url": "https://zuri.net/en/zurich/agenda/24-12-2026"
+    },
+    {
+     "time": "17:00",
+     "title": "Familiengottesdienst an Heiligabend",
+     "title_en": "Christmas Eve family service",
+     "venue": "Kirche Bühl, Goldbrunnenstrasse 54, Wiedikon",
+     "venue_en": "Kirche Bühl, Goldbrunnenstrasse 54, Wiedikon",
+     "cat": "Advent",
+     "note": "Weihnachtslieder und Geschichte, rund eine Stunde, Eintritt frei. Um 22 Uhr Christnacht bei Kerzenlicht in derselben Kirche.",
+     "note_en": "Carols and a story, about one hour, free entry. Candlelit Christmas night service at 22:00 in the same church.",
+     "url": "https://zurichguru.com/guide/christmas-in-zurich/"
+    },
+    {
+     "time": "17:30",
+     "title": "Weihnachtszauber im Sonnenberg",
+     "title_en": "Christmas magic at the Sonnenberg",
+     "venue": "Restaurant Sonnenberg, Hitzigweg 15",
+     "cat": "Kulinarik",
+     "note": "Festliches Weihnachtsmenü mit Willkommensdrink, Abendessen ab 17:30 (Mittag war 12 bis 15 Uhr).",
+     "note_en": "Festive Christmas menu with welcome drink, dinner from 17:30 (lunch was 12:00 to 15:00).",
+     "url": "https://zurichguru.com/guide/christmas-in-zurich/"
     },
     {
      "time": "18:00",
@@ -297,8 +299,8 @@
      "title_en": "Der kleine Prinz (The Little Prince)",
      "venue": "Schauspielhaus Zürich, Pfauen",
      "cat": "Familie",
-     "note": "Familienstück. Laut Spielplan wenige Karten, auch für die zweite Vorstellung um 16 Uhr.",
-     "note_en": "Family show. Few tickets left according to the schedule, also for the second show at 16:00.",
+     "note": "Familienstück. Laut Spielplan wenige Karten für 11 Uhr, die Vorstellung um 16 Uhr ist ausverkauft (Restkarten an der Abendkasse).",
+     "note_en": "Family show. Few tickets for 11:00 according to the schedule, the 16:00 show is sold out (returns at the box office).",
      "url": "https://www.schauspielhaus.ch/en/spielplan"
     },
     {
@@ -386,8 +388,8 @@
      "venue_en": "Swiss National Museum, courtyard",
      "cat": "Advent",
      "pick": true,
-     "note": "Nach zwei Tagen Pause wieder offen, Hof frei zugänglich, Lichtshows mit Ticket ab 17:15. Ab 20 Uhr Zutritt ab 21 Jahren. Noch bis 30.12.",
-     "note_en": "Open again after a two-day break, courtyard free to enter, ticketed light shows from 17:15. Over-21s only after 20:00. Until 30 Dec.",
+     "note": "Nach zwei Tagen Pause wieder offen, Hof frei zugänglich, Lichtshows mit Ticket ab 17:15. ILLU.DANCE mit DJs ab 19 Uhr, ab 20 Uhr Zutritt ab 21 Jahren. Noch bis 30.12.",
+     "note_en": "Open again after a two-day break, courtyard free to enter, ticketed light shows from 17:15. ILLU.DANCE with DJs from 19:00, 21+ admission from 20:00. Until 30 Dec.",
      "url": "https://illuminarium.ch/en"
     },
     {
@@ -429,20 +431,11 @@
     },
     {
      "level": "info",
-     "text": "Nieselregen bei 0 bis 4 °C und rund 2 mm Niederschlag: Schirme bereitstellen. ILLUMINARIUM am Sonntag schon ab 15 Uhr, mit Kids Disco von 15 bis 18 Uhr.",
-     "text_en": "Drizzle at 0 to 4 °C and around 2 mm of rain: have umbrellas ready. ILLUMINARIUM opens at 15:00 on Sunday, with a Kids Disco from 15:00 to 18:00."
+     "text": "Nieselregen bei 0 bis 4 °C und rund 2 mm Niederschlag: Schirme bereitstellen. ILLUMINARIUM am Sonntag schon ab 15 Uhr, ILLU.KIDS von 15 bis 18 Uhr mit Animation und DJ, Eintritt frei.",
+     "text_en": "Drizzle at 0 to 4 °C with about 2 mm of rain: have umbrellas ready. ILLUMINARIUM opens at 15:00 on Sunday, ILLU.KIDS from 15:00 to 18:00 with entertainment and a DJ, free entry."
     }
    ],
    "events": [
-    {
-     "time": "11:00",
-     "title": "Circus Conelli",
-     "venue": "Bauschänzli, Stadthausquai 2",
-     "cat": "Show & Bühne",
-     "note": "Weihnachtszirkus, Vorstellungen um 11, 15 und 19:30 Uhr. Laut Spielplan für alle Karten.",
-     "note_en": "Christmas circus, shows at 11:00, 15:00 and 19:30. Tickets for all according to the schedule.",
-     "url": "https://circus-conelli.ch/circus-vorstellung/"
-    },
     {
      "time": "11:00",
      "end": "12:30",
@@ -514,6 +507,16 @@
      "note": "Chor und Orchester der Opera Polska mit Auszügen aus Nabucco, Rigoletto, Der Troubadour, La Traviata und Aida.",
      "note_en": "Choir and orchestra of Opera Polska with excerpts from Nabucco, Rigoletto, Il trovatore, La Traviata and Aida.",
      "url": "https://www.tonhallezuerich.ch/konzerte/kalender/die-grosse-giuseppe-verdi-gala-2056748/tz/"
+    },
+    {
+     "time": "18:00",
+     "title": "Der Zauberer von Oz mit englischen Übertiteln",
+     "title_en": "Der Zauberer von Oz (The Wizard of Oz) with English surtitles",
+     "venue": "Schauspielhaus Zürich, Pfauen",
+     "cat": "Show & Bühne",
+     "note": "Laut Spielplan wenige Karten. Nächste Vorstellung mit englischen Übertiteln am 2.1. um 20 Uhr.",
+     "note_en": "Few tickets left according to the schedule. Next performance with English surtitles on 2 Jan at 20:00.",
+     "url": "https://www.schauspielhaus.ch/en/spielplan"
     },
     {
      "time": "19:00",
@@ -653,8 +656,8 @@
      "venue": "Theater 11, Thurgauerstrasse 7",
      "cat": "Konzert",
      "pick": true,
-     "note": "Acht US-Gospelkünstler mit sechsköpfiger Band, Gospel mit R&B-, Jazz- und Popeinflüssen.",
-     "note_en": "Eight US gospel artists with a six-piece band, gospel with R&B, jazz and pop influences.",
+     "note": "Acht US-Gospelkünstler mit sechsköpfiger Band, Gospel mit R&B-, Jazz- und Popeinflüssen, auf Englisch gesungen.",
+     "note_en": "Eight US gospel artists with a six-piece band, gospel with R&B, jazz and pop influences, sung in English.",
      "url": "https://www.guidle.com/de/veranstaltungen/musik/zuerich/the-harlem-gospel-singers_A9KaM9K"
     },
     {
@@ -1326,6 +1329,17 @@
    },
    {
     "date": "2026-12-24",
+    "time": "17:00",
+    "title": "Familiengottesdienst und Christnacht",
+    "title_en": "Family service and Christmas night service",
+    "venue": "Kirche Bühl, Goldbrunnenstrasse 54, Wiedikon",
+    "cat": "Advent",
+    "note": "Familiengottesdienst um 17 Uhr mit Liedern und Geschichte, Christnacht bei Kerzenlicht um 22 Uhr. Eintritt frei.",
+    "note_en": "Family service at 17:00 with carols and a story, candlelit Christmas night service at 22:00. Free entry.",
+    "url": "https://zurichguru.com/guide/christmas-in-zurich/"
+   },
+   {
+    "date": "2026-12-24",
     "time": "19:00",
     "title": "Christmas Eve Mass auf Englisch",
     "venue": "Kirche St. Anton, Hottingen",
@@ -1478,8 +1492,8 @@
     "title_en": "The Little Prince",
     "venue": "Schauspielhaus Zürich, Pfauen",
     "cat": "Familie",
-    "note": "Familienstück. Laut Spielplan wenige Karten am 26.12. (11 und 16 Uhr) und 31.12. (11 Uhr), Karten am 27.12. (11 Uhr) und 3.1. (11 Uhr); 3.1. um 16 Uhr ausverkauft.",
-    "note_en": "Family show. Few tickets on 26 Dec (11:00 and 16:00) and 31 Dec (11:00), tickets on 27 Dec (11:00) and 3 Jan (11:00); 3 Jan at 16:00 sold out, according to the schedule.",
+    "note": "Familienstück. Laut Spielplan am 26.12. um 11 Uhr wenige Karten, um 16 Uhr ausverkauft (Restkarten an der Abendkasse). Wenige Karten auch am 27.12. und 31.12. (je 11 Uhr) sowie am 3.1. (11 und 16 Uhr).",
+    "note_en": "Family show. On 26 Dec few tickets at 11:00, the 16:00 show is sold out (returns at the box office), according to the schedule. Few tickets also on 27 and 31 Dec (11:00 each) and on 3 Jan (11:00 and 16:00).",
     "url": "https://www.schauspielhaus.ch/en/spielplan"
    },
    {
@@ -1511,10 +1525,10 @@
     "title": "Der Zauberer von Oz mit englischen Übertiteln",
     "venue": "Schauspielhaus Zürich, Pfauen",
     "cat": "Show & Bühne",
-    "note": "Laut Spielplan ausverkauft, Restkarten an der Abendkasse.",
-    "url": "https://www.schauspielhaus.ch/en/spielplan/38226/der-zauberer-von-oz",
+    "note": "Laut Spielplan wenige Karten. Auch am 2.1. um 20 Uhr.",
+    "url": "https://www.schauspielhaus.ch/en/spielplan",
     "title_en": "Der Zauberer von Oz (The Wizard of Oz) with English surtitles",
-    "note_en": "Sold out according to the schedule, returns at the box office."
+    "note_en": "Few tickets left according to the schedule. Also on 2 Jan at 20:00."
    },
    {
     "date": "2026-12-27",
@@ -1543,9 +1557,9 @@
     "title": "The Harlem Gospel Singers",
     "venue": "Theater 11, Thurgauerstrasse 7",
     "cat": "Advent",
-    "note": "Acht US-Gospelkünstler mit sechsköpfiger Band, Gospel mit R&B-, Jazz- und Pop-Einflüssen.",
-    "note_en": "Eight US gospel artists with a six-piece band, gospel with R&B, jazz and pop influences.",
-    "url": "https://www.myswitzerland.com/ru/experiences/events/the-harlem-gospel-singers-1/"
+    "note": "Acht US-Gospelkünstler mit sechsköpfiger Band, Gospel mit R&B-, Jazz- und Popeinflüssen, auf Englisch gesungen.",
+    "note_en": "Eight US gospel artists with a six-piece band, gospel with R&B, jazz and pop influences, sung in English.",
+    "url": "https://www.guidle.com/de/veranstaltungen/musik/zuerich/the-harlem-gospel-singers_A9KaM9K"
    },
    {
     "date": "2026-12-29",
@@ -1565,10 +1579,8 @@
     "title_en": "Cinderella: the musical",
     "venue": "Theater 11, Thurgauerstrasse 7",
     "cat": "Familie",
-    "note": "Familienmusical auf Deutsch, empfohlen ab 6 Jahren. Am 30.12. um 18:30, laut Wochenplan dann 31.12. um 16 Uhr, 1.1. um 14:30, 2.1. um 14:30 und 19:30, 3.1. um 11 und 15 Uhr.",
-    "note_en": "Family musical in German, recommended from age 6. 30 Dec at 18:30, then according to the weekly plan 31 Dec at 16:00, 1 Jan at 14:30, 2 Jan at 14:30 and 19:30, 3 Jan at 11:00 and 15:00.",
-    "check": "Termine ab 31.12. aus dem Wochenplan abgeleitet, beim Theater 11 bestätigen.",
-    "check_en": "Dates from 31 Dec derived from the weekly plan; confirm with Theater 11.",
+    "note": "Familienmusical auf Deutsch, empfohlen ab 6 Jahren. Am 30.12. um 18:30, 31.12. um 16 Uhr, 1.1. um 14:30, 2.1. um 14:30 und 19:30, 3.1. um 11 und 15 Uhr.",
+    "note_en": "Family musical in German, recommended from age 6. 30 Dec at 18:30, 31 Dec at 16:00, 1 Jan at 14:30, 2 Jan at 14:30 and 19:30, 3 Jan at 11:00 and 15:00.",
     "url": "https://www.guidle.com/de/museen/kinder/veranstaltungen/zuerich/cinderella-das-musical_AJRYc6B",
     "time": "18:30"
    },
@@ -1746,6 +1758,32 @@
     "title_en": "Alice in Wonderland (children's opera)",
     "venue_en": "Zurich Opera House, main stage",
     "note_en": "In German with German surtitles."
+   },
+   {
+    "date": "2027-01-02",
+    "time": "14:30",
+    "title": "Vivaldis «Die vier Jahreszeiten»",
+    "title_en": "Vivaldi's «The Four Seasons»",
+    "venue": "Tonhalle Zürich",
+    "cat": "Klassik & Oper",
+    "note": "Capriccio Barockorchester, Violine und Leitung Leila Schayegh: Vivaldi, Bach und Geminiani.",
+    "note_en": "Capriccio Baroque Orchestra, violin and direction Leila Schayegh: Vivaldi, Bach and Geminiani.",
+    "check": "Saal im Kalender nicht angegeben.",
+    "check_en": "Hall not given in the calendar.",
+    "url": "https://tonhallezuerich.ch/home-tz/konzerte/kalender/"
+   },
+   {
+    "date": "2027-01-02",
+    "time": "18:30",
+    "title": "Beethoven-Neujahrskonzert",
+    "title_en": "Beethoven New Year's Concert",
+    "venue": "Tonhalle Zürich",
+    "cat": "Klassik & Oper",
+    "note": "Prague Royal Philharmonic unter Heiko Mathias Förster, mit Marek Kozák am Klavier.",
+    "note_en": "Prague Royal Philharmonic under Heiko Mathias Förster, with Marek Kozák on piano.",
+    "check": "Saal im Kalender nicht angegeben.",
+    "check_en": "Hall not given in the calendar.",
+    "url": "https://tonhallezuerich.ch/home-tz/konzerte/kalender/"
    },
    {
     "date": "2027-01-02",
@@ -2131,8 +2169,8 @@
  "films": {
   "date": "2026-12-24",
   "source": "https://en.cinefile.ch/cinema/times/0",
-  "note": "Zeiten laut cinefile.ch, vor dem Kinobesuch beim Kino bestätigen. An Heiligabend enden viele Vorstellungen früher als sonst.",
-  "note_en": "Times according to cinefile.ch, please confirm with the cinema before going. Many screenings end earlier than usual on Christmas Eve.",
+  "note": "Zeiten laut cinefile.ch, vor dem Kinobesuch beim Kino bestätigen. Stand 13:40 Uhr, frühere Vorstellungen von heute sind nicht mehr aufgeführt.",
+  "note_en": "Times according to cinefile.ch; confirm with the cinema before going. As of 13:40, earlier shows today are no longer listed.",
   "items": [
    {
     "title": "Dune: Part Three",
@@ -2140,20 +2178,20 @@
     "pick": true,
     "shows": [
      {
-      "cinema": "blue Cinema Abaton",
-      "times": "10:30, 14:00"
-     },
-     {
       "cinema": "Houdini",
       "times": "13:50, 17:10, 20:20, 20:40"
      },
      {
       "cinema": "Arena Cinemas",
       "times": "13:50, 16:30, 17:10, 19:55, 20:30"
+     },
+     {
+      "cinema": "blue Cinema Abaton",
+      "times": "14:00"
      }
     ],
-    "note": "Auch im Corso (13:30) und im KinoKoni (14:20, 16:30).",
-    "note_en": "Also at Corso (13:30) and KinoKoni (14:20, 16:30)."
+    "note": "Auch im KinoKoni (14:20, 16:30).",
+    "note_en": "Also at KinoKoni (14:20, 16:30)."
    },
    {
     "title": "Wild Horse Nine",
@@ -2162,7 +2200,7 @@
     "shows": [
      {
       "cinema": "Houdini",
-      "times": "11:30, 18:20, 21:00"
+      "times": "18:20, 21:00"
      },
      {
       "cinema": "KinoKoni",
@@ -2177,20 +2215,20 @@
     "version": "En/de/fr",
     "shows": [
      {
-      "cinema": "blue Cinema Abaton",
-      "times": "10:15 (3D), 11:15, 14:10 (3D)"
-     },
-     {
       "cinema": "Arena Cinemas",
       "times": "13:45 (3D), 14:10, 16:45, 17:00 (3D), 17:30, 20:10, 20:15 (3D), 20:45"
+     },
+     {
+      "cinema": "blue Cinema Abaton",
+      "times": "14:10 (3D)"
      },
      {
       "cinema": "KinoKoni",
       "times": "14:00, 17:20"
      }
     ],
-    "note": "Auch im Metropol und im Corso (je 13:45).",
-    "note_en": "Also at Metropol and Corso (both 13:45)."
+    "note": "Auch im Metropol (13:45) und im Corso (13:50).",
+    "note_en": "Also at Metropol (13:45) and Corso (13:50)."
    },
    {
     "title": "You Can See Everything",
@@ -2198,7 +2236,7 @@
     "shows": [
      {
       "cinema": "Riffraff",
-      "times": "13:20, 16:40, 19:00"
+      "times": "16:40, 19:00"
      },
      {
       "cinema": "Houdini",
@@ -2218,7 +2256,7 @@
     "shows": [
      {
       "cinema": "blue Cinema Abaton",
-      "times": "10:45, 13:45, 14:45"
+      "times": "13:45, 14:45"
      },
      {
       "cinema": "Arena Cinemas",
@@ -2236,10 +2274,6 @@
     "title": "The Hunger Games: Sunrise on the Reaping",
     "version": "En/de/fr",
     "shows": [
-     {
-      "cinema": "blue Cinema Capitol",
-      "times": "13:30"
-     },
      {
       "cinema": "KinoKoni",
       "times": "17:10"
@@ -2261,7 +2295,7 @@
     ]
    },
    {
-    "title": "Angry Birds Movie 3",
+    "title": "The Angry Birds Movie 3",
     "version": "En/de/fr",
     "shows": [
      {
