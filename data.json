@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-25T05:45:25+01:00",
+ "updated": "2026-12-25T13:42:49+01:00",
  "days": [
   {
    "date": "2026-12-25",
@@ -189,8 +189,8 @@
      "title_en": "Der kleine Prinz (The Little Prince)",
      "venue": "Schauspielhaus Zürich, Pfauen",
      "cat": "Familie",
-     "note": "Familienstück. Laut Spielplan wenige Karten für 11 Uhr, die Vorstellung um 16 Uhr ist ausverkauft (Restkarten an der Abendkasse).",
-     "note_en": "Family show. Few tickets for 11:00 according to the schedule, the 16:00 show is sold out (returns at the box office).",
+     "note": "Familienstück. Laut Spielplan sind beide Vorstellungen (11 und 16 Uhr) ausverkauft, Restkarten an der Abendkasse.",
+     "note_en": "Family show. According to the schedule both performances (11:00 and 16:00) are sold out, returns at the box office.",
      "url": "https://www.schauspielhaus.ch/en/spielplan"
     },
     {
@@ -861,8 +861,8 @@
     },
     {
      "level": "info",
-     "text": "Leichter Nieselregen bei 0 bis 3 °C, rund 3 mm: für den Abend am See warm anziehen und Schirme mitgeben. Privates Feuerwerk ist auf dem Festgelände verboten.",
-     "text_en": "Light drizzle at 0 to 3 °C, around 3 mm: dress warmly for the evening by the lake and hand out umbrellas. Private fireworks are banned on the festival grounds."
+     "text": "Leichter Nieselregen bei 0 bis 3 °C, rund 3 mm: für den Abend am See warm anziehen und Schirme mitgeben. Privates Feuerwerk ist auf dem Festgelände verboten. Für Neujahr sagt die Prognose leichten Schneefall bei 0 bis 4 °C voraus.",
+     "text_en": "Light drizzle at 0 to 3 °C, around 3 mm: dress warmly for the evening by the lake and hand out umbrellas. Private fireworks are banned on the festival grounds. The forecast for New Year's Day is light snow at 0 to 4 °C."
     }
    ],
    "events": [
@@ -1614,6 +1614,30 @@
    },
    {
     "date": "2026-12-31",
+    "time": "18:00",
+    "title": "Mask On! Silvester-Maskenball",
+    "title_en": "Mask On! New Year's Eve masked ball",
+    "venue": "Schiffbauplatz",
+    "cat": "Show & Bühne",
+    "note": "Maskenball mit Galadinner, Burlesque-Show und DJ, laut Agenda 18 bis 2 Uhr.",
+    "note_en": "Masked ball with gala dinner, burlesque show and DJ, 18:00 to 02:00 according to the listings.",
+    "url": "https://zuri.net/de/zurich/agenda/31-12-2026"
+   },
+   {
+    "date": "2026-12-31",
+    "time": "18:00",
+    "title": "Silvester im Metropol: Sechs-Gang-Menü",
+    "title_en": "New Year's Eve at Metropol: six-course menu",
+    "venue": "Metropol",
+    "cat": "Kulinarik",
+    "note": "Japanisch inspiriertes Sechs-Gang-Menü mit Trüffel, Yuzu und Wasabi.",
+    "note_en": "Japanese-inspired six-course menu with truffle, yuzu and wasabi.",
+    "check": "Adresse in der Agenda nicht angegeben, freie Plätze direkt beim Restaurant erfragen.",
+    "check_en": "Address not given in the listings; ask the restaurant directly about free seats.",
+    "url": "https://zuri.net/de/zurich/agenda/31-12-2026"
+   },
+   {
+    "date": "2026-12-31",
     "time": "18:30",
     "title": "Silvester-Galadinner im Lake Side",
     "title_en": "New Year's Eve gala dinner at Lake Side",
@@ -1624,6 +1648,19 @@
     "check": "Freie Plätze direkt beim Restaurant erfragen.",
     "check_en": "Ask the restaurant directly about availability.",
     "url": "https://www.guidle.com/de/veranstaltungen/print/zuerich/silvester-galadinner-am-zuerichsee_ARDchqP"
+   },
+   {
+    "date": "2026-12-31",
+    "time": "18:30",
+    "title": "Night of the Moon: Silvester im Carlton",
+    "title_en": "Night of the Moon: New Year's Eve at the Carlton",
+    "venue": "Carlton Restaurant & Bar, Bahnhofstrasse 41",
+    "cat": "Kulinarik",
+    "note": "Galadinner in fünf Gängen mit Weinbegleitung, Live-Musik und Afterparty.",
+    "note_en": "Five-course gala dinner with wines, live music and an after-party.",
+    "check": "Freie Plätze direkt beim Restaurant erfragen.",
+    "check_en": "Ask the restaurant directly about free seats.",
+    "url": "https://zuri.net/de/zurich/agenda/31-12-2026"
    },
    {
     "date": "2026-12-31",
@@ -2189,7 +2226,7 @@
     "shows": [
      {
       "cinema": "blue Cinema Abaton",
-      "times": "12:25, 16:00, 19:30, 22:55"
+      "times": "16:00, 19:30, 22:55"
      },
      {
       "cinema": "Houdini",
@@ -2197,7 +2234,7 @@
      },
      {
       "cinema": "blue Cinema Corso",
-      "times": "13:05, 16:35, 20:15"
+      "times": "16:35, 20:15"
      }
     ],
     "note": "Auch im Capitol (16:30, 20:00), in den Arena Cinemas und im KinoKoni.",
@@ -2210,7 +2247,7 @@
     "shows": [
      {
       "cinema": "Houdini",
-      "times": "11:30, 18:20, 21:00"
+      "times": "18:20, 21:00"
      },
      {
       "cinema": "blue Cinema Capitol",
@@ -2221,8 +2258,8 @@
       "times": "20:00"
      }
     ],
-    "note": "Neuer Film von Martin McDonagh. Auch im KinoKoni (20:50).",
-    "note_en": "New film by Martin McDonagh. Also at KinoKoni (20:50)."
+    "note": "Auch im KinoKoni (20:50).",
+    "note_en": "Also at KinoKoni (20:50)."
    },
    {
     "title": "Avengers: Doomsday",
@@ -2230,19 +2267,19 @@
     "shows": [
      {
       "cinema": "blue Cinema Abaton",
-      "times": "13:00 (3D), 16:45 (3D), 17:00, 20:30, 20:30 (3D), 22:50, 23:00 (3D)"
-     },
-     {
-      "cinema": "Arena Cinemas",
-      "times": "13:45 (3D), 14:10, 16:45, 17:00 (3D), 17:30, 20:10, 20:15 (3D), 20:45"
+      "times": "16:45 (3D), 17:00, 20:30, 20:30 (3D), 22:50, 23:00 (3D)"
      },
      {
       "cinema": "blue Cinema Corso",
-      "times": "13:20, 16:55, 20:30"
+      "times": "16:55, 20:30"
+     },
+     {
+      "cinema": "blue Cinema Capitol",
+      "times": "17:20, 20:30"
      }
     ],
-    "note": "Auch im Capitol (17:20, 20:30), im Metropol und im KinoKoni.",
-    "note_en": "Also at the Capitol (17:20, 20:30), Metropol and KinoKoni."
+    "note": "Auch im Metropol (16:15, 20:00), in den Arena Cinemas und im KinoKoni.",
+    "note_en": "Also at Metropol (16:15, 20:00), Arena Cinemas and KinoKoni."
    },
    {
     "title": "You Can See Everything",
@@ -2250,7 +2287,7 @@
     "shows": [
      {
       "cinema": "Riffraff",
-      "times": "13:20, 16:40, 19:00, 22:30"
+      "times": "16:40, 19:00, 22:30"
      },
      {
       "cinema": "Houdini",
@@ -2261,8 +2298,8 @@
       "times": "19:50"
      }
     ],
-    "note": "Laufzeit fast drei Stunden. Auch im Arthouse Movie (14:10), Capitol (19:45), Metropol, in den Arena Cinemas und im KinoKoni.",
-    "note_en": "Running time almost three hours. Also at Arthouse Movie (14:10), Capitol (19:45), Metropol, Arena Cinemas and KinoKoni."
+    "note": "Auch im Arthouse Movie (14:10), Capitol (19:45), Metropol (16:45), in den Arena Cinemas und im KinoKoni.",
+    "note_en": "Also at Arthouse Movie (14:10), Capitol (19:45), Metropol (16:45), Arena Cinemas and KinoKoni."
    },
    {
     "title": "Jumanji: Open World",
@@ -2281,20 +2318,20 @@
       "times": "14:15, 18:25, 21:10"
      }
     ],
-    "note": "Auch im Metropol (13:00, 20:45) und im KinoKoni (14:30, 20:30).",
-    "note_en": "Also at Metropol (13:00, 20:45) and KinoKoni (14:30, 20:30)."
+    "note": "Auch im Metropol (20:45) und im KinoKoni (14:30, 20:30).",
+    "note_en": "Also at Metropol (20:45) and KinoKoni (14:30, 20:30)."
    },
    {
     "title": "The Hunger Games: Sunrise on the Reaping",
     "version": "En/de/fr",
     "shows": [
      {
-      "cinema": "blue Cinema Abaton",
-      "times": "12:30, 19:10"
-     },
-     {
       "cinema": "blue Cinema Capitol",
       "times": "16:30"
+     },
+     {
+      "cinema": "blue Cinema Abaton",
+      "times": "19:10"
      },
      {
       "cinema": "blue Cinema Corso",
@@ -2347,12 +2384,12 @@
     ]
    },
    {
-    "title": "Ebenezer",
-    "version": "En/de/fr",
+    "title": "Wildwood",
+    "version": "En/de",
     "shows": [
      {
-      "cinema": "Arena Cinemas",
-      "times": "18:25"
+      "cinema": "blue Cinema Capitol",
+      "times": "17:45"
      }
     ]
    },
@@ -2377,8 +2414,8 @@
       "times": "17:00"
      }
     ],
-    "note": "Klassiker. Im Xenix um 20 Uhr auch The Birdcage (E/d).",
-    "note_en": "A classic. The Birdcage (E/d) also plays at the Xenix at 20:00."
+    "note": "Im Xenix um 20 Uhr auch The Birdcage (E/d).",
+    "note_en": "The Birdcage (E/d) also plays at the Xenix at 20:00."
    }
   ]
  }
