@@ -1,152 +1,17 @@
 {
  "version": 1,
- "updated": "2026-12-24T13:42:54+01:00",
+ "updated": "2026-12-25T05:45:25+01:00",
  "days": [
-  {
-   "date": "2026-12-24",
-   "weather": {
-    "summary": "Bedeckt",
-    "summary_en": "Overcast",
-    "min": 3,
-    "max": 9,
-    "rain_mm": 0.0,
-    "wind_kmh": 17,
-    "sunset": "16:39",
-    "source": "https://meteo-ch.ch/de/previsions-15-jours/zurich.html"
-   },
-   "hints": [
-    {
-     "level": "warn",
-     "text": "Heiligabend: viele Läden schliessen gegen 16 Uhr, ShopVille im HB offen bis 18 Uhr. Polarzauber im HB noch bis 16 Uhr, Münsterhof letzter Tag. Kunsthaus, FIFA Museum und Zoo bis 16 Uhr, Landesmuseum und Dolder Eisbahn nur bis 14 Uhr, Rietberg geschlossen.",
-     "text_en": "Christmas Eve: many shops close around 16:00, ShopVille at the main station open until 18:00. Polarzauber at the main station until 16:00, last day at Münsterhof. Kunsthaus, FIFA Museum and Zoo until 16:00, Landesmuseum and Dolder ice rink only until 14:00, Rietberg closed."
-    },
-    {
-     "level": "warn",
-     "text": "Taxis für den Abend früh vorbestellen. Bedeckt und mild bei 3 bis 9 °C, laut Prognose trocken, Wind um 17 km/h. Sonnenuntergang um 16:39.",
-     "text_en": "Book taxis for the evening early. Overcast and mild at 3 to 9 °C, dry according to the forecast, wind around 17 km/h. Sunset at 16:39."
-    },
-    {
-     "level": "info",
-     "text": "Am Abend: Messe auf Englisch um 19 Uhr in St. Anton, Christnachtfeier mit Bach um 22 Uhr im Grossmünster. ILLUMINARIUM heute und morgen geschlossen, keine Vorstellung im Opernhaus.",
-     "text_en": "In the evening: Mass in English at 19:00 at St. Anton, Christmas Eve service with Bach at 22:00 at the Grossmünster. ILLUMINARIUM closed today and tomorrow, no performance at the Opera House."
-    }
-   ],
-   "events": [
-    {
-     "time": "11:00",
-     "end": "16:00",
-     "title": "Polarzauber im HB: letzter Tag",
-     "title_en": "Polarzauber at the main station: last day",
-     "venue": "Hauptbahnhof, Bahnhofhalle",
-     "venue_en": "Main station, concourse",
-     "cat": "Advent",
-     "note": "Überdachter Weihnachtsmarkt, heute verkürzt bis 16 Uhr. Auch der Münsterhof hat heute seinen letzten Tag.",
-     "note_en": "Covered Christmas market, open until 16:00 today. Münsterhof also has its last day today.",
-     "url": "https://www.swissactivities.com/en-ch/christmas-markets/zurich/"
-    },
-    {
-     "time": "15:00",
-     "end": "22:00",
-     "title": "Huîtres & Bulles im Philosophe",
-     "title_en": "Huîtres & Bulles at Philosophe",
-     "venue": "Mère Catherine, Altstadt",
-     "venue_en": "Mère Catherine, Old Town",
-     "cat": "Kulinarik",
-     "note": "Austern und Schaumwein, laut Agenda auch an Heiligabend.",
-     "note_en": "Oysters and sparkling wine, listed for Christmas Eve too.",
-     "check": "Betrieb an Heiligabend beim Lokal bestätigen.",
-     "check_en": "Confirm opening on Christmas Eve with the restaurant.",
-     "url": "https://zuri.net/en/zurich/agenda/24-12-2026"
-    },
-    {
-     "time": "17:00",
-     "title": "Familiengottesdienst an Heiligabend",
-     "title_en": "Christmas Eve family service",
-     "venue": "Kirche Bühl, Goldbrunnenstrasse 54, Wiedikon",
-     "venue_en": "Kirche Bühl, Goldbrunnenstrasse 54, Wiedikon",
-     "cat": "Advent",
-     "note": "Weihnachtslieder und Geschichte, rund eine Stunde, Eintritt frei. Um 22 Uhr Christnacht bei Kerzenlicht in derselben Kirche.",
-     "note_en": "Carols and a story, about one hour, free entry. Candlelit Christmas night service at 22:00 in the same church.",
-     "url": "https://zurichguru.com/guide/christmas-in-zurich/"
-    },
-    {
-     "time": "17:30",
-     "title": "Weihnachtszauber im Sonnenberg",
-     "title_en": "Christmas magic at the Sonnenberg",
-     "venue": "Restaurant Sonnenberg, Hitzigweg 15",
-     "cat": "Kulinarik",
-     "note": "Festliches Weihnachtsmenü mit Willkommensdrink, Abendessen ab 17:30 (Mittag war 12 bis 15 Uhr).",
-     "note_en": "Festive Christmas menu with welcome drink, dinner from 17:30 (lunch was 12:00 to 15:00).",
-     "url": "https://zurichguru.com/guide/christmas-in-zurich/"
-    },
-    {
-     "time": "18:00",
-     "title": "Heiligabend in der La Rôtisserie",
-     "title_en": "Christmas Eve at La Rôtisserie",
-     "venue": "Storchen Zürich, Weinplatz 2",
-     "cat": "Kulinarik",
-     "note": "Festliches Abendessen ab 18 Uhr mit Blick auf die Limmat. Reservation nötig.",
-     "note_en": "Festive dinner from 18:00 overlooking the Limmat. Reservation required.",
-     "check": "Freie Tische direkt beim Restaurant erfragen.",
-     "check_en": "Ask the restaurant directly about free tables.",
-     "url": "https://zurichguru.com/guide/christmas-in-zurich/"
-    },
-    {
-     "time": "19:00",
-     "title": "Christmas Eve Mass auf Englisch",
-     "title_en": "Christmas Eve Mass in English",
-     "venue": "Kirche St. Anton, Hottingen",
-     "venue_en": "St. Anton's Church, Hottingen",
-     "cat": "Advent",
-     "pick": true,
-     "note": "English Speaking Catholic Mission, mit Krippenspiel der Kinder während der Messe.",
-     "note_en": "English Speaking Catholic Mission, with a children's Nativity Play during Mass.",
-     "url": "https://www.forum-magazin.ch/english-speaking-mission/agenda/20261224-holy-mass-410046/"
-    },
-    {
-     "time": "19:00",
-     "title": "Weihnachtsmenü im Widder Restaurant",
-     "title_en": "Christmas menu at Widder Restaurant",
-     "venue": "Widder Hotel, Rennweg 7",
-     "cat": "Kulinarik",
-     "note": "Fünf bis sieben Gänge, vom 24. bis 26.12. mittags ab 12 Uhr und abends ab 19 Uhr.",
-     "note_en": "Five to seven courses, 24 to 26 Dec, lunch from 12:00 and dinner from 19:00.",
-     "check": "Freie Tische direkt beim Restaurant erfragen.",
-     "check_en": "Ask the restaurant directly about free tables.",
-     "url": "https://zurichguru.com/guide/christmas-in-zurich/"
-    },
-    {
-     "time": "19:30",
-     "end": "22:00",
-     "title": "Comedy Brew: English Stand-Up",
-     "venue": "ROBIN'S bar & coffee",
-     "cat": "Show & Bühne",
-     "note": "Rund zehn englischsprachige Comedians, Türöffnung 19:30.",
-     "note_en": "Around ten English-speaking comedians, doors 19:30.",
-     "url": "https://zuri.net/de/zurich/agenda/24-12-2026"
-    },
-    {
-     "time": "22:00",
-     "title": "Christnachtfeier mit Bachs Weihnachtsoratorium",
-     "title_en": "Christmas Eve service with Bach's Christmas Oratorio",
-     "venue": "Grossmünster",
-     "cat": "Advent",
-     "pick": true,
-     "note": "Kantate I mit dem Collegium Musicum Grossmünster. Gottesdienst auf Deutsch, Eintritt frei.",
-     "note_en": "Cantata I with the Collegium Musicum Grossmünster. Service in German, free entry.",
-     "url": "https://zurichguru.com/guide/christmas-in-zurich/"
-    }
-   ]
-  },
   {
    "date": "2026-12-25",
    "weather": {
     "summary": "Leichter Regen",
     "summary_en": "Light rain",
-    "min": 4,
+    "min": 5,
     "max": 8,
-    "rain_mm": 6.8,
-    "wind_kmh": 12,
+    "rain_mm": 5.6,
+    "wind_kmh": 15,
+    "sunset": "16:39",
     "source": "https://meteo-ch.ch/de/previsions-15-jours/zurich.html"
    },
    "hints": [
@@ -157,13 +22,13 @@
     },
     {
      "level": "warn",
-     "text": "In der Nacht vom 25. auf den 26.12. fährt laut ZVV kein Nachtnetz: für späte Rückfahrten Taxis vorbestellen. Tagsüber gilt der Sonntagsfahrplan.",
-     "text_en": "According to ZVV there is no night network in the night from 25 to 26 Dec: pre-book taxis for late returns. A Sunday timetable applies during the day."
+     "text": "In der Nacht vom 25. auf den 26.12. fahren laut ZVV keine Nacht-S-Bahnen und Nachtbusse: für späte Rückfahrten Taxis vorbestellen. Tagsüber gilt der Sonntagsfahrplan.",
+     "text_en": "According to ZVV there are no night trains or night buses in the night from 25 to 26 Dec: pre-book taxis for late returns. A Sunday timetable applies during the day."
     },
     {
      "level": "info",
-     "text": "Leichter Regen, rund 7 mm bei 4 bis 8 °C: Schirme bereitstellen. Offen sind Landesmuseum (10 bis 17 Uhr), Zoo (9 bis 17 Uhr), Dolder Eisbahn (9 bis 17:45 Uhr) und Hürlimannbad (9 bis 22 Uhr). Tipp für Musikfreunde: Bach um 14:30 im Grossmünster.",
-     "text_en": "Light rain, around 7 mm at 4 to 8 °C: have umbrellas ready. Open: Swiss National Museum (10:00 to 17:00), Zoo (9:00 to 17:00), Dolder ice rink (9:00 to 17:45) and Hürlimannbad (9:00 to 22:00). For music lovers: Bach at 14:30 in the Grossmünster."
+     "text": "Leichter Regen, rund 6 mm bei 5 bis 8 °C, Wind um 15 km/h: Schirme bereitstellen. Sonnenuntergang um 16:39. Offen sind Landesmuseum (10 bis 17 Uhr), Zoo (9 bis 17 Uhr), Dolder Eisbahn (9 bis 17:45 Uhr) und Hürlimannbad (9 bis 22 Uhr).",
+     "text_en": "Light rain, around 6 mm at 5 to 8 °C, wind around 15 km/h: have umbrellas ready. Sunset at 16:39. Open: Swiss National Museum (10:00 to 17:00), Zoo (9:00 to 17:00), Dolder ice rink (9:00 to 17:45) and Hürlimannbad (9:00 to 22:00)."
     }
    ],
    "events": [
@@ -176,7 +41,7 @@
      "cat": "Familie",
      "note": "Offene Eisbahn auf dem Zürichberg, am Weihnachtstag geöffnet.",
      "note_en": "Open-air ice rink on the Zürichberg, open on Christmas Day.",
-     "url": "https://doldereisundbad.ch/eisbahn/"
+     "url": "https://www.newlyswissed.com/zurich-between-christmas-and-new-year/"
     },
     {
      "time": "10:00",
@@ -189,6 +54,17 @@
      "note": "Traditionelle Krippenausstellung, dieses Jahr mit Fokus auf das Christkind.",
      "note_en": "Traditional nativity exhibition, this year focusing on the Christ child.",
      "url": "https://zuri.net/de/zurich/agenda/25-12-2026"
+    },
+    {
+     "time": "10:00",
+     "title": "Festgottesdienst mit Musik von Bach",
+     "title_en": "Christmas Day service with music by Bach",
+     "venue": "Grossmünster und Fraumünster",
+     "venue_en": "Grossmünster and Fraumünster",
+     "cat": "Advent",
+     "note": "In beiden Kirchen um 10 Uhr mit Auszügen aus dem Weihnachtsoratorium. Gottesdienst auf Deutsch.",
+     "note_en": "At 10:00 in both churches with excerpts from the Christmas Oratorio. Service in German.",
+     "url": "https://zurichguru.com/guide/christmas-in-zurich/"
     },
     {
      "time": "11:15",
@@ -261,6 +137,20 @@
      "check": "Eintritt und Karten auf der Seite nicht angegeben, vorher nachfragen.",
      "check_en": "Admission and tickets not stated on the page; ask beforehand.",
      "url": "https://reformiert-zuerich.ch/event/nachmittagskonzert-19312/"
+    },
+    {
+     "time": "15:00",
+     "end": "22:00",
+     "title": "Huîtres & Bulles im Philosophe",
+     "title_en": "Huîtres & Bulles at Philosophe",
+     "venue": "Mère Catherine, Altstadt",
+     "venue_en": "Mère Catherine, Old Town",
+     "cat": "Kulinarik",
+     "note": "Austern und Champagner in der Altstadt, laut Agenda auch am Weihnachtstag.",
+     "note_en": "Oysters and champagne in the Old Town, listed for Christmas Day too.",
+     "check": "Betrieb am Feiertag beim Lokal bestätigen.",
+     "check_en": "Confirm holiday opening with the restaurant.",
+     "url": "https://zuri.net/de/zurich/agenda/25-12-2026"
     }
    ]
   },
@@ -412,10 +302,10 @@
    "weather": {
     "summary": "Nieselregen",
     "summary_en": "Drizzle",
-    "min": 0,
-    "max": 4,
-    "rain_mm": 2.4,
-    "wind_kmh": 9,
+    "min": 1,
+    "max": 5,
+    "rain_mm": 2.1,
+    "wind_kmh": 7,
     "source": "https://meteo-ch.ch/de/previsions-15-jours/zurich.html"
    },
    "hints": [
@@ -431,8 +321,8 @@
     },
     {
      "level": "info",
-     "text": "Nieselregen bei 0 bis 4 °C und rund 2 mm Niederschlag: Schirme bereitstellen. ILLUMINARIUM am Sonntag schon ab 15 Uhr, ILLU.KIDS von 15 bis 18 Uhr mit Animation und DJ, Eintritt frei.",
-     "text_en": "Drizzle at 0 to 4 °C with about 2 mm of rain: have umbrellas ready. ILLUMINARIUM opens at 15:00 on Sunday, ILLU.KIDS from 15:00 to 18:00 with entertainment and a DJ, free entry."
+     "text": "Nieselregen bei 1 bis 5 °C und rund 2 mm Niederschlag: Schirme bereitstellen. ILLUMINARIUM am Sonntag schon ab 15 Uhr, ILLU.KIDS ab 15 Uhr mit Animation und DJ, Eintritt frei.",
+     "text_en": "Drizzle at 1 to 5 °C with about 2 mm of rain: have umbrellas ready. ILLUMINARIUM opens at 15:00 on Sunday, ILLU.KIDS from 15:00 with entertainment and a DJ, free entry."
     }
    ],
    "events": [
@@ -558,10 +448,10 @@
    "weather": {
     "summary": "Bedeckt",
     "summary_en": "Overcast",
-    "min": -1,
-    "max": 4,
+    "min": 1,
+    "max": 5,
     "rain_mm": 0.0,
-    "wind_kmh": 4,
+    "wind_kmh": 11,
     "source": "https://meteo-ch.ch/de/previsions-15-jours/zurich.html"
    },
    "hints": [
@@ -572,8 +462,8 @@
     },
     {
      "level": "info",
-     "text": "Nach drei Tagen mit geschlossenen Läden wieder normaler Werktag. Bedeckt und trocken bei minus 1 bis 4 °C, in der Nacht Frost möglich: warm anziehen.",
-     "text_en": "A normal working day again after three days with shops closed. Overcast and dry at minus 1 to 4 °C, possible frost overnight: dress warmly."
+     "text": "Nach drei Tagen mit geschlossenen Läden wieder normaler Werktag, ShopVille im HB 9 bis 21 Uhr. Bedeckt und laut Prognose trocken bei 1 bis 5 °C, Wind um 11 km/h: warm anziehen.",
+     "text_en": "A normal working day again after three days with shops closed, ShopVille at the main station 9:00 to 21:00. Overcast and dry according to the forecast at 1 to 5 °C, wind around 11 km/h: dress warmly."
     },
     {
      "level": "info",
@@ -674,19 +564,19 @@
   {
    "date": "2026-12-29",
    "weather": {
-    "summary": "Leichter Nieselregen",
-    "summary_en": "Light drizzle",
+    "summary": "Bedeckt",
+    "summary_en": "Overcast",
     "min": 0,
-    "max": 5,
-    "rain_mm": 0.4,
-    "wind_kmh": 9,
+    "max": 6,
+    "rain_mm": 0.0,
+    "wind_kmh": 7,
     "source": "https://meteo-ch.ch/de/previsions-15-jours/zurich.html"
    },
    "hints": [
     {
      "level": "info",
-     "text": "Normaler Werktag, Läden offen, ShopVille im HB 9 bis 21 Uhr. Kunsthaus und FIFA Museum 10 bis 18 Uhr, Landesmuseum 10 bis 17 Uhr, Lindt Home of Chocolate 10 bis 19 Uhr. Leichter Nieselregen bei 0 bis 5 °C: warm anziehen.",
-     "text_en": "Normal working day, shops open, ShopVille at the main station 9:00 to 21:00. Kunsthaus and FIFA Museum 10:00 to 18:00, Swiss National Museum 10:00 to 17:00, Lindt Home of Chocolate 10:00 to 19:00. Light drizzle at 0 to 5 °C: dress warmly."
+     "text": "Normaler Werktag, Läden offen, ShopVille im HB 9 bis 21 Uhr. Kunsthaus und FIFA Museum 10 bis 18 Uhr, Landesmuseum 10 bis 17 Uhr, Lindt Home of Chocolate 10 bis 19 Uhr. Bedeckt und laut Prognose trocken bei 0 bis 6 °C.",
+     "text_en": "Normal working day, shops open, ShopVille at the main station 9:00 to 21:00. Kunsthaus and FIFA Museum 10:00 to 18:00, Swiss National Museum 10:00 to 17:00, Lindt Home of Chocolate 10:00 to 19:00. Overcast and dry according to the forecast at 0 to 6 °C."
     },
     {
      "level": "info",
@@ -812,19 +702,19 @@
   {
    "date": "2026-12-30",
    "weather": {
-    "summary": "Nieselregen",
-    "summary_en": "Drizzle",
-    "min": 4,
+    "summary": "Bedeckt",
+    "summary_en": "Overcast",
+    "min": -1,
     "max": 5,
-    "rain_mm": 11.4,
-    "wind_kmh": 14,
+    "rain_mm": 0.0,
+    "wind_kmh": 11,
     "source": "https://meteo-ch.ch/de/previsions-15-jours/zurich.html"
    },
    "hints": [
     {
      "level": "warn",
-     "text": "Nasser Tag: Nieselregen mit rund 11 mm bei 4 bis 5 °C, Wind um 14 km/h. Schirme bereitstellen und Taxis für den Abend früh bestellen: Silvesterkonzert in der Tonhalle (19:30) und zwei Vorstellungen im Schauspielhaus (je 20 Uhr).",
-     "text_en": "A wet day: drizzle with around 11 mm at 4 to 5 °C, wind around 14 km/h. Have umbrellas ready and book evening taxis early: New Year's Eve concert at the Tonhalle (19:30) and two Schauspielhaus performances (both 20:00)."
+     "text": "Dichter Abend: Silvesterkonzert in der Tonhalle (19:30), zwei Vorstellungen im Schauspielhaus (je 20 Uhr) und der letzte Abend des ILLUMINARIUM. Taxis für den Abend früh bestellen. Bedeckt und laut Prognose trocken bei minus 1 bis 5 °C.",
+     "text_en": "Busy evening: New Year's Eve concert at the Tonhalle (19:30), two Schauspielhaus performances (both 20:00) and the last evening of the ILLUMINARIUM. Book evening taxis early. Overcast and dry according to the forecast at minus 1 to 5 °C."
     },
     {
      "level": "info",
@@ -833,8 +723,8 @@
     },
     {
      "level": "info",
-     "text": "Normaler Werktag, Läden offen. Kunsthaus 10 bis 18 Uhr, Landesmuseum 10 bis 17 Uhr. Für morgen (Silvester) sagt die Prognose Schneeschauer bei 1 bis 4 °C voraus.",
-     "text_en": "Normal working day, shops open. Kunsthaus 10:00 to 18:00, Swiss National Museum 10:00 to 17:00. The forecast for tomorrow (New Year's Eve) shows snow showers at 1 to 4 °C."
+     "text": "Normaler Werktag, Läden offen. Kunsthaus 10 bis 18 Uhr, Landesmuseum 10 bis 17 Uhr. Für morgen (Silvester) sagt die Prognose leichten Nieselregen bei 0 bis 3 °C voraus.",
+     "text_en": "Normal working day, shops open. Kunsthaus 10:00 to 18:00, Swiss National Museum 10:00 to 17:00. The forecast for tomorrow (New Year's Eve) shows light drizzle at 0 to 3 °C."
     }
    ],
    "events": [
@@ -944,6 +834,145 @@
      "note": "Laut Spielplan Karten erhältlich. Übertitel im Spielplan nicht angegeben.",
      "note_en": "Tickets available according to the schedule. No surtitles listed in the schedule.",
      "url": "https://www.schauspielhaus.ch/en/spielplan"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "weather": {
+    "summary": "Leichter Nieselregen",
+    "summary_en": "Light drizzle",
+    "min": 0,
+    "max": 3,
+    "rain_mm": 3.0,
+    "wind_kmh": 6,
+    "source": "https://meteo-ch.ch/de/previsions-15-jours/zurich.html"
+   },
+   "hints": [
+    {
+     "level": "warn",
+     "text": "Silvesterzauber am See: Feuerwerk mit Musik von 00:20 bis 00:35, erstmals über dem Hafenbecken vom Bellevue bis zum General-Guisan-Quai. Ab etwa 21 Uhr fahren keine Trams mehr über Bellevue und Bürkliplatz, ÖV bis mindestens 4 Uhr. Nach dem Feuerwerk bis etwa 01:30 Wartezeiten in Stadelhofen, besser über HB, Enge oder Wollishofen zurück.",
+     "text_en": "New Year's Eve by the lake: fireworks with music from 00:20 to 00:35, for the first time over the harbour basin from Bellevue to General-Guisan-Quai. From about 21:00 trams no longer cross Bellevue and Bürkliplatz; public transport runs until at least 04:00. After the fireworks expect waits at Stadelhofen until about 01:30; better return via HB, Enge or Wollishofen."
+    },
+    {
+     "level": "warn",
+     "text": "Läden schliessen meist zwischen 16 und 18 Uhr, ShopVille im HB 9 bis 18 Uhr. Kunsthaus, FIFA Museum, Lindt Home of Chocolate und Hürlimannbad bis 16 Uhr, Dolder Eisbahn bis 17:45, Landesmuseum 10 bis 17 Uhr. Taxis für die Nacht sehr früh vorbestellen.",
+     "text_en": "Shops mostly close between 16:00 and 18:00, ShopVille at the main station 9:00 to 18:00. Kunsthaus, FIFA Museum, Lindt Home of Chocolate and Hürlimannbad until 16:00, Dolder ice rink until 17:45, Swiss National Museum 10:00 to 17:00. Pre-book taxis for the night very early."
+    },
+    {
+     "level": "info",
+     "text": "Leichter Nieselregen bei 0 bis 3 °C, rund 3 mm: für den Abend am See warm anziehen und Schirme mitgeben. Privates Feuerwerk ist auf dem Festgelände verboten.",
+     "text_en": "Light drizzle at 0 to 3 °C, around 3 mm: dress warmly for the evening by the lake and hand out umbrellas. Private fireworks are banned on the festival grounds."
+    }
+   ],
+   "events": [
+    {
+     "time": "11:30",
+     "title": "Silvesterzauber am See",
+     "title_en": "New Year's Eve by the lake (Silvesterzauber)",
+     "venue": "Seebecken, Bellevue bis General-Guisan-Quai",
+     "venue_en": "Lake basin, Bellevue to General-Guisan-Quai",
+     "cat": "Kultur",
+     "pick": true,
+     "note": "Streetfood und Bars ab 11:30, Magic Kids Zone im Kongresshaus 14 bis 17:30, Festplätze mit Musik ab 20 Uhr, Glockengeläut 23:40 bis 23:58, Feuerwerk mit Musik 00:20 bis 00:35. Musik draussen bis 02:30, Magic Party im Kongresshaus bis 5 Uhr. Eintritt frei.",
+     "note_en": "Street food and bars from 11:30, Magic Kids Zone at the Kongresshaus 14:00 to 17:30, music on the festival squares from 20:00, church bells 23:40 to 23:58, fireworks with music 00:20 to 00:35. Outdoor music until 02:30, Magic Party at the Kongresshaus until 05:00. Free entry.",
+     "url": "https://www.silvesterzauber.ch/"
+    },
+    {
+     "time": "14:00",
+     "title": "Circus Conelli",
+     "venue": "Bauschänzli, Stadthausquai 2",
+     "cat": "Show & Bühne",
+     "note": "Letzte Nachmittagsvorstellung des Jahres, laut Spielplan Karten. Die Silvester-Gala um 19 Uhr ist ausverkauft.",
+     "note_en": "Last afternoon show of the year, tickets according to the schedule. The New Year's Eve gala at 19:00 is sold out.",
+     "url": "https://circus-conelli.ch/circus-vorstellung/"
+    },
+    {
+     "time": "16:00",
+     "title": "Cinderella: Das Musical",
+     "title_en": "Cinderella: the musical",
+     "venue": "Theater 11, Thurgauerstrasse 7",
+     "cat": "Familie",
+     "note": "Familienmusical auf Deutsch, empfohlen ab 6 Jahren.",
+     "note_en": "Family musical in German, recommended from age 6.",
+     "url": "https://www.guidle.com/de/museen/kinder/veranstaltungen/zuerich/cinderella-das-musical_AJRYc6B"
+    },
+    {
+     "time": "17:00",
+     "title": "Silvesterauftakt: Tribute to John Lennon",
+     "title_en": "New Year's Eve opener: Tribute to John Lennon",
+     "venue": "Theater Rigiblick, Germaniastrasse 99",
+     "cat": "Show & Bühne",
+     "note": "Musiktheater zum Auftakt der Silvesternacht, danach Silvester-Dinner im Restaurant Rigiblick möglich.",
+     "note_en": "Music theatre to open New Year's Eve, followed by an optional New Year's Eve dinner at Restaurant Rigiblick next door.",
+     "url": "https://www.guidle.com/de/fRSEHr"
+    },
+    {
+     "time": "18:00",
+     "title": "Die lustige Witwe (Franz Lehár)",
+     "title_en": "The Merry Widow (Franz Lehár)",
+     "venue": "Opernhaus Zürich, Hauptbühne",
+     "venue_en": "Zurich Opera House, main stage",
+     "cat": "Klassik & Oper",
+     "pick": true,
+     "note": "Inszenierung von Barrie Kosky, auf Deutsch mit deutschen und englischen Übertiteln. Laut Spielplan Karten erhältlich.",
+     "note_en": "Staged by Barrie Kosky, in German with German and English surtitles. Tickets available according to the schedule.",
+     "url": "https://www.opernhaus.ch/en/spielplan/calendar/"
+    },
+    {
+     "time": "18:00",
+     "title": "Night of the Opera im Sonnenberg",
+     "title_en": "Night of the Opera at the Sonnenberg",
+     "venue": "Restaurant Sonnenberg, Hitzigweg 15",
+     "cat": "Kulinarik",
+     "note": "Siebengang-Galadinner mit Opernmusik und Champagner auf der Terrasse mit Blick auf das Feuerwerk.",
+     "note_en": "Seven-course gala dinner with opera music and champagne on the terrace overlooking the fireworks.",
+     "check": "Freie Plätze direkt beim Restaurant erfragen.",
+     "check_en": "Ask the restaurant directly about availability.",
+     "url": "https://zuri.net/de/zurich/agenda/31-12-2026"
+    },
+    {
+     "time": "18:30",
+     "title": "Silvester-Galadinner im Lake Side",
+     "title_en": "New Year's Eve gala dinner at Lake Side",
+     "venue": "Lake Side, Bellerivestrasse 170",
+     "cat": "Kulinarik",
+     "note": "Champagner-Apéro mit Austern und Kaviar auf der Winterterrasse, danach Galadinner in fünf Gängen direkt am See.",
+     "note_en": "Champagne reception with oysters and caviar on the winter terrace, then a five-course gala dinner right by the lake.",
+     "check": "Freie Plätze direkt beim Restaurant erfragen.",
+     "check_en": "Ask the restaurant directly about availability.",
+     "url": "https://www.guidle.com/de/veranstaltungen/print/zuerich/silvester-galadinner-am-zuerichsee_ARDchqP"
+    },
+    {
+     "time": "19:00",
+     "title": "Silvesterkonzert mit Wayne Marshall",
+     "title_en": "New Year's Eve concert with Wayne Marshall",
+     "venue": "Tonhalle Zürich",
+     "cat": "Klassik & Oper",
+     "pick": true,
+     "note": "Tonhalle-Orchester unter Wayne Marshall: Gershwin, Ellington, Bernstein, Tschaikowsky und Farrington.",
+     "note_en": "Tonhalle-Orchester under Wayne Marshall: Gershwin, Ellington, Bernstein, Tchaikovsky and Farrington.",
+     "url": "https://tonhallezuerich.ch/home-tz/konzerte/kalender/"
+    },
+    {
+     "time": "19:30",
+     "title": "Die Dreigroschenoper: Silvestervorstellung",
+     "title_en": "Die Dreigroschenoper (The Threepenny Opera): New Year's Eve performance",
+     "venue": "Schauspielhaus Zürich, Pfauen",
+     "cat": "Show & Bühne",
+     "note": "Laut Spielplan Karten erhältlich. Übertitel im Spielplan nicht angegeben.",
+     "note_en": "Tickets available according to the schedule. Surtitles not stated in the schedule.",
+     "url": "https://www.schauspielhaus.ch/en/spielplan"
+    },
+    {
+     "time": "19:30",
+     "end": "22:00",
+     "title": "Comedy Brew: English Stand-Up",
+     "venue": "ROBIN'S bar & coffee",
+     "cat": "Show & Bühne",
+     "note": "Rund zehn englischsprachige Comedians am Silvesterabend.",
+     "note_en": "Around ten English-speaking comedians on New Year's Eve.",
+     "url": "https://zuri.net/de/zurich/agenda/31-12-2026"
     }
    ]
   }
@@ -1140,14 +1169,14 @@
    "title_en": "Huîtres & Bulles at Philosophe",
    "venue": "Mère Catherine, Altstadt",
    "venue_en": "Mère Catherine, Old Town",
-   "dates": "laut Agenda am 24., 25., 26. und 27.12.2026, jeweils 15 bis 22 Uhr",
-   "dates_en": "according to the listings on 24, 25, 26 and 27 Dec 2026, 15:00 to 22:00",
+   "dates": "laut Agenda am 24. bis 27.12. und am 31.12.2026, jeweils 15 bis 22 Uhr",
+   "dates_en": "according to the listings on 24 to 27 Dec and on 31 Dec 2026, 15:00 to 22:00",
    "cat": "Kulinarik",
    "note": "Austern und Weine, dazu ein Austern-Spezialangebot mit Champagner.",
    "note_en": "Oysters and wines, plus an oyster special with champagne.",
    "check": "Laufzeit und Ruhetage in der Agenda nicht angegeben.",
    "check_en": "Run and closing days not given in the listings.",
-   "url": "https://zuri.net/de/zurich/agenda/27-12-2026"
+   "url": "https://zuri.net/de/zurich/agenda/31-12-2026"
   },
   {
    "title": "Winterzauber Uetliberg",
@@ -1175,21 +1204,6 @@
  ],
  "preview": [
   {
-   "date": "2026-12-31",
-   "title": "Silvesterkonzert mit Wayne Marshall (19:00)",
-   "title_en": "New Year's Eve concert with Wayne Marshall (19:00)",
-   "venue": "Tonhalle Zürich",
-   "url": "https://www.myswitzerland.com/en-ch/experiences/events/silvesterkonzert-mit-wayne-marshall-1/"
-  },
-  {
-   "date": "2026-12-31",
-   "title": "Silvesterzauber am See: Streetfood ab 11:30, Glockengeläut 23:40, Feuerwerk mit Musik 00:20 bis 00:35",
-   "title_en": "New Year's Eve by the lake: street food from 11:30, church bells 23:40, fireworks with music 00:20 to 00:35",
-   "venue": "Seebecken, Bürkliplatz bis General-Guisan-Quai",
-   "venue_en": "Lake basin, Bürkliplatz to General-Guisan-Quai",
-   "url": "https://www.silvesterzauber.ch/"
-  },
-  {
    "date": "2027-01-01",
    "title": "Neujahrskonzert «Fuchs & Jordan» (11:15, auch am 2.1. um 19:30)",
    "title_en": "New Year's Concert «Fuchs & Jordan» (11:15, also on 2 Jan at 19:30)",
@@ -1203,6 +1217,13 @@
    "title_en": "ZSC Lions vs EV Zug (19:45)",
    "venue": "Swiss Life Arena, Altstetten",
    "url": "https://www.nau.ch/sport/zsc-lions/matches"
+  },
+  {
+   "date": "2027-01-02",
+   "title": "Neujahrskonzert der Zürcher Symphoniker (11:00)",
+   "title_en": "New Year's Concert of the Zürcher Symphoniker (11:00)",
+   "venue": "Tonhalle Zürich",
+   "url": "https://tonhallezuerich.ch/home-tz/konzerte/kalender/"
   },
   {
    "date": "2027-01-08",
@@ -1237,37 +1258,6 @@
  "advent": {
   "markets": [
    {
-    "title": "Polarzauber im HB",
-    "venue": "Hauptbahnhof, Bahnhofhalle",
-    "dates": "19.11. bis 24.12.2026",
-    "end": "2026-12-24",
-    "hours": "21. bis 23.12. 11 bis 21 Uhr, 24.12. 11 bis 16 Uhr",
-    "note": "Früher Christkindlimarkt. Fondue-Express und Lindt-Weihnachtszug, ideal bei Regen.",
-    "covered": true,
-    "url": "https://www.swissactivities.com/en-ch/christmas-markets/zurich/",
-    "title_en": "Polarzauber at the main station",
-    "venue_en": "Main station, main concourse",
-    "note_en": "Formerly the Christkindlimarkt. Fondue Express and Lindt Christmas train, ideal on rainy days.",
-    "dates_en": "19 Nov to 24 Dec 2026",
-    "hours_en": "21 to 23 Dec 11:00 to 21:00, 24 Dec 11:00 to 16:00"
-   },
-   {
-    "title": "Weihnachtsmarkt Münsterhof",
-    "venue": "Münsterhof, vor dem Fraumünster",
-    "dates": "19.11. bis 24.12.2026",
-    "end": "2026-12-24",
-    "hours": "21. bis 23.12. 11 bis 21:30 Uhr, 24.12. offen",
-    "note": "Zürcher Stände, Kulturzelt mit Konzerten an den meisten Abenden.",
-    "url": "https://www.swissactivities.com/en-ch/christmas-markets/zurich/",
-    "title_en": "Münsterhof Christmas Market",
-    "venue_en": "Münsterhof, in front of the Fraumünster",
-    "note_en": "Local Zurich stalls, culture tent with concerts on most evenings.",
-    "dates_en": "19 Nov to 24 Dec 2026",
-    "hours_en": "21 to 23 Dec 11:00 to 21:30, open on 24 Dec",
-    "check": "Schlusszeit am 24.12. nicht publiziert",
-    "check_en": "Closing time on 24 Dec not published"
-   },
-   {
     "title": "ILLUMINARIUM",
     "venue": "Landesmuseum, Innenhof",
     "dates": "5.11. bis 30.12.2026, 24. und 25.12. geschlossen",
@@ -1299,10 +1289,10 @@
     "title": "Circus Conelli, der Weihnachtszirkus",
     "venue": "Bauschänzli, Stadthausquai 2",
     "cat": "Show & Bühne",
-    "note": "Akrobatik, Comedy und Live-Musik, ohne Tiere. Am 24.12. um 11 Uhr (15 Uhr ausverkauft), am 25.12. geschlossen, am 26.12. um 11, 15 und 19 Uhr (15 Uhr ausverkauft), am 27.12. um 11, 15 und 19:30 Uhr, vom 28. bis 30.12. um 14 und 19:30 Uhr, am 31.12. um 14 Uhr und Silvester-Gala um 19 Uhr (ausverkauft).",
+    "note": "Akrobatik, Comedy und Live-Musik, ohne Tiere. Am 25.12. geschlossen, am 26.12. um 11, 15 und 19 Uhr (15 Uhr ausverkauft), am 27.12. um 11, 15 und 19:30 Uhr, vom 28. bis 30.12. um 14 und 19:30 Uhr, am 31.12. um 14 Uhr und Silvester-Gala um 19 Uhr (ausverkauft).",
     "url": "https://circus-conelli.ch/circus-vorstellung/",
     "title_en": "Circus Conelli, the Christmas circus",
-    "note_en": "Acrobatics, comedy and live music, no animals. 24 Dec at 11:00 (15:00 sold out), closed on 25 Dec, 26 Dec at 11:00, 15:00 and 19:00 (15:00 sold out), 27 Dec at 11:00, 15:00 and 19:30, 28 to 30 Dec at 14:00 and 19:30, 31 Dec at 14:00 and New Year's Eve gala at 19:00 (sold out)."
+    "note_en": "Acrobatics, comedy and live music, no animals. Closed on 25 Dec, 26 Dec at 11:00, 15:00 and 19:00 (15:00 sold out), 27 Dec at 11:00, 15:00 and 19:30, 28 to 30 Dec at 14:00 and 19:30, 31 Dec at 14:00 and New Year's Eve gala at 19:00 (sold out)."
    },
    {
     "date": "2026-12-16",
@@ -1326,51 +1316,6 @@
     "note": "Festliches Weihnachtsmenü, an beiden Tagen Mittag 12 bis 15 Uhr und Abendessen ab 17:30.",
     "note_en": "Festive Christmas menu, on both days lunch 12:00 to 15:00 and dinner from 17:30.",
     "url": "https://zurichguru.com/guide/christmas-in-zurich/"
-   },
-   {
-    "date": "2026-12-24",
-    "time": "17:00",
-    "title": "Familiengottesdienst und Christnacht",
-    "title_en": "Family service and Christmas night service",
-    "venue": "Kirche Bühl, Goldbrunnenstrasse 54, Wiedikon",
-    "cat": "Advent",
-    "note": "Familiengottesdienst um 17 Uhr mit Liedern und Geschichte, Christnacht bei Kerzenlicht um 22 Uhr. Eintritt frei.",
-    "note_en": "Family service at 17:00 with carols and a story, candlelit Christmas night service at 22:00. Free entry.",
-    "url": "https://zurichguru.com/guide/christmas-in-zurich/"
-   },
-   {
-    "date": "2026-12-24",
-    "time": "19:00",
-    "title": "Christmas Eve Mass auf Englisch",
-    "venue": "Kirche St. Anton, Hottingen",
-    "cat": "Advent",
-    "note": "English Speaking Catholic Mission, mit Krippenspiel der Kinder während der Messe.",
-    "url": "https://www.forum-magazin.ch/english-speaking-mission/agenda/20261224-holy-mass-410046/",
-    "title_en": "Christmas Eve Mass in English",
-    "venue_en": "St. Anton's Church, Hottingen",
-    "note_en": "English Speaking Catholic Mission, with a children's Nativity Play during Mass."
-   },
-   {
-    "date": "2026-12-24",
-    "time": "19:30",
-    "title": "Comedy Brew: English Stand-Up",
-    "venue": "ROBIN'S bar & coffee",
-    "cat": "Show & Bühne",
-    "note": "Rund zehn englischsprachige Comedians, Türöffnung 19:30.",
-    "note_en": "Around ten English-speaking comedians, doors 19:30.",
-    "url": "https://zuri.net/de/zurich/agenda/24-12-2026"
-   },
-   {
-    "date": "2026-12-24",
-    "time": "22:00",
-    "title": "Christnachtfeier mit Bachs Weihnachtsoratorium",
-    "title_en": "Christmas Eve service with Bach's Christmas Oratorio",
-    "venue": "Grossmünster",
-    "cat": "Advent",
-    "pick": true,
-    "note": "Kantate I mit dem Collegium Musicum Grossmünster. Auf Deutsch, Eintritt frei.",
-    "note_en": "Cantata I with the Collegium Musicum Grossmünster. In German, free entry.",
-    "url": "https://reformiert-zuerich.ch/kirchgemeinde/kirchen/grossmuenster/musik/kantorat/"
    },
    {
     "date": "2026-12-25",
@@ -1622,13 +1567,25 @@
     "date": "2026-12-31",
     "time": "11:30",
     "title": "Silvesterzauber am See",
-    "venue": "Bürkliplatz, Schifflände, General-Guisan-Quai",
+    "venue": "Seebecken, Bellevue bis General-Guisan-Quai",
     "cat": "Kultur",
     "pick": true,
-    "note": "Streetfood und Bars ab 11:30, Magic Kids Zone im Kongresshaus 14 bis 17:30, Musik auf den Festplätzen ab 20 Uhr. Glockengeläut 23:40 bis 23:58, Lichterlöschen um 00:19, Feuerwerk über dem See 00:20 bis 00:35. Musik draussen bis 02:30, Magic Party im Kongresshaus bis 5 Uhr. Eintritt frei, privates Feuerwerk auf dem Festgelände verboten.",
+    "note": "Streetfood und Bars ab 11:30, Magic Kids Zone im Kongresshaus 14 bis 17:30, Musik auf den Festplätzen ab 20 Uhr. Glockengeläut 23:40 bis 23:58, Lichterlöschen um 00:19, Feuerwerk mit Musik 00:20 bis 00:35, erstmals vom Bellevue bis zum General-Guisan-Quai. Musik draussen bis 02:30, Magic Party im Kongresshaus bis 5 Uhr. Eintritt frei, privates Feuerwerk auf dem Festgelände verboten.",
     "url": "https://www.silvesterzauber.ch/",
     "title_en": "New Year's Eve by the lake (Silvesterzauber)",
-    "note_en": "Street food and bars from 11:30, Magic Kids Zone at the Kongresshaus 14:00 to 17:30, music at the festival sites from 20:00. Church bells 23:40 to 23:58, lights out at 00:19, fireworks over the lake 00:20 to 00:35. Outdoor music until 02:30, Magic Party at the Kongresshaus until 05:00. Free entry, private fireworks banned on the festival grounds."
+    "note_en": "Street food and bars from 11:30, Magic Kids Zone at the Kongresshaus 14:00 to 17:30, music on the festival squares from 20:00. Church bells 23:40 to 23:58, lights out at 00:19, fireworks with music 00:20 to 00:35, for the first time from Bellevue to General-Guisan-Quai. Outdoor music until 02:30, Magic Party at the Kongresshaus until 05:00. Free entry, private fireworks banned on the festival grounds.",
+    "venue_en": "Lake basin, Bellevue to General-Guisan-Quai"
+   },
+   {
+    "date": "2026-12-31",
+    "time": "17:00",
+    "title": "Silvesterauftakt: Tribute to John Lennon",
+    "title_en": "New Year's Eve opener: Tribute to John Lennon",
+    "venue": "Theater Rigiblick, Germaniastrasse 99",
+    "cat": "Show & Bühne",
+    "note": "Musiktheater zum Auftakt der Silvesternacht, danach Silvester-Dinner im benachbarten Restaurant Rigiblick möglich.",
+    "note_en": "Music theatre to open New Year's Eve, followed by an optional dinner at the neighbouring Restaurant Rigiblick.",
+    "url": "https://www.guidle.com/de/fRSEHr"
    },
    {
     "date": "2026-12-31",
@@ -1641,6 +1598,32 @@
     "title_en": "The Merry Widow (Lehár)",
     "venue_en": "Zurich Opera House, main stage",
     "note_en": "In German with German and English surtitles, tickets available according to the schedule. Also on 27 Dec at 13:00 and on 3 Jan at 20:00."
+   },
+   {
+    "date": "2026-12-31",
+    "time": "18:00",
+    "title": "Night of the Opera im Sonnenberg",
+    "title_en": "Night of the Opera at the Sonnenberg",
+    "venue": "Restaurant Sonnenberg, Hitzigweg 15",
+    "cat": "Kulinarik",
+    "note": "Siebengang-Galadinner mit Opernmusik und Champagner auf der Terrasse mit Blick auf das Feuerwerk.",
+    "note_en": "Seven-course gala dinner with opera music and champagne on the terrace overlooking the fireworks.",
+    "check": "Freie Plätze direkt beim Restaurant erfragen.",
+    "check_en": "Ask the restaurant directly about availability.",
+    "url": "https://zuri.net/de/zurich/agenda/31-12-2026"
+   },
+   {
+    "date": "2026-12-31",
+    "time": "18:30",
+    "title": "Silvester-Galadinner im Lake Side",
+    "title_en": "New Year's Eve gala dinner at Lake Side",
+    "venue": "Lake Side, Bellerivestrasse 170",
+    "cat": "Kulinarik",
+    "note": "Champagner-Apéro mit Austern und Kaviar auf der Winterterrasse, danach Galadinner in fünf Gängen.",
+    "note_en": "Champagne reception with oysters and caviar on the winter terrace, then a five-course gala dinner.",
+    "check": "Freie Plätze direkt beim Restaurant erfragen.",
+    "check_en": "Ask the restaurant directly about availability.",
+    "url": "https://www.guidle.com/de/veranstaltungen/print/zuerich/silvester-galadinner-am-zuerichsee_ARDchqP"
    },
    {
     "date": "2026-12-31",
@@ -1667,6 +1650,19 @@
    },
    {
     "date": "2026-12-31",
+    "time": "19:00",
+    "title": "FORTUNA: Silvester im NENI",
+    "title_en": "FORTUNA: New Year's Eve at NENI",
+    "venue": "NENI Zurich",
+    "cat": "Kulinarik",
+    "note": "Sechsgang-Dinner mit Shows und Wahrsagerin, danach Party.",
+    "note_en": "Six-course dinner with shows and a fortune teller, followed by a party.",
+    "check": "Adresse und freie Plätze beim Restaurant erfragen.",
+    "check_en": "Ask the restaurant for the address and availability.",
+    "url": "https://zuri.net/de/zurich/agenda/31-12-2026"
+   },
+   {
+    "date": "2026-12-31",
     "time": "19:30",
     "title": "Die Dreigroschenoper: Silvestervorstellung",
     "venue": "Schauspielhaus Zürich, Pfauen",
@@ -1675,6 +1671,16 @@
     "url": "https://www.schauspielhaus.ch/en/spielplan",
     "title_en": "Die Dreigroschenoper (The Threepenny Opera): New Year's Eve performance",
     "note_en": "New Year's Eve performance with introduction at 19:00 and champagne reception afterwards, tickets available according to the schedule. No English surtitles listed in the current schedule."
+   },
+   {
+    "date": "2026-12-31",
+    "time": "19:30",
+    "title": "Comedy Brew: English Stand-Up",
+    "venue": "ROBIN'S bar & coffee",
+    "cat": "Show & Bühne",
+    "note": "Rund zehn englischsprachige Comedians am Silvesterabend, bis 22 Uhr.",
+    "note_en": "Around ten English-speaking comedians on New Year's Eve, until 22:00.",
+    "url": "https://zuri.net/de/zurich/agenda/31-12-2026"
    },
    {
     "date": "2026-12-31",
@@ -1710,6 +1716,18 @@
     "check": "Uhrzeit auf der Seite nicht angegeben, beim Restaurant erfragen.",
     "check_en": "Time not given on the page; ask the restaurant.",
     "url": "https://storchen.ch/en/eat-drink/la-rotisserie"
+   },
+   {
+    "date": "2026-12-31",
+    "title": "Silvestermenü im Zunfthaus zur Zimmerleuten",
+    "title_en": "New Year's Eve menu at Zunfthaus zur Zimmerleuten",
+    "venue": "Zunfthaus zur Zimmerleuten, Limmatquai 40",
+    "cat": "Kulinarik",
+    "note": "Fünfgängiges Silvestermenü im Zunfthaus an der Limmat.",
+    "note_en": "Five-course New Year's Eve menu in the guild house on the Limmat.",
+    "check": "Uhrzeit in der Quelle nicht angegeben, beim Zunfthaus erfragen.",
+    "check_en": "Time not given in the source; ask the guild house.",
+    "url": "https://www.guidle.com/de/museen/kinder/veranstaltungen/zuerich/silvestermenue-im-zunfthaus-zur-zimmerleuten_AY5rhsf"
    },
    {
     "date": "2027-01-01",
@@ -1822,19 +1840,11 @@
   ],
   "holidays": [
    {
-    "date": "2026-12-24",
-    "label": "Heiligabend",
-    "text": "Viele Läden schliessen gegen 16 Uhr, Sihlcity und Glatt um 17 Uhr, ShopVille im HB 9 bis 18 Uhr. Polarzauber 11 bis 16 Uhr, Münsterhof offen. Kunsthaus, FIFA Museum, Zoo und Lindt Home of Chocolate bis 16 Uhr, Landesmuseum und Dolder Eisbahn bis 14 Uhr, Rietberg geschlossen. ILLUMINARIUM und Opernhaus zu. Circus Conelli um 11 Uhr (15 Uhr ausverkauft). Messe auf Englisch um 19 Uhr in St. Anton, Christnachtfeier um 22 Uhr im Grossmünster. Taxis früh vorbestellen.",
-    "url": "https://www.newlyswissed.com/zurich-between-christmas-and-new-year/",
-    "text_en": "Many shops close around 16:00, Sihlcity and Glatt at 17:00, ShopVille at the main station 9:00 to 18:00. Polarzauber 11:00 to 16:00, Münsterhof open. Kunsthaus, FIFA Museum, Zoo and Lindt Home of Chocolate until 16:00, Landesmuseum and Dolder ice rink until 14:00, Rietberg closed. ILLUMINARIUM and Opera House closed. Circus Conelli at 11:00 (15:00 sold out). Mass in English at 19:00 at St. Anton's Church, Christmas Eve service at 22:00 at the Grossmünster. Pre-book taxis early.",
-    "label_en": "Christmas Eve"
-   },
-   {
     "date": "2026-12-25",
     "label": "Weihnachten",
-    "text": "Feiertag, Läden zu, ShopVille im HB 9 bis 18 Uhr offen. Offen sind Landesmuseum (10 bis 17 Uhr), Zoo (9 bis 17 Uhr), Dolder Eisbahn (9 bis 17:45 Uhr) und Hürlimannbad (9 bis 22 Uhr). Zu: Kunsthaus, Rietberg, FIFA Museum, Lindt Home of Chocolate, ILLUMINARIUM, Circus Conelli, Opernhaus. Messe auf Englisch um 11:15 in St. Anton, Bach-Konzert um 14:30 im Grossmünster. Kein Nachtnetz, für späte Rückfahrten Taxis einplanen.",
-    "url": "https://www.newlyswissed.com/zurich-between-christmas-and-new-year/",
-    "text_en": "Public holiday, shops closed, ShopVille at the main station open 9:00 to 18:00. Open: Landesmuseum (10:00 to 17:00), Zoo (9:00 to 17:00), Dolder ice rink (9:00 to 17:45) and Hürlimannbad (9:00 to 22:00). Closed: Kunsthaus, Rietberg, FIFA Museum, Lindt Home of Chocolate, ILLUMINARIUM, Circus Conelli, Opera House. Mass in English at 11:15 at St. Anton's Church, Bach concert at 14:30 at the Grossmünster. No night network; plan taxis for late returns.",
+    "text": "Feiertag, Läden zu, ShopVille im HB 9 bis 18 Uhr offen. Offen sind Landesmuseum (10 bis 17 Uhr), Zoo (9 bis 17 Uhr), Dolder Eisbahn (9 bis 17:45 Uhr) und Hürlimannbad (9 bis 22 Uhr). Zu: Kunsthaus, Rietberg, FIFA Museum, Lindt Home of Chocolate, ILLUMINARIUM, Circus Conelli, Opernhaus. Messe auf Englisch um 11:15 in St. Anton, Bach-Konzert um 14:30 im Grossmünster. Laut ZVV in der Nacht auf den 26.12. kein Nachtnetz, für späte Rückfahrten Taxis einplanen.",
+    "url": "https://www.zvv.ch/de/ueber-uns/zuercher-verkehrsverbund/news/2026/2026-18-12-kein-Nachtnetz-an-Weihnachten.html",
+    "text_en": "Public holiday, shops closed, ShopVille at the main station open 9:00 to 18:00. Open: Landesmuseum (10:00 to 17:00), Zoo (9:00 to 17:00), Dolder ice rink (9:00 to 17:45) and Hürlimannbad (9:00 to 22:00). Closed: Kunsthaus, Rietberg, FIFA Museum, Lindt Home of Chocolate, ILLUMINARIUM, Circus Conelli, Opera House. Mass in English at 11:15 at St. Anton's Church, Bach concert at 14:30 at the Grossmünster. According to ZVV no night network in the night to 26 Dec; plan taxis for late returns.",
     "label_en": "Christmas Day"
    },
    {
@@ -1848,9 +1858,9 @@
    {
     "date": "2026-12-31",
     "label": "Silvester",
-    "text": "Silvesterzauber am See: Streetfood ab 11:30, Musik ab 20 Uhr, Glockengeläut 23:40 bis 23:58, Feuerwerk mit Musik ab 00:20. ÖV fährt bis etwa 4 Uhr, ab etwa 21 Uhr sind einzelne Linien am See verkürzt. Nach Mitternacht nicht über Stadelhofen schicken (Wartezeiten bis etwa 01:30), besser HB, Enge oder Wollishofen. Läden schliessen meist zwischen 16 und 18 Uhr, ShopVille 9 bis 18 Uhr. Kunsthaus, FIFA Museum und Lindt bis 16 Uhr.",
+    "text": "Silvesterzauber am See: Streetfood ab 11:30, Musik ab 20 Uhr, Glockengeläut 23:40 bis 23:58, Feuerwerk mit Musik 00:20 bis 00:35, erstmals vom Bellevue bis zum General-Guisan-Quai. Ab etwa 21 Uhr fahren keine Trams mehr über Bellevue und Bürkliplatz, ÖV bis mindestens 4 Uhr. Nach Mitternacht nicht über Stadelhofen schicken (Wartezeiten bis etwa 01:30), besser HB, Enge oder Wollishofen. Läden schliessen meist zwischen 16 und 18 Uhr, ShopVille 9 bis 18 Uhr. Kunsthaus, FIFA Museum, Lindt und Hürlimannbad bis 16 Uhr, Landesmuseum 10 bis 17 Uhr.",
     "url": "https://www.newlyswissed.com/zurich-between-christmas-and-new-year/",
-    "text_en": "New Year's Eve by the lake: street food from 11:30, music from 20:00, church bells 23:40 to 23:58, fireworks with music from 00:20. Public transport runs until about 04:00; from about 21:00 some lines near the lake are cut short. After midnight avoid Stadelhofen (waits until about 01:30); HB, Enge or Wollishofen are better. Shops mostly close between 16:00 and 18:00, ShopVille 9:00 to 18:00. Kunsthaus, FIFA Museum and Lindt until 16:00.",
+    "text_en": "New Year's Eve by the lake: street food from 11:30, music from 20:00, church bells 23:40 to 23:58, fireworks with music 00:20 to 00:35, for the first time from Bellevue to General-Guisan-Quai. From about 21:00 trams no longer cross Bellevue and Bürkliplatz; public transport runs until at least 04:00. After midnight avoid Stadelhofen (waits until about 01:30); HB, Enge or Wollishofen are better. Shops mostly close between 16:00 and 18:00, ShopVille 9:00 to 18:00. Kunsthaus, FIFA Museum, Lindt and Hürlimannbad until 16:00, Landesmuseum 10:00 to 17:00.",
     "label_en": "New Year's Eve"
    },
    {
@@ -2167,10 +2177,10 @@
   }
  ],
  "films": {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "source": "https://en.cinefile.ch/cinema/times/0",
-  "note": "Zeiten laut cinefile.ch, vor dem Kinobesuch beim Kino bestätigen. Stand 13:40 Uhr, frühere Vorstellungen von heute sind nicht mehr aufgeführt.",
-  "note_en": "Times according to cinefile.ch; confirm with the cinema before going. As of 13:40, earlier shows today are no longer listed.",
+  "note": "Zeiten laut cinefile.ch, vor dem Kinobesuch beim Kino bestätigen. Einzelne Zeilen waren auf der Seite keinem Film eindeutig zugeordnet.",
+  "note_en": "Times according to cinefile.ch; confirm with the cinema before going. A few rows on the page were not clearly assigned to a film.",
   "items": [
    {
     "title": "Dune: Part Three",
@@ -2178,20 +2188,20 @@
     "pick": true,
     "shows": [
      {
+      "cinema": "blue Cinema Abaton",
+      "times": "12:25, 16:00, 19:30, 22:55"
+     },
+     {
       "cinema": "Houdini",
       "times": "13:50, 17:10, 20:20, 20:40"
      },
      {
-      "cinema": "Arena Cinemas",
-      "times": "13:50, 16:30, 17:10, 19:55, 20:30"
-     },
-     {
-      "cinema": "blue Cinema Abaton",
-      "times": "14:00"
+      "cinema": "blue Cinema Corso",
+      "times": "13:05, 16:35, 20:15"
      }
     ],
-    "note": "Auch im KinoKoni (14:20, 16:30).",
-    "note_en": "Also at KinoKoni (14:20, 16:30)."
+    "note": "Auch im Capitol (16:30, 20:00), in den Arena Cinemas und im KinoKoni.",
+    "note_en": "Also at the Capitol (16:30, 20:00), Arena Cinemas and KinoKoni."
    },
    {
     "title": "Wild Horse Nine",
@@ -2200,35 +2210,39 @@
     "shows": [
      {
       "cinema": "Houdini",
-      "times": "18:20, 21:00"
+      "times": "11:30, 18:20, 21:00"
      },
      {
-      "cinema": "KinoKoni",
-      "times": "17:40"
+      "cinema": "blue Cinema Capitol",
+      "times": "15:50"
+     },
+     {
+      "cinema": "Arthouse Movie",
+      "times": "20:00"
      }
     ],
-    "note": "Neuer Film von Martin McDonagh.",
-    "note_en": "New film by Martin McDonagh."
+    "note": "Neuer Film von Martin McDonagh. Auch im KinoKoni (20:50).",
+    "note_en": "New film by Martin McDonagh. Also at KinoKoni (20:50)."
    },
    {
     "title": "Avengers: Doomsday",
     "version": "En/de/fr",
     "shows": [
      {
+      "cinema": "blue Cinema Abaton",
+      "times": "13:00 (3D), 16:45 (3D), 17:00, 20:30, 20:30 (3D), 22:50, 23:00 (3D)"
+     },
+     {
       "cinema": "Arena Cinemas",
       "times": "13:45 (3D), 14:10, 16:45, 17:00 (3D), 17:30, 20:10, 20:15 (3D), 20:45"
      },
      {
-      "cinema": "blue Cinema Abaton",
-      "times": "14:10 (3D)"
-     },
-     {
-      "cinema": "KinoKoni",
-      "times": "14:00, 17:20"
+      "cinema": "blue Cinema Corso",
+      "times": "13:20, 16:55, 20:30"
      }
     ],
-    "note": "Auch im Metropol (13:45) und im Corso (13:50).",
-    "note_en": "Also at Metropol (13:45) and Corso (13:50)."
+    "note": "Auch im Capitol (17:20, 20:30), im Metropol und im KinoKoni.",
+    "note_en": "Also at the Capitol (17:20, 20:30), Metropol and KinoKoni."
    },
    {
     "title": "You Can See Everything",
@@ -2236,51 +2250,71 @@
     "shows": [
      {
       "cinema": "Riffraff",
-      "times": "16:40, 19:00"
+      "times": "13:20, 16:40, 19:00, 22:30"
      },
      {
       "cinema": "Houdini",
       "times": "17:00, 20:10"
      },
      {
-      "cinema": "Arena Cinemas",
-      "times": "17:30"
+      "cinema": "Arthouse Le Paris",
+      "times": "19:50"
      }
     ],
-    "note": "Auch im KinoKoni (16:40). Laufzeit fast drei Stunden.",
-    "note_en": "Also at KinoKoni (16:40). Running time almost three hours."
+    "note": "Laufzeit fast drei Stunden. Auch im Arthouse Movie (14:10), Capitol (19:45), Metropol, in den Arena Cinemas und im KinoKoni.",
+    "note_en": "Running time almost three hours. Also at Arthouse Movie (14:10), Capitol (19:45), Metropol, Arena Cinemas and KinoKoni."
    },
    {
     "title": "Jumanji: Open World",
     "version": "En/de/fr",
     "shows": [
      {
+      "cinema": "blue Cinema Capitol",
+      "times": "15:15, 18:00, 20:45"
+     },
+     {
       "cinema": "blue Cinema Abaton",
-      "times": "13:45, 14:45"
+      "times": "13:45, 18:00, 21:00"
      },
      {
       "cinema": "Arena Cinemas",
       "times": "14:15, 18:25, 21:10"
-     },
-     {
-      "cinema": "blue Cinema Capitol",
-      "times": "15:30"
      }
     ],
-    "note": "Auch im Metropol (14:15) und im KinoKoni (15:00, 17:50).",
-    "note_en": "Also at Metropol (14:15) and KinoKoni (15:00, 17:50)."
+    "note": "Auch im Metropol (13:00, 20:45) und im KinoKoni (14:30, 20:30).",
+    "note_en": "Also at Metropol (13:00, 20:45) and KinoKoni (14:30, 20:30)."
    },
    {
     "title": "The Hunger Games: Sunrise on the Reaping",
     "version": "En/de/fr",
     "shows": [
      {
-      "cinema": "KinoKoni",
-      "times": "17:10"
+      "cinema": "blue Cinema Abaton",
+      "times": "12:30, 19:10"
      },
      {
-      "cinema": "Arena Cinemas",
-      "times": "20:25"
+      "cinema": "blue Cinema Capitol",
+      "times": "16:30"
+     },
+     {
+      "cinema": "blue Cinema Corso",
+      "times": "20:00"
+     }
+    ],
+    "note": "Auch im KinoKoni (20:20) und in den Arena Cinemas (20:25).",
+    "note_en": "Also at KinoKoni (20:20) and Arena Cinemas (20:25)."
+   },
+   {
+    "title": "The Only Living Pickpocket in New York",
+    "version": "En/de/fr",
+    "shows": [
+     {
+      "cinema": "blue Cinema Capitol",
+      "times": "15:45"
+     },
+     {
+      "cinema": "KinoKoni",
+      "times": "18:40"
      }
     ]
    },
@@ -2289,27 +2323,23 @@
     "version": "En/de/fr",
     "shows": [
      {
+      "cinema": "blue Cinema Corso",
+      "times": "14:00"
+     },
+     {
       "cinema": "blue Cinema Capitol",
-      "times": "15:15"
+      "times": "20:45"
      }
     ]
-   },
-   {
-    "title": "The Angry Birds Movie 3",
-    "version": "En/de/fr",
-    "shows": [
-     {
-      "cinema": "Arena Cinemas",
-      "times": "15:45"
-     }
-    ],
-    "note": "Familienfilm in englischer Originalversion.",
-    "note_en": "Family film in the original English version."
    },
    {
     "title": "Focker-in-Law",
     "version": "En/de/fr",
     "shows": [
+     {
+      "cinema": "blue Cinema Corso",
+      "times": "17:10"
+     },
      {
       "cinema": "Arena Cinemas",
       "times": "17:35"
@@ -2327,24 +2357,28 @@
     ]
    },
    {
-    "title": "Hokum",
-    "version": "En/de",
+    "title": "The Angry Birds Movie 3",
+    "version": "En/de/fr",
     "shows": [
      {
       "cinema": "Arena Cinemas",
-      "times": "21:15"
+      "times": "15:45"
      }
-    ]
+    ],
+    "note": "Familienfilm in englischer Originalversion.",
+    "note_en": "Family film in the original English version."
    },
    {
-    "title": "Nine to Five",
+    "title": "Mrs. Doubtfire",
     "version": "E/d",
     "shows": [
      {
       "cinema": "Xenix",
-      "times": "21:00"
+      "times": "17:00"
      }
-    ]
+    ],
+    "note": "Klassiker. Im Xenix um 20 Uhr auch The Birdcage (E/d).",
+    "note_en": "A classic. The Birdcage (E/d) also plays at the Xenix at 20:00."
    }
   ]
  }
