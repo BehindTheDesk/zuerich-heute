@@ -1,17 +1,18 @@
 {
  "version": 1,
- "updated": "2026-12-27T05:43:49+01:00",
+ "updated": "2026-12-27T13:44:08+01:00",
  "days": [
   {
    "date": "2026-12-27",
    "weather": {
-    "summary": "Leichter Regen",
-    "summary_en": "Light rain",
-    "min": 2,
+    "summary": "Regen",
+    "summary_en": "Rain",
+    "min": 3,
     "max": 6,
-    "rain_mm": 4.2,
-    "wind_kmh": 13,
-    "source": "https://meteo-ch.ch/de/previsions-15-jours/zurich.html"
+    "rain_mm": 7.5,
+    "wind_kmh": 12,
+    "sunset": "16:46",
+    "source": "https://meteo-ch.ch/en/cities/zurich.html"
    },
    "hints": [
     {
@@ -26,8 +27,8 @@
     },
     {
      "level": "info",
-     "text": "Leichter Regen bei 2 bis 6 °C und rund 4 mm, Wind um 13 km/h: Schirme bereitstellen. ILLUMINARIUM am Sonntag schon ab 15 Uhr, mit Kids Disco (Eintritt frei).",
-     "text_en": "Light rain at 2 to 6 °C with about 4 mm, wind around 13 km/h: have umbrellas ready. ILLUMINARIUM opens at 15:00 on Sunday, with a Kids Disco (free entry)."
+     "text": "Regen bei 3 bis 6 °C und rund 7,5 mm, Wind um 12 km/h: Schirme bereitstellen. Sonnenuntergang 16:46. ILLUMINARIUM am Sonntag schon ab 15 Uhr, mit Kids Disco (Eintritt frei).",
+     "text_en": "Rain at 3 to 6 °C with about 7.5 mm, wind around 12 km/h: have umbrellas ready. Sunset at 16:46. ILLUMINARIUM opens at 15:00 on Sunday, with a Kids Disco (free entry)."
     }
    ],
    "events": [
@@ -60,10 +61,9 @@
      "venue": "Opernhaus Zürich, Hauptbühne",
      "venue_en": "Zurich Opera House, main stage",
      "cat": "Klassik & Oper",
-     "pick": true,
-     "note": "Inszenierung von Barrie Kosky, auf Deutsch mit deutschen und englischen Übertiteln. Laut Spielplan Karten erhältlich. Besetzung laut Bachtrack u. a. Diana Damrau (Hanna Glawari) und Pavol Breslik (Danilo), Leitung Giedrė Šlekytė.",
-     "note_en": "Staged by Barrie Kosky, in German with German and English surtitles. Tickets available according to the schedule. Cast according to Bachtrack includes Diana Damrau (Hanna Glawari) and Pavol Breslik (Danilo), conducted by Giedrė Šlekytė.",
-     "url": "https://www.opernhaus.ch/en/spielplan/calendar/die-lustige-witwe/"
+     "note": "Inszenierung von Barrie Kosky, auf Deutsch mit deutschen und englischen Übertiteln. Laut Kalender inzwischen ausverkauft. Besetzung laut Bachtrack u. a. Diana Damrau (Hanna Glawari) und Pavol Breslik (Danilo), Leitung Giedrė Šlekytė.",
+     "note_en": "Staged by Barrie Kosky, in German with German and English surtitles. Now sold out according to the calendar. Cast according to Bachtrack includes Diana Damrau (Hanna Glawari) and Pavol Breslik (Danilo), conducted by Giedrė Šlekytė.",
+     "url": "https://www.opernhaus.ch/en/spielplan/calendar/"
     },
     {
      "time": "13:30",
@@ -150,11 +150,11 @@
    "weather": {
     "summary": "Leichter Nieselregen",
     "summary_en": "Light drizzle",
-    "min": 4,
-    "max": 9,
-    "rain_mm": 1.7,
-    "wind_kmh": 20,
-    "source": "https://meteo-ch.ch/de/previsions-15-jours/zurich.html"
+    "min": 5,
+    "max": 8,
+    "rain_mm": 0.5,
+    "wind_kmh": 15,
+    "source": "https://meteo-ch.ch/en/cities/zurich.html"
    },
    "hints": [
     {
@@ -164,8 +164,8 @@
     },
     {
      "level": "info",
-     "text": "Normaler Werktag, Läden offen, ShopVille im HB 9 bis 21 Uhr, Lindt Home of Chocolate 10 bis 19 Uhr. Leichter Nieselregen bei 4 bis 9 °C, Wind um 20 km/h: Schirme bereithalten.",
-     "text_en": "Normal working day, shops open, ShopVille at the main station 9:00 to 21:00, Lindt Home of Chocolate 10:00 to 19:00. Light drizzle at 4 to 9 °C, wind around 20 km/h: keep umbrellas ready."
+     "text": "Normaler Werktag, Läden offen, ShopVille im HB 9 bis 21 Uhr, Lindt Home of Chocolate 10 bis 19 Uhr. Leichter Nieselregen bei 5 bis 8 °C, Wind um 15 km/h: Schirme bereithalten.",
+     "text_en": "Normal working day, shops open, ShopVille at the main station 9:00 to 21:00, Lindt Home of Chocolate 10:00 to 19:00. Light drizzle at 5 to 8 °C, wind around 15 km/h: keep umbrellas ready."
     },
     {
      "level": "info",
@@ -293,8 +293,8 @@
     "min": 3,
     "max": 9,
     "rain_mm": 0.5,
-    "wind_kmh": 13,
-    "source": "https://meteo-ch.ch/de/previsions-15-jours/zurich.html"
+    "wind_kmh": 14,
+    "source": "https://meteo-ch.ch/en/cities/zurich.html"
    },
    "hints": [
     {
@@ -426,19 +426,19 @@
   {
    "date": "2026-12-30",
    "weather": {
-    "summary": "Leichter Nieselregen",
-    "summary_en": "Light drizzle",
+    "summary": "Nieselregen",
+    "summary_en": "Drizzle",
     "min": 1,
-    "max": 7,
-    "rain_mm": 0.2,
-    "wind_kmh": 7,
-    "source": "https://meteo-ch.ch/de/previsions-15-jours/zurich.html"
+    "max": 8,
+    "rain_mm": 0.9,
+    "wind_kmh": 9,
+    "source": "https://meteo-ch.ch/en/cities/zurich.html"
    },
    "hints": [
     {
      "level": "warn",
-     "text": "Dichter Abend: Silvesterkonzert in der Tonhalle (19:30), zwei Vorstellungen im Schauspielhaus (je 20 Uhr) und der letzte Abend des ILLUMINARIUM. Taxis für den Abend früh bestellen. Leichter Nieselregen bei 1 bis 7 °C, kaum Niederschlag.",
-     "text_en": "Busy evening: New Year's Eve concert at the Tonhalle (19:30), two Schauspielhaus performances (both 20:00) and the last evening of the ILLUMINARIUM. Book evening taxis early. Light drizzle at 1 to 7 °C, hardly any rain."
+     "text": "Dichter Abend: Silvesterkonzert in der Tonhalle (19:30), zwei Vorstellungen im Schauspielhaus (je 20 Uhr) und der letzte Abend des ILLUMINARIUM. Taxis für den Abend früh bestellen. Nieselregen bei 1 bis 8 °C, kaum Niederschlag.",
+     "text_en": "Busy evening: New Year's Eve concert at the Tonhalle (19:30), two Schauspielhaus performances (both 20:00) and the last evening of the ILLUMINARIUM. Book evening taxis early. Drizzle at 1 to 8 °C, hardly any rain."
     },
     {
      "level": "info",
@@ -447,8 +447,8 @@
     },
     {
      "level": "info",
-     "text": "Normaler Werktag, Läden offen. Kunsthaus 10 bis 18 Uhr, Landesmuseum 10 bis 17 Uhr. Für morgen (Silvester) sagt die Prognose starken Nieselregen bei 2 bis 6 °C und rund 7 mm voraus, Wind um 19 km/h.",
-     "text_en": "Normal working day, shops open. Kunsthaus 10:00 to 18:00, Swiss National Museum 10:00 to 17:00. The forecast for tomorrow (New Year's Eve) shows heavy drizzle at 2 to 6 °C with about 7 mm, wind around 19 km/h."
+     "text": "Normaler Werktag, Läden offen. Kunsthaus 10 bis 18 Uhr, Landesmuseum 10 bis 17 Uhr. Für morgen (Silvester) sagt die Prognose Schneeschauer bei 3 bis 5 °C und rund 7 mm voraus, Wind um 20 km/h.",
+     "text_en": "Normal working day, shops open. Kunsthaus 10:00 to 18:00, Swiss National Museum 10:00 to 17:00. The forecast for tomorrow (New Year's Eve) shows snow showers at 3 to 5 °C with about 7 mm, wind around 20 km/h."
     }
    ],
    "events": [
@@ -503,9 +503,9 @@
      "title_en": "klang festive concert «Klangpoesie»",
      "venue": "Sorell Hotel Zürichberg, Orellistrasse 21",
      "cat": "Klassik & Oper",
-     "note": "Kammermusik mit Klarinette: Beethoven, Mendelssohn und Schubert. Letztes Konzert der Festtagsreihe.",
-     "note_en": "Chamber music with clarinet: Beethoven, Mendelssohn and Schubert. Last concert of the festive series.",
-     "url": "https://zuri.net/de/zurich/agenda/30-12-2026"
+     "note": "Duo Di Càsola & Engeli (Klarinette und Klavier): Beethovens «Frühlingssonate», Mendelssohn und Schuberts Arpeggione-Sonate. Ohne Pause, Begrüssungsgetränk 45 Minuten vorher. Letztes Konzert der Festtagsreihe.",
+     "note_en": "Duo Di Càsola & Engeli (clarinet and piano): Beethoven's «Spring Sonata», Mendelssohn and Schubert's Arpeggione Sonata. No interval, welcome drink 45 minutes before. Last concert of the festive series.",
+     "url": "https://www.guidle.com/en/search/klang-festival-concerts-klangpoesie-zuerichberg-zurich_AApQvHN"
     },
     {
      "time": "17:00",
@@ -567,19 +567,19 @@
   {
    "date": "2026-12-31",
    "weather": {
-    "summary": "Starker Nieselregen",
-    "summary_en": "Heavy drizzle",
-    "min": 2,
-    "max": 6,
-    "rain_mm": 6.7,
-    "wind_kmh": 19,
-    "source": "https://meteo-ch.ch/de/previsions-15-jours/zurich.html"
+    "summary": "Schneeschauer",
+    "summary_en": "Snow showers",
+    "min": 3,
+    "max": 5,
+    "rain_mm": 6.9,
+    "wind_kmh": 20,
+    "source": "https://meteo-ch.ch/en/cities/zurich.html"
    },
    "hints": [
     {
      "level": "warn",
-     "text": "Silvesterzauber am See: Feuerwerk mit Musik von 00:20 bis 00:35, erstmals über dem Hafenbecken vom Bellevue bis zum General-Guisan-Quai. Ab etwa 21 Uhr fahren keine Trams mehr über Bellevue und Bürkliplatz, ÖV bis mindestens 4 Uhr. Nach dem Feuerwerk bis etwa 01:30 Wartezeiten in Stadelhofen, besser über HB, Enge oder Wollishofen zurück.",
-     "text_en": "New Year's Eve by the lake: fireworks with music from 00:20 to 00:35, for the first time over the harbour basin from Bellevue to General-Guisan-Quai. From about 21:00 trams no longer cross Bellevue and Bürkliplatz; public transport runs until at least 04:00. After the fireworks expect waits at Stadelhofen until about 01:30; better return via HB, Enge or Wollishofen."
+     "text": "Silvesterzauber am See: Feuerwerk mit Musik von 00:20 bis 00:35, erstmals über dem Hafenbecken vom Bellevue bis zum General-Guisan-Quai. Laut VBZ fahren von 21 bis 4:30 Uhr keine Trams über Bellevue, Bürkliplatz und Mythenquai, ÖV bis mindestens 4 Uhr. Nach dem Feuerwerk bis etwa 01:30 Wartezeiten in Stadelhofen, besser über HB, Enge oder Wollishofen zurück.",
+     "text_en": "New Year's Eve by the lake: fireworks with music from 00:20 to 00:35, for the first time over the harbour basin from Bellevue to General-Guisan-Quai. According to VBZ, no trams run via Bellevue, Bürkliplatz and Mythenquai from 21:00 to 04:30; public transport runs until at least 04:00. After the fireworks expect waits at Stadelhofen until about 01:30; better return via HB, Enge or Wollishofen."
     },
     {
      "level": "warn",
@@ -588,8 +588,8 @@
     },
     {
      "level": "info",
-     "text": "Starker Nieselregen bei 2 bis 6 °C, rund 7 mm, Wind um 19 km/h: für den Abend am See Regenschutz und warme Kleidung empfehlen, Schirme mitgeben. Privates Feuerwerk ist auf dem Festgelände verboten. Für Neujahr sagt die Prognose Schneeschauer bei 0 bis 3 °C voraus.",
-     "text_en": "Heavy drizzle at 2 to 6 °C, around 7 mm, wind around 19 km/h: recommend rain gear and warm clothes for the evening by the lake, hand out umbrellas. Private fireworks are banned on the festival grounds. The forecast for New Year's Day is snow showers at 0 to 3 °C."
+     "text": "Laut Prognose Schneeschauer bei 3 bis 5 °C, rund 7 mm, Wind um 20 km/h: für den Abend am See warme, wasserfeste Kleidung und rutschfeste Schuhe empfehlen, Schirme mitgeben. Privates Feuerwerk ist auf dem Festgelände verboten. Für Neujahr sagt die Prognose weitere Schneeschauer bei 0 bis 4 °C voraus.",
+     "text_en": "Snow showers forecast at 3 to 5 °C, around 7 mm, wind around 20 km/h: recommend warm, waterproof clothing and non-slip shoes for the evening by the lake, hand out umbrellas. Private fireworks are banned on the festival grounds. More snow showers at 0 to 4 °C are forecast for New Year's Day."
     }
    ],
    "events": [
@@ -709,10 +709,10 @@
     "summary": "Schneeschauer",
     "summary_en": "Snow showers",
     "min": 0,
-    "max": 3,
-    "rain_mm": 3.0,
-    "wind_kmh": 18,
-    "source": "https://meteo-ch.ch/de/previsions-15-jours/zurich.html"
+    "max": 4,
+    "rain_mm": 2.3,
+    "wind_kmh": 19,
+    "source": "https://meteo-ch.ch/en/cities/zurich.html"
    },
    "hints": [
     {
@@ -722,8 +722,8 @@
     },
     {
      "level": "info",
-     "text": "Laut Prognose Schneeschauer bei 0 bis 3 °C, rund 3 mm, Wind um 18 km/h: Gäste auf rutschige Wege hinweisen, für Ausflüge warme Schuhe empfehlen.",
-     "text_en": "Snow showers forecast at 0 to 3 °C, about 3 mm, wind around 18 km/h: warn guests about slippery paths, recommend warm shoes for outings."
+     "text": "Laut Prognose Schneeschauer bei 0 bis 4 °C, rund 2 mm, Wind um 19 km/h: Gäste auf rutschige Wege hinweisen, für Ausflüge warme Schuhe empfehlen.",
+     "text_en": "Snow showers forecast at 0 to 4 °C, about 2 mm, wind around 19 km/h: warn guests about slippery paths, recommend warm shoes for outings."
     },
     {
      "level": "info",
@@ -843,10 +843,10 @@
     "summary": "Schneeschauer",
     "summary_en": "Snow showers",
     "min": -2,
-    "max": 3,
-    "rain_mm": 1.2,
-    "wind_kmh": 7,
-    "source": "https://meteo-ch.ch/de/previsions-15-jours/zurich.html"
+    "max": 1,
+    "rain_mm": 3.4,
+    "wind_kmh": 13,
+    "source": "https://meteo-ch.ch/en/cities/zurich.html"
    },
    "hints": [
     {
@@ -861,8 +861,8 @@
     },
     {
      "level": "info",
-     "text": "Laut Prognose Schneeschauer bei -2 bis 3 °C, rund 1 mm, kaum Wind: am Morgen auf mögliche Glätte hinweisen, warme Schuhe empfehlen.",
-     "text_en": "Forecast: snow showers at -2 to 3 °C, about 1 mm, little wind: mention possible ice in the morning, recommend warm shoes."
+     "text": "Laut Prognose Schneeschauer bei -2 bis 1 °C, rund 3 mm, Wind um 13 km/h: auf mögliche Glätte hinweisen, warme Schuhe empfehlen.",
+     "text_en": "Forecast: snow showers at -2 to 1 °C, about 3 mm, wind around 13 km/h: mention possible ice, recommend warm shoes."
     }
    ],
    "events": [
@@ -1496,11 +1496,11 @@
     "title": "Die lustige Witwe (Lehár)",
     "venue": "Opernhaus Zürich, Hauptbühne",
     "cat": "Klassik & Oper",
-    "note": "Auf Deutsch mit deutschen und englischen Übertiteln, laut Spielplan Karten erhältlich. Auch am 27.12. um 13 Uhr und am 3.1. um 20 Uhr. Besetzung laut Bachtrack u. a. Diana Damrau (Hanna Glawari) und Pavol Breslik (Danilo), Leitung Giedrė Šlekytė.",
-    "url": "https://www.opernhaus.ch/en/spielplan/calendar/die-lustige-witwe/",
+    "note": "Auf Deutsch mit deutschen und englischen Übertiteln, laut Kalender Karten erhältlich. Auch am 3.1. um 20 Uhr und am 7.1. um 19 Uhr (laut Kalender Karten). Besetzung laut Bachtrack u. a. Diana Damrau (Hanna Glawari) und Pavol Breslik (Danilo), Leitung Giedrė Šlekytė.",
+    "url": "https://www.opernhaus.ch/en/spielplan/calendar/",
     "title_en": "The Merry Widow (Lehár)",
     "venue_en": "Zurich Opera House, main stage",
-    "note_en": "In German with German and English surtitles, tickets available according to the schedule. Also on 27 Dec at 13:00 and on 3 Jan at 20:00. Cast according to Bachtrack includes Diana Damrau (Hanna Glawari) and Pavol Breslik (Danilo), conducted by Giedrė Šlekytė."
+    "note_en": "In German with German and English surtitles, tickets available according to the calendar. Also on 3 Jan at 20:00 and 7 Jan at 19:00 (tickets according to the calendar). Cast according to Bachtrack includes Diana Damrau (Hanna Glawari) and Pavol Breslik (Danilo), conducted by Giedrė Šlekytė."
    },
    {
     "date": "2026-12-31",
@@ -2136,8 +2136,8 @@
  "films": {
   "date": "2026-12-27",
   "source": "https://en.cinefile.ch/cinema/times/0",
-  "note": "Zeiten laut cinefile.ch, vor dem Kinobesuch beim Kino bestätigen.",
-  "note_en": "Times according to cinefile.ch, confirm with the cinema before going.",
+  "note": "Zeiten laut cinefile.ch (Stand Sonntagnachmittag, ab 13 Uhr), vor dem Kinobesuch beim Kino bestätigen.",
+  "note_en": "Times according to cinefile.ch (as of Sunday afternoon, from 13:00), confirm with the cinema before going.",
   "items": [
    {
     "title": "Dune: Part Three",
@@ -2146,7 +2146,7 @@
     "shows": [
      {
       "cinema": "blue Cinema Abaton",
-      "times": "10:00, 13:30, 14:30, 17:00, 20:00"
+      "times": "14:30, 17:00, 20:00"
      },
      {
       "cinema": "Houdini",
@@ -2157,8 +2157,8 @@
       "times": "16:30, 20:00"
      }
     ],
-    "note": "Auch im Corso (13:05, 16:35, 20:15), in den Arena Cinemas (10:50, 13:50, 16:30, 17:10, 19:55, 20:30) und im KinoKoni (13:00, 16:30, 20:00).",
-    "note_en": "Also at the Corso (13:05, 16:35, 20:15), Arena Cinemas (10:50, 13:50, 16:30, 17:10, 19:55, 20:30) and KinoKoni (13:00, 16:30, 20:00)."
+    "note": "Auch im Corso (16:35, 20:15), in den Arena Cinemas (13:50, 16:30, 17:10, 19:55, 20:30) und im KinoKoni (16:30, 20:00).",
+    "note_en": "Also at the Corso (16:35, 20:15), Arena Cinemas (13:50, 16:30, 17:10, 19:55, 20:30) and KinoKoni (16:30, 20:00)."
    },
    {
     "title": "Wild Horse Nine",
@@ -2167,7 +2167,7 @@
     "shows": [
      {
       "cinema": "Houdini",
-      "times": "11:30, 18:20, 21:00"
+      "times": "18:20, 21:00"
      },
      {
       "cinema": "blue Cinema Capitol",
@@ -2187,19 +2187,19 @@
     "shows": [
      {
       "cinema": "blue Cinema Abaton",
-      "times": "10:30, 11:00 (3D), 12:30 (3D), 16:15, 16:15 (3D), 20:15, 20:15 (3D)"
+      "times": "16:15, 16:15 (3D), 20:15 (3D)"
      },
      {
       "cinema": "blue Cinema Corso",
-      "times": "13:20, 16:55, 20:30"
+      "times": "16:55, 20:30"
      },
      {
       "cinema": "blue Cinema Capitol",
       "times": "17:00, 20:15"
      }
     ],
-    "note": "Auch im Metropol (13:15, 16:15, 20:00), in den Arena Cinemas und im KinoKoni (14:00, 17:20, 20:40).",
-    "note_en": "Also at Metropol (13:15, 16:15, 20:00), Arena Cinemas and KinoKoni (14:00, 17:20, 20:40)."
+    "note": "Auch im Metropol (16:15, 20:00), im KinoKoni (14:00, 17:20, 20:40) und mehrfach in den Arena Cinemas (ab 13:45, teils 3D).",
+    "note_en": "Also at Metropol (16:15, 20:00), KinoKoni (14:00, 17:20, 20:40) and several shows at Arena Cinemas (from 13:45, some in 3D)."
    },
    {
     "title": "You Can See Everything",
@@ -2207,7 +2207,7 @@
     "shows": [
      {
       "cinema": "Riffraff",
-      "times": "13:20, 16:40, 19:00"
+      "times": "16:40, 19:00"
      },
      {
       "cinema": "Houdini",
@@ -2231,15 +2231,15 @@
      },
      {
       "cinema": "blue Cinema Abaton",
-      "times": "13:00, 18:05, 21:00"
+      "times": "18:05, 21:00"
      },
      {
       "cinema": "Metropol",
-      "times": "13:00, 20:45"
+      "times": "20:45"
      }
     ],
-    "note": "Auch in den Arena Cinemas und im KinoKoni (17:50).",
-    "note_en": "Also at Arena Cinemas and KinoKoni (17:50)."
+    "note": "Auch in den Arena Cinemas (14:15, 18:25, 21:10) und im KinoKoni (17:50, 20:50).",
+    "note_en": "Also at Arena Cinemas (14:15, 18:25, 21:10) and KinoKoni (17:50, 20:50)."
    },
    {
     "title": "The Hunger Games: Sunrise on the Reaping",
@@ -2247,7 +2247,7 @@
     "shows": [
      {
       "cinema": "blue Cinema Abaton",
-      "times": "12:35, 20:15"
+      "times": "20:15"
      },
      {
       "cinema": "blue Cinema Capitol",
@@ -2258,8 +2258,8 @@
       "times": "20:00"
      }
     ],
-    "note": "Auch in den Arena Cinemas (20:25) und im KinoKoni (12:20, 20:30).",
-    "note_en": "Also at Arena Cinemas (20:25) and KinoKoni (12:20, 20:30)."
+    "note": "Auch in den Arena Cinemas (20:25) und im KinoKoni (20:30).",
+    "note_en": "Also at Arena Cinemas (20:25) and KinoKoni (20:30)."
    },
    {
     "title": "Hokum",
