@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-28T05:44:54+01:00",
+ "updated": "2026-12-28T13:39:24+01:00",
  "days": [
   {
    "date": "2026-12-28",
@@ -2069,8 +2069,8 @@
  "films": {
   "date": "2026-12-28",
   "source": "https://en.cinefile.ch/cinema/times/0",
-  "note": "Zeiten laut cinefile.ch (Stand Montagmorgen), vor dem Kinobesuch beim Kino bestätigen.",
-  "note_en": "Times according to cinefile.ch (as of Monday morning), confirm with the cinema before going.",
+  "note": "Zeiten laut cinefile.ch (Stand Montagmittag), vor dem Kinobesuch beim Kino bestätigen.",
+  "note_en": "Times according to cinefile.ch (as of Monday midday), confirm with the cinema before going.",
   "items": [
    {
     "title": "Dune: Part Three",
