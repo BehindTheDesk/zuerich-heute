@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-30T05:47:10+01:00",
+ "updated": "2026-12-30T13:43:06+01:00",
  "days": [
   {
    "date": "2026-12-30",
@@ -8,7 +8,7 @@
     "summary": "Bedeckt",
     "summary_en": "Overcast",
     "min": 1,
-    "max": 6,
+    "max": 7,
     "rain_mm": 0.0,
     "wind_kmh": 6,
     "source": "https://meteo-ch.ch/de/previsions-15-jours/zurich.html"
@@ -16,8 +16,8 @@
    "hints": [
     {
      "level": "warn",
-     "text": "Dichter Abend: Silvesterkonzert in der Tonhalle (19:30), Circus Conelli (19:30), zwei Vorstellungen im Schauspielhaus (je 20 Uhr) und der letzte Abend des ILLUMINARIUM. Taxis für den Abend früh bestellen. Bedeckt und trocken bei 1 bis 6 °C.",
-     "text_en": "Busy evening: New Year's Eve concert at the Tonhalle (19:30), Circus Conelli (19:30), two performances at the Schauspielhaus (both 20:00) and the last evening of the ILLUMINARIUM. Book taxis for the evening early. Overcast and dry at 1 to 6 °C."
+     "text": "Dichter Abend: Silvesterkonzert in der Tonhalle (19:30), Circus Conelli (19:30), Das grosse Heft im Pfauen (20 Uhr) und der letzte Abend des ILLUMINARIUM. Taxis für den Abend früh bestellen. Magic Kingdom im Schiffbau ist heute krankheitsbedingt abgesagt. Bedeckt und trocken bei 1 bis 7 °C.",
+     "text_en": "Busy evening: New Year's Eve concert at the Tonhalle (19:30), Circus Conelli (19:30), Das grosse Heft at the Pfauen (20:00) and the last evening of the ILLUMINARIUM. Book taxis for the evening early. Magic Kingdom at the Schiffbau is cancelled today due to illness. Overcast and dry at 1 to 7 °C."
     },
     {
      "level": "info",
@@ -26,8 +26,8 @@
     },
     {
      "level": "info",
-     "text": "Für Silvester meldet SRF Meteo eine Kaltfront mit Wind, Regen und Böen um 50 km/h im Flachland, Schneefallgrenze um 800 m. Ab 21 Uhr sperrt die VBZ Teile der Innenstadt bis zum Neujahrsmorgen. Gäste mit Silvesterplänen schon heute auf Schirm, warme Kleidung und Anreise mit ÖV oder vorbestelltem Taxi hinweisen.",
-     "text_en": "For New Year's Eve SRF Meteo expects a cold front with wind, rain and gusts around 50 km/h in the lowlands, snow line around 800 m. From 21:00 VBZ closes parts of the city centre until New Year's morning. Brief guests with New Year's Eve plans today: umbrella, warm clothing and travel by public transport or pre-booked taxi."
+     "text": "Für Silvester erwarten Meteorologen eine Kaltfront mit Schauern und Böen um 50 km/h im Flachland, am Nachmittag Graupel möglich, Schneefallgrenze in der Nacht unter 1000 m. Ab 21 Uhr sperrt die VBZ Teile der Innenstadt bis zum Neujahrsmorgen, Feuerwerkverbotszone rund ums untere Seebecken von 18 bis 6 Uhr. Gäste mit Silvesterplänen schon heute auf Schirm, warme Kleidung und Anreise mit ÖV oder vorbestelltem Taxi hinweisen.",
+     "text_en": "For New Year's Eve forecasters expect a cold front with showers and gusts around 50 km/h in the lowlands, possible graupel in the afternoon and a snow line below 1000 m overnight. From 21:00 VBZ closes parts of the city centre until New Year's morning, and a fireworks ban zone around the lower lake basin applies from 18:00 to 06:00. Brief guests with New Year's Eve plans today: umbrella, warm clothing and travel by public transport or pre-booked taxi."
     }
    ],
    "events": [
@@ -135,31 +135,32 @@
     },
     {
      "time": "20:00",
-     "title": "Magic Kingdom",
+     "title": "Abgesagt: Magic Kingdom",
      "venue": "Schauspielhaus Zürich, Schiffbau Box",
      "cat": "Show & Bühne",
-     "note": "Laut Spielplan Karten erhältlich. Übertitel im Spielplan nicht angegeben.",
-     "note_en": "Tickets available according to the schedule. No surtitles listed in the schedule.",
-     "url": "https://www.schauspielhaus.ch/en/spielplan"
+     "note": "Laut Spielplan krankheitsbedingt abgesagt. Nächste Vorstellung am 4.1. um 20 Uhr.",
+     "note_en": "Cancelled due to illness in the cast according to the schedule. Next performance on 4 Jan at 20:00.",
+     "url": "https://www.schauspielhaus.ch/en/spielplan",
+     "title_en": "Cancelled: Magic Kingdom"
     }
    ]
   },
   {
    "date": "2026-12-31",
    "weather": {
-    "summary": "Nieselregen",
-    "summary_en": "Drizzle",
+    "summary": "Schneeschauer",
+    "summary_en": "Snow showers",
     "min": 3,
     "max": 6,
-    "rain_mm": 4.3,
-    "wind_kmh": 22,
+    "rain_mm": 5.4,
+    "wind_kmh": 23,
     "source": "https://meteo-ch.ch/de/previsions-15-jours/zurich.html"
    },
    "hints": [
     {
      "level": "warn",
-     "text": "Silvesterzauber am See: Lichter am Seebecken gehen um 00:19 aus, Feuerwerk mit Musik 00:20 bis 00:35. Laut VBZ von 21 bis 4:30 Uhr gesperrt: Central bis Bellevue bis Stadelhofen, Kunsthaus bis Bellevue bis Enge, Paradeplatz bis Bürkliplatz, Bellerivestrasse und Mythenquai, Einschränkungen bis 5 Uhr. Ersatzhaltestelle Bellevue/Opernhaus in der Falkenstrasse. Nach dem Feuerwerk Stadelhofen meiden, besser über HB, Enge oder Wollishofen zurück.",
-     "text_en": "New Year's Eve by the lake: lights around the lake basin go out at 00:19, fireworks with music 00:20 to 00:35. According to VBZ these sections are closed from 21:00 to 04:30: Central to Bellevue to Stadelhofen, Kunsthaus to Bellevue to Enge, Paradeplatz to Bürkliplatz, Bellerivestrasse and Mythenquai, with restrictions until 05:00. Replacement stop Bellevue/Opernhaus on Falkenstrasse. After the fireworks avoid Stadelhofen, return via the main station, Enge or Wollishofen instead."
+     "text": "Silvesterzauber am See: Lichter am Seebecken gehen um 00:19 aus, Feuerwerk mit Musik 00:20 bis 00:35. Laut VBZ von 21 bis 4:30 Uhr gesperrt: Central bis Bellevue bis Stadelhofen, Kunsthaus bis Bellevue bis Enge, Paradeplatz bis Bürkliplatz, Bellerivestrasse und Mythenquai, Einschränkungen bis 5 Uhr. Ersatzhaltestelle Bellevue/Opernhaus in der Falkenstrasse. Feuerwerkverbotszone von 18 bis 6 Uhr. Nach dem Feuerwerk Stadelhofen meiden, besser über HB, Enge oder Wollishofen zurück.",
+     "text_en": "New Year's Eve by the lake: lights around the lake basin go out at 00:19, fireworks with music 00:20 to 00:35. According to VBZ these sections are closed from 21:00 to 04:30: Central to Bellevue to Stadelhofen, Kunsthaus to Bellevue to Enge, Paradeplatz to Bürkliplatz, Bellerivestrasse and Mythenquai, with restrictions until 05:00. Replacement stop Bellevue/Opernhaus on Falkenstrasse. Fireworks ban zone from 18:00 to 06:00. After the fireworks avoid Stadelhofen, return via the main station, Enge or Wollishofen instead."
     },
     {
      "level": "warn",
@@ -168,8 +169,8 @@
     },
     {
      "level": "info",
-     "text": "Wetter: Prognose Nieselregen bei 3 bis 6 °C, rund 4 mm. SRF Meteo erwartet eine Kaltfront mit Böen um 50 km/h im Flachland und Schneefallgrenze um 800 m: Schirm und warme, wasserfeste Kleidung empfehlen. Circus-Conelli-Gala (19 Uhr) ausverkauft, Dreigroschenoper (19:30) wenige Karten. Für Die lustige Witwe (18 Uhr) und die Tonhalle (19 Uhr) melden die Kalender Karten bzw. Restkarten.",
-     "text_en": "Weather: forecast drizzle at 3 to 6 °C, about 4 mm. SRF Meteo expects a cold front with gusts around 50 km/h in the lowlands and a snow line around 800 m: recommend an umbrella and warm, waterproof clothing. Circus Conelli gala (19:00) sold out, Die Dreigroschenoper (19:30) few tickets. For The Merry Widow (18:00) and the Tonhalle (19:00) the calendars show tickets and few tickets left respectively."
+     "text": "Wetter: Prognose Schneeschauer bei 3 bis 6 °C, rund 5 mm, Wind um 23 km/h. Meteorologen erwarten Böen um 50 km/h im Flachland und am Nachmittag Graupelschauer, um Mitternacht könnte es in Zürich länger trocken bleiben. Schirm und warme, wasserfeste Kleidung empfehlen. Circus-Conelli-Gala (19 Uhr) ausverkauft, Dreigroschenoper (19:30) wenige Karten. Für Die lustige Witwe (18 Uhr) und die Tonhalle (19 Uhr) melden die Kalender Karten bzw. Restkarten.",
+     "text_en": "Weather: forecast snow showers at 3 to 6 °C, about 5 mm, wind around 23 km/h. Forecasters expect gusts around 50 km/h in the lowlands and graupel showers in the afternoon; in Zurich it may stay dry for longer around midnight. Recommend an umbrella and warm, waterproof clothing. Circus Conelli gala (19:00) sold out, Die Dreigroschenoper (19:30) few tickets. For The Merry Widow (18:00) and the Tonhalle (19:00) the calendars show tickets and few tickets left respectively."
     }
    ],
    "events": [
@@ -221,8 +222,8 @@
      "venue": "Opernhaus Zürich, Hauptbühne",
      "venue_en": "Zurich Opera House, main stage",
      "cat": "Klassik & Oper",
-     "note": "Inszenierung von Barrie Kosky, auf Deutsch mit deutschen und englischen Übertiteln. Laut Kalender (Stand 29.12. abends) wieder Karten erhältlich. Weitere Vorstellungen am 3.1. (20 Uhr) und 7.1. (19 Uhr).",
-     "note_en": "Staged by Barrie Kosky, in German with German and English surtitles. Tickets available again according to the calendar (as of the evening of 29 Dec). Further performances on 3 Jan (20:00) and 7 Jan (19:00).",
+     "note": "Inszenierung von Barrie Kosky, auf Deutsch mit deutschen und englischen Übertiteln. Laut Kalender (Stand 30.12. morgens) Karten erhältlich. Weitere Vorstellungen am 3.1. (20 Uhr) und 7.1. (19 Uhr).",
+     "note_en": "Staged by Barrie Kosky, in German with German and English surtitles. Tickets available according to the calendar (as of the morning of 30 Dec). Further performances on 3 Jan (20:00) and 7 Jan (19:00).",
      "url": "https://www.opernhaus.ch/en/spielplan/calendar/",
      "check": "Zuvor als ausverkauft gemeldet, Verfügbarkeit vor dem Verkauf prüfen.",
      "check_en": "Previously listed as sold out, check availability before selling."
@@ -295,8 +296,8 @@
     "summary_en": "Snow showers",
     "min": 2,
     "max": 6,
-    "rain_mm": 13.4,
-    "wind_kmh": 26,
+    "rain_mm": 6.5,
+    "wind_kmh": 33,
     "source": "https://meteo-ch.ch/de/previsions-15-jours/zurich.html"
    },
    "hints": [
@@ -307,13 +308,13 @@
     },
     {
      "level": "warn",
-     "text": "Laut Prognose Schneeschauer bei 2 bis 6 °C, rund 13 mm, Wind um 26 km/h: Gäste auf nasse, rutschige Wege hinweisen, für Ausflüge warme, wasserfeste Schuhe empfehlen.",
-     "text_en": "Snow showers forecast at 2 to 6 °C, about 13 mm, wind around 26 km/h: warn guests about wet, slippery paths, recommend warm, waterproof shoes for outings."
+     "text": "Laut Prognose Schneeschauer bei 2 bis 6 °C, rund 7 mm, Wind um 33 km/h: Gäste auf nasse, rutschige Wege hinweisen, für Ausflüge warme, wasserfeste Schuhe empfehlen.",
+     "text_en": "Snow showers forecast at 2 to 6 °C, about 7 mm, wind around 33 km/h: warn guests about wet, slippery paths, recommend warm, waterproof shoes for outings."
     },
     {
      "level": "info",
-     "text": "Konzerte: Neujahrskonzert im Opernhaus (11:15, laut Kalender Karten) und in der Tonhalle (17 Uhr). La traviata (19 Uhr) ist ausverkauft. Morgen am Berchtoldstag sind viele Läden in der Innenstadt 9 bis 20 Uhr offen.",
-     "text_en": "Concerts: New Year's Concert at the Opera House (11:15, tickets according to the calendar) and at the Tonhalle (17:00). La traviata (19:00) is sold out. Tomorrow, Berchtold's Day, many city-centre shops are open 9:00 to 20:00."
+     "text": "Konzerte: Neujahrskonzert in der Tonhalle (17 Uhr). Im Opernhaus sind das Neujahrskonzert (11:15) und La traviata (19 Uhr) laut Kalender ausverkauft, für das zweite Neujahrskonzert am 2.1. (19:30) gibt es Karten. Morgen am Berchtoldstag sind viele Läden in der Innenstadt 9 bis 20 Uhr offen.",
+     "text_en": "Concerts: New Year's Concert at the Tonhalle (17:00). At the Opera House the New Year's Concert (11:15) and La traviata (19:00) are sold out according to the calendar; tickets are available for the second New Year's Concert on 2 Jan (19:30). Tomorrow, Berchtold's Day, many city-centre shops are open 9:00 to 20:00."
     }
    ],
    "events": [
@@ -348,7 +349,8 @@
      "cat": "Familie",
      "note": "Offene Eisbahn auf dem Zürichberg, an Neujahr 11 bis 20:30 Uhr.",
      "note_en": "Open-air ice rink on the Zürichberg, on New Year's Day 11:00 to 20:30.",
-     "url": "https://www.newlyswissed.com/zurich-between-christmas-and-new-year/"
+     "url": "https://www.newlyswissed.com/zurich-between-christmas-and-new-year/",
+     "pick": true
     },
     {
      "time": "11:15",
@@ -358,10 +360,9 @@
      "venue": "Opernhaus Zürich, Hauptbühne",
      "venue_en": "Zurich Opera House, main stage",
      "cat": "Klassik & Oper",
-     "pick": true,
-     "note": "Philippe Jordan dirigiert das Orchester der Oper Zürich: Operette und Wiener Walzer, Ouvertüren und Polkas, dazu Ravels «La valse». Laut Kalender Karten, zweites Konzert am 2.1. um 19:30.",
-     "note_en": "Philippe Jordan conducts the Orchestra of the Zurich Opera: operetta and Viennese waltz, overtures and polkas, plus Ravel's «La valse». Tickets according to the calendar, second concert on 2 Jan at 19:30.",
-     "url": "https://www.myswitzerland.com/en-ch/experiences/events/fuchs-jordan/"
+     "note": "Philippe Jordan dirigiert das Orchester der Oper Zürich: Operette und Wiener Walzer, Ouvertüren und Polkas, dazu Ravels «La valse». Laut Kalender ausverkauft, für das zweite Konzert am 2.1. um 19:30 gibt es Karten.",
+     "note_en": "Philippe Jordan conducts the Orchestra of the Zurich Opera: operetta and Viennese waltz, overtures and polkas, plus Ravel's «La valse». Sold out according to the calendar; tickets are available for the second concert on 2 Jan at 19:30.",
+     "url": "https://www.opernhaus.ch/en/spielplan/calendar/"
     },
     {
      "time": "12:00",
@@ -425,10 +426,10 @@
    "weather": {
     "summary": "Schneeschauer",
     "summary_en": "Snow showers",
-    "min": 0,
+    "min": -2,
     "max": 3,
-    "rain_mm": 4.1,
-    "wind_kmh": 32,
+    "rain_mm": 10.6,
+    "wind_kmh": 28,
     "source": "https://meteo-ch.ch/de/previsions-15-jours/zurich.html"
    },
    "hints": [
@@ -439,8 +440,8 @@
     },
     {
      "level": "warn",
-     "text": "Dichter Abend bei Schneeschauern (0 bis 3 °C, rund 4 mm, Wind um 32 km/h): Beethoven-Neujahrskonzert in der Tonhalle (18:30), letztes Neujahrskonzert im Opernhaus (19:30), ZSC Lions gegen Zug in der Swiss Life Arena (19:45) und Der Zauberer von Oz im Pfauen (20 Uhr, ausverkauft). Taxis früh vorbestellen, auf Glätte und Schneematsch hinweisen.",
-     "text_en": "Busy evening with snow showers (0 to 3 °C, about 4 mm, wind around 32 km/h): Beethoven New Year's concert at the Tonhalle (18:30), final New Year's Concert at the Opera House (19:30), ZSC Lions vs Zug at the Swiss Life Arena (19:45) and Der Zauberer von Oz at the Pfauen (20:00, sold out). Pre-book taxis early and warn about ice and slush."
+     "text": "Dichter Abend bei Schneeschauern (-2 bis 3 °C, rund 11 mm, Wind um 28 km/h): Beethoven-Neujahrskonzert in der Tonhalle (18:30), letztes Neujahrskonzert im Opernhaus (19:30), ZSC Lions gegen Zug in der Swiss Life Arena (19:45) und Der Zauberer von Oz im Pfauen (20 Uhr, ausverkauft). Taxis früh vorbestellen, auf Glätte und Schneematsch hinweisen.",
+     "text_en": "Busy evening with snow showers (-2 to 3 °C, about 11 mm, wind around 28 km/h): Beethoven New Year's concert at the Tonhalle (18:30), final New Year's Concert at the Opera House (19:30), ZSC Lions vs Zug at the Swiss Life Arena (19:45) and Der Zauberer von Oz at the Pfauen (20:00, sold out). Pre-book taxis early and warn about ice and slush."
     },
     {
      "level": "info",
@@ -564,17 +565,17 @@
    "weather": {
     "summary": "Schneeschauer",
     "summary_en": "Snow showers",
-    "min": -4,
+    "min": -2,
     "max": 0,
-    "rain_mm": 4.1,
-    "wind_kmh": 3,
+    "rain_mm": 2.4,
+    "wind_kmh": 11,
     "source": "https://meteo-ch.ch/de/previsions-15-jours/zurich.html"
    },
    "hints": [
     {
      "level": "warn",
-     "text": "Laut Prognose Schneeschauer bei -4 bis 0 °C, rund 4 mm, kaum Wind. Nach den Schneeschauern der Vortage auf glatte Wege hinweisen, warme Kleidung und rutschfeste Schuhe empfehlen.",
-     "text_en": "Snow showers forecast at -4 to 0 °C, about 4 mm, hardly any wind. After the snow showers of the previous days, warn guests about icy paths and recommend warm clothing and non-slip shoes."
+     "text": "Laut Prognose Schneeschauer bei -2 bis 0 °C, rund 2 mm, wenig Wind. Nach den Schneeschauern der Vortage auf glatte Wege hinweisen, warme Kleidung und rutschfeste Schuhe empfehlen.",
+     "text_en": "Snow showers forecast at -2 to 0 °C, about 2 mm, little wind. After the snow showers of the previous days, warn guests about icy paths and recommend warm clothing and non-slip shoes."
     },
     {
      "level": "info",
@@ -704,19 +705,19 @@
   {
    "date": "2027-01-04",
    "weather": {
-    "summary": "Bedeckt",
-    "summary_en": "Overcast",
-    "min": -7,
-    "max": -1,
-    "rain_mm": 0.0,
-    "wind_kmh": 6,
+    "summary": "Schneeschauer",
+    "summary_en": "Snow showers",
+    "min": -4,
+    "max": 1,
+    "rain_mm": 1.5,
+    "wind_kmh": 8,
     "source": "https://meteo-ch.ch/de/previsions-15-jours/zurich.html"
    },
    "hints": [
     {
      "level": "warn",
-     "text": "Laut Prognose bedeckt und Dauerfrost bei -7 bis -1 °C, Wind um 6 km/h. Nach den vorhergesagten Schneeschauern vom Wochenende auf glatte Wege hinweisen, warme Kleidung und rutschfeste Schuhe empfehlen.",
-     "text_en": "Forecast: overcast with sub-zero temperatures all day at -7 to -1 °C, wind around 6 km/h. After the forecast snow showers at the weekend, warn guests about icy paths and recommend warm clothing and non-slip shoes."
+     "text": "Laut Prognose leichte Schneeschauer bei -4 bis 1 °C, rund 2 mm, Wind um 8 km/h. Nach den Schneeschauern vom Wochenende auf glatte Wege hinweisen, warme Kleidung und rutschfeste Schuhe empfehlen.",
+     "text_en": "Light snow showers forecast at -4 to 1 °C, about 2 mm, wind around 8 km/h. After the weekend's snow showers, warn guests about icy paths and recommend warm clothing and non-slip shoes."
     },
     {
      "level": "info",
@@ -784,7 +785,9 @@
      "pick": true,
      "note": "Migros-Theatermontag mit Einführung um 19:15, laut Spielplan alle Tickets 50 Prozent und Karten erhältlich. Übertitel im Spielplan nicht angegeben.",
      "note_en": "Migros theatre Monday with introduction at 19:15, according to the schedule all tickets at 50 percent and tickets available. No surtitles listed in the schedule.",
-     "url": "https://www.schauspielhaus.ch/en/spielplan"
+     "url": "https://www.schauspielhaus.ch/en/spielplan",
+     "check": "Die Vorstellung am 30.12. wurde krankheitsbedingt abgesagt, vor dem Verkauf den Spielplan prüfen.",
+     "check_en": "The performance on 30 Dec was cancelled due to illness, check the schedule before selling."
     }
    ]
   },
@@ -793,17 +796,17 @@
    "weather": {
     "summary": "Schneeschauer",
     "summary_en": "Snow showers",
-    "min": -7,
-    "max": 4,
-    "rain_mm": 10.2,
-    "wind_kmh": 24,
+    "min": -5,
+    "max": 3,
+    "rain_mm": 3.8,
+    "wind_kmh": 17,
     "source": "https://meteo-ch.ch/de/previsions-15-jours/zurich.html"
    },
    "hints": [
     {
      "level": "warn",
-     "text": "Laut Prognose Schneeschauer bei -7 bis 4 °C, rund 10 mm, Wind um 24 km/h. Nach dem Dauerfrost vom Montag auf glatte Wege und Schneematsch hinweisen, warme Kleidung und rutschfeste Schuhe empfehlen, Taxis bei Bedarf früh bestellen.",
-     "text_en": "Snow showers forecast at -7 to 4 °C, about 10 mm, wind around 24 km/h. After Monday's frost warn guests about icy paths and slush, recommend warm clothing and non-slip shoes, book taxis early if needed."
+     "text": "Laut Prognose Schneeschauer bei -5 bis 3 °C, rund 4 mm, Wind um 17 km/h. Nach den frostigen Vortagen auf glatte Wege und Schneematsch hinweisen, warme Kleidung und rutschfeste Schuhe empfehlen.",
+     "text_en": "Snow showers forecast at -5 to 3 °C, about 4 mm, wind around 17 km/h. After the frosty previous days, warn guests about icy paths and slush, recommend warm clothing and non-slip shoes."
     },
     {
      "level": "info",
@@ -1322,11 +1325,11 @@
     "title": "Die lustige Witwe (Lehár)",
     "venue": "Opernhaus Zürich, Hauptbühne",
     "cat": "Klassik & Oper",
-    "note": "Auf Deutsch mit deutschen und englischen Übertiteln. Laut Kalender (Stand 29.12. abends) wieder Karten, zuvor als ausverkauft gemeldet. Am 3.1. (20 Uhr) und 7.1. (19 Uhr) laut Kalender Karten. Besetzung laut Bachtrack u. a. Diana Damrau (Hanna Glawari) und Pavol Breslik (Danilo), Leitung Giedrė Šlekytė.",
+    "note": "Auf Deutsch mit deutschen und englischen Übertiteln. Laut Kalender (Stand 30.12. morgens) Karten, zuvor als ausverkauft gemeldet. Am 3.1. (20 Uhr) und 7.1. (19 Uhr) laut Kalender Karten. Besetzung laut Bachtrack u. a. Diana Damrau (Hanna Glawari) und Pavol Breslik (Danilo), Leitung Giedrė Šlekytė.",
     "url": "https://www.opernhaus.ch/en/spielplan/calendar/",
     "title_en": "The Merry Widow (Lehár)",
     "venue_en": "Zurich Opera House, main stage",
-    "note_en": "In German with German and English surtitles. Tickets available again according to the calendar (as of the evening of 29 Dec), previously listed as sold out. Tickets for 3 Jan (20:00) and 7 Jan (19:00) according to the calendar. Cast according to Bachtrack includes Diana Damrau (Hanna Glawari) and Pavol Breslik (Danilo), conducted by Giedrė Šlekytė.",
+    "note_en": "In German with German and English surtitles. Tickets according to the calendar (as of the morning of 30 Dec), previously listed as sold out. Tickets for 3 Jan (20:00) and 7 Jan (19:00) according to the calendar. Cast according to Bachtrack includes Diana Damrau (Hanna Glawari) and Pavol Breslik (Danilo), conducted by Giedrė Šlekytė.",
     "check": "Verfügbarkeit für den 31.12. vor dem Verkauf prüfen.",
     "check_en": "Check availability for 31 Dec before selling."
    },
@@ -1527,12 +1530,11 @@
     "title": "Neujahrskonzert «Fuchs & Jordan»",
     "venue": "Opernhaus Zürich",
     "cat": "Klassik & Oper",
-    "pick": true,
-    "note": "Philippe Jordan dirigiert Operette, Wiener Walzer und Ravels «La valse», laut Kalender Karten. Zweites Konzert am 2.1. um 19:30.",
-    "url": "https://www.opernhaus.ch/en/spielplan/calendar/neujahrskonzert-1/",
+    "note": "Philippe Jordan dirigiert Operette, Wiener Walzer und Ravels «La valse». Laut Kalender ausverkauft, für das zweite Konzert am 2.1. um 19:30 gibt es Karten.",
+    "url": "https://www.opernhaus.ch/en/spielplan/calendar/",
     "title_en": "New Year's Concert «Fuchs & Jordan»",
     "venue_en": "Zurich Opera House",
-    "note_en": "Philippe Jordan conducts operetta, Viennese waltz and Ravel's «La valse», tickets according to the calendar. Second concert on 2 Jan at 19:30."
+    "note_en": "Philippe Jordan conducts operetta, Viennese waltz and Ravel's «La valse». Sold out according to the calendar; tickets are available for the second concert on 2 Jan at 19:30."
    },
    {
     "date": "2027-01-01",
@@ -1693,17 +1695,17 @@
    {
     "date": "2026-12-31",
     "label": "Silvester",
-    "text": "Silvesterzauber am See: Streetfood ab 11:30, Musik ab 20 Uhr, Glockengeläut 23:40 bis 23:58, Feuerwerk mit Musik 00:20 bis 00:35, erstmals vom Bellevue bis zum General-Guisan-Quai. Ab etwa 21 Uhr fahren keine Trams mehr über Bellevue und Bürkliplatz, ÖV bis mindestens 4 Uhr. Nach Mitternacht nicht über Stadelhofen schicken (Wartezeiten bis etwa 01:30), besser HB, Enge oder Wollishofen. Läden schliessen meist zwischen 16 und 18 Uhr, ShopVille 9 bis 18 Uhr. Kunsthaus, FIFA Museum, Lindt und Hürlimannbad bis 16 Uhr, Landesmuseum 10 bis 17 Uhr.",
-    "url": "https://www.newlyswissed.com/zurich-between-christmas-and-new-year/",
-    "text_en": "New Year's Eve by the lake: street food from 11:30, music from 20:00, church bells 23:40 to 23:58, fireworks with music 00:20 to 00:35, for the first time from Bellevue to General-Guisan-Quai. From about 21:00 trams no longer cross Bellevue and Bürkliplatz; public transport runs until at least 04:00. After midnight avoid Stadelhofen (waits until about 01:30); HB, Enge or Wollishofen are better. Shops mostly close between 16:00 and 18:00, ShopVille 9:00 to 18:00. Kunsthaus, FIFA Museum, Lindt and Hürlimannbad until 16:00, Landesmuseum 10:00 to 17:00.",
+    "text": "Silvesterzauber am See: Streetfood ab 11:30, Musik ab 20 Uhr, Glockengeläut 23:40 bis 23:58, Feuerwerk mit Musik 00:20 bis 00:35, erstmals vom Bellevue bis zum General-Guisan-Quai. Ab etwa 21 Uhr fahren keine Trams mehr über Bellevue und Bürkliplatz, ÖV bis mindestens 4 Uhr. Laut Stadtpolizei gilt von 18 bis 6 Uhr eine Feuerwerkverbotszone rund ums untere Seebecken, auf der Limmat bis zur Rathausbrücke und beim Sechseläutenplatz. Nach Mitternacht nicht über Stadelhofen schicken (Wartezeiten bis etwa 01:30), besser HB, Enge oder Wollishofen. Läden schliessen meist zwischen 16 und 18 Uhr, ShopVille 9 bis 18 Uhr. Kunsthaus, FIFA Museum, Lindt und Hürlimannbad bis 16 Uhr, Landesmuseum 10 bis 17 Uhr.",
+    "url": "https://www.stadt-zuerich.ch/de/aktuell/verkehrsmeldungen/vorschriften-fuer-verkehr-und-feuerwerk-an-silvester.html",
+    "text_en": "New Year's Eve by the lake: street food from 11:30, music from 20:00, church bells 23:40 to 23:58, fireworks with music 00:20 to 00:35, for the first time from Bellevue to General-Guisan-Quai. From about 21:00 trams no longer cross Bellevue and Bürkliplatz; public transport runs until at least 04:00. According to the city police a fireworks ban zone applies from 18:00 to 06:00 around the lower lake basin, on the Limmat up to the Rathausbrücke and at Sechseläutenplatz. After midnight avoid Stadelhofen (waits until about 01:30); HB, Enge or Wollishofen are better. Shops mostly close between 16:00 and 18:00, ShopVille 9:00 to 18:00. Kunsthaus, FIFA Museum, Lindt and Hürlimannbad until 16:00, Landesmuseum 10:00 to 17:00.",
     "label_en": "New Year's Eve"
    },
    {
     "date": "2027-01-01",
     "label": "Neujahr",
-    "text": "Feiertag, Läden zu, ShopVille im HB 10 bis 20 Uhr. Landesmuseum 10 bis 17 Uhr, FIFA Museum 10 bis 18 Uhr, Dolder Eisbahn 11 bis 20:30 Uhr, Kunsthaus und Lindt Home of Chocolate geschlossen. ÖV mit Sonntagsfahrplan. Im Opernhaus Neujahrskonzert um 11:15 (Karten) und La traviata um 19 Uhr (ausverkauft), in der Tonhalle Zürcher Kammerorchester um 17 Uhr.",
+    "text": "Feiertag, Läden zu, ShopVille im HB 10 bis 20 Uhr. Landesmuseum 10 bis 17 Uhr, FIFA Museum 10 bis 18 Uhr, Dolder Eisbahn 11 bis 20:30 Uhr, Kunsthaus und Lindt Home of Chocolate geschlossen. ÖV mit Sonntagsfahrplan. Im Opernhaus Neujahrskonzert um 11:15 (ausverkauft) und La traviata um 19 Uhr (ausverkauft), in der Tonhalle Zürcher Kammerorchester um 17 Uhr.",
     "url": "https://www.newlyswissed.com/zurich-between-christmas-and-new-year/",
-    "text_en": "Public holiday, shops closed, ShopVille at the main station 10:00 to 20:00. Landesmuseum 10:00 to 17:00, FIFA Museum 10:00 to 18:00, Dolder ice rink 11:00 to 20:30, Kunsthaus and Lindt Home of Chocolate closed. Public transport on a Sunday timetable. At the Opera House the New Year's Concert at 11:15 (tickets) and La traviata at 19:00 (sold out); at the Tonhalle the Zurich Chamber Orchestra at 17:00.",
+    "text_en": "Public holiday, shops closed, ShopVille at the main station 10:00 to 20:00. Landesmuseum 10:00 to 17:00, FIFA Museum 10:00 to 18:00, Dolder ice rink 11:00 to 20:30, Kunsthaus and Lindt Home of Chocolate closed. Public transport on a Sunday timetable. At the Opera House the New Year's Concert at 11:15 (sold out) and La traviata at 19:00 (sold out); at the Tonhalle the Zurich Chamber Orchestra at 17:00.",
     "label_en": "New Year's Day"
    },
    {
@@ -2024,11 +2026,11 @@
     "shows": [
      {
       "cinema": "blue Cinema Abaton",
-      "times": "13:30, 17:00, 20:30"
+      "times": "17:00, 20:30"
      },
      {
       "cinema": "blue Cinema Corso",
-      "times": "13:00, 16:40, 20:15"
+      "times": "16:40, 20:15"
      },
      {
       "cinema": "blue Cinema Capitol",
@@ -2045,7 +2047,7 @@
     "shows": [
      {
       "cinema": "Riffraff",
-      "times": "13:20, 16:20, 20:00"
+      "times": "16:20, 20:00"
      },
      {
       "cinema": "Houdini",
@@ -2065,11 +2067,11 @@
     "shows": [
      {
       "cinema": "blue Cinema Abaton",
-      "times": "12:30 (3D), 13:00, 14:45 (3D), 16:15 (3D), 20:00, 20:15 (3D)"
+      "times": "14:45 (3D), 16:15 (3D), 20:00, 20:15 (3D)"
      },
      {
       "cinema": "blue Cinema Corso",
-      "times": "13:20, 16:55, 20:35"
+      "times": "16:55, 20:35"
      },
      {
       "cinema": "blue Cinema Capitol",
@@ -2085,7 +2087,7 @@
     "shows": [
      {
       "cinema": "Houdini",
-      "times": "11:30, 18:20, 21:00"
+      "times": "18:20, 21:00"
      },
      {
       "cinema": "blue Cinema Capitol",
@@ -2105,7 +2107,7 @@
     "shows": [
      {
       "cinema": "blue Cinema Abaton",
-      "times": "12:30, 20:30"
+      "times": "20:30"
      },
      {
       "cinema": "blue Cinema Capitol",
@@ -2133,7 +2135,7 @@
      },
      {
       "cinema": "Metropol",
-      "times": "13:00, 20:45"
+      "times": "20:45"
      }
     ],
     "note": "Auch im KinoKoni und in den Arena Cinemas.",
@@ -2154,12 +2156,12 @@
     ]
    },
    {
-    "title": "I Play Rocky",
+    "title": "Ebenezer",
     "version": "En/de/fr",
     "shows": [
      {
-      "cinema": "blue Cinema Capitol",
-      "times": "18:00"
+      "cinema": "Arena Cinemas",
+      "times": "18:25"
      }
     ]
    },
