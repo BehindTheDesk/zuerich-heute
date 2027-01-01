@@ -1,176 +1,33 @@
 {
  "version": 1,
- "updated": "2026-12-31T13:43:10+01:00",
+ "updated": "2027-01-01T05:51:46+01:00",
  "days": [
-  {
-   "date": "2026-12-31",
-   "weather": {
-    "summary": "Schneeschauer",
-    "summary_en": "Snow showers",
-    "min": 3,
-    "max": 6,
-    "rain_mm": 5.4,
-    "wind_kmh": 23,
-    "source": "https://meteo-ch.ch/de/previsions-15-jours/zurich.html"
-   },
-   "hints": [
-    {
-     "level": "warn",
-     "text": "Silvesterzauber am See: Lichter am Seebecken gehen um 00:19 aus, Feuerwerk mit Musik 00:20 bis 00:35. Laut VBZ von 21 bis 4:30 Uhr gesperrt: Central bis Bellevue bis Stadelhofen, Kunsthaus bis Bellevue bis Enge, Paradeplatz bis Bürkliplatz, Bellerivestrasse und Mythenquai, Einschränkungen bis 5 Uhr. Ersatzhaltestelle Bellevue/Opernhaus in der Falkenstrasse. Feuerwerkverbotszone von 18 bis 6 Uhr. Nach dem Feuerwerk Stadelhofen meiden, besser über HB, Enge oder Wollishofen zurück.",
-     "text_en": "New Year's Eve by the lake: lights around the lake basin go out at 00:19, fireworks with music 00:20 to 00:35. According to VBZ these sections are closed from 21:00 to 04:30: Central to Bellevue to Stadelhofen, Kunsthaus to Bellevue to Enge, Paradeplatz to Bürkliplatz, Bellerivestrasse and Mythenquai, with restrictions until 05:00. Replacement stop Bellevue/Opernhaus on Falkenstrasse. Fireworks ban zone from 18:00 to 06:00. After the fireworks avoid Stadelhofen, return via the main station, Enge or Wollishofen instead."
-    },
-    {
-     "level": "warn",
-     "text": "Läden schliessen meist zwischen 16 und 18 Uhr, ShopVille im HB 9 bis 18 Uhr. Kunsthaus, FIFA Museum, Lindt Home of Chocolate und Hürlimannbad bis 16 Uhr, Dolder Eisbahn bis 17:45, Landesmuseum 10 bis 17 Uhr. Taxis für die Nacht sehr früh vorbestellen.",
-     "text_en": "Shops mostly close between 16:00 and 18:00, ShopVille at the main station 9:00 to 18:00. Kunsthaus, FIFA Museum, Lindt Home of Chocolate and Hürlimannbad until 16:00, Dolder ice rink until 17:45, Swiss National Museum 10:00 to 17:00. Pre-book taxis for the night very early."
-    },
-    {
-     "level": "warn",
-     "text": "Wetter: SRF Meteo warnt bis 15 Uhr vor Böen von 50 bis 70 km/h (Stufe Gelb), danach Aufhellungen, in der Nacht wieder Schauer, Flocken bis auf etwa 500 m. Prognose 3 bis 6 °C, rund 5 mm. Das Feuerwerk findet laut Silvesterzauber nach aktuellem Stand statt, der Entscheid fällt vor Ort mit den Sicherheitsorganen. Schirm und warme, wasserfeste Kleidung empfehlen. Ausverkauft: Circus-Conelli-Gala (19 Uhr) und Die lustige Witwe (18 Uhr). Dreigroschenoper (19:30) laut Spielplan wenige Karten, für die Tonhalle (19 Uhr) widersprüchliche Angaben.",
-     "text_en": "Weather: SRF Meteo warns of gusts of 50 to 70 km/h until 15:00 (level yellow), then brighter spells; showers return overnight, with flakes down to about 500 m. Forecast 3 to 6 °C, about 5 mm. According to Silvesterzauber the fireworks are currently going ahead; the final decision is made on site together with the safety authorities. Recommend an umbrella and warm, waterproof clothing. Sold out: Circus Conelli gala (19:00) and Die lustige Witwe (18:00). Die Dreigroschenoper (19:30) few tickets according to the schedule; conflicting information for the Tonhalle (19:00)."
-    }
-   ],
-   "events": [
-    {
-     "time": "11:30",
-     "title": "Silvesterzauber am See",
-     "title_en": "New Year's Eve by the lake (Silvesterzauber)",
-     "venue": "Seebecken, Bellevue bis General-Guisan-Quai",
-     "venue_en": "Lake basin, Bellevue to General-Guisan-Quai",
-     "cat": "Kultur",
-     "pick": true,
-     "note": "Food und Bars rund ums Seebecken 11:30 bis 3 Uhr, Magic Kids Zone im Kongresshaus 14 bis 17:30, Festplätze mit Musik ab 20 Uhr, Glockengeläut 23:40 bis 23:58, Feuerwerk mit Musik 00:20 bis 00:35. Musik draussen bis 02:30, Magic Party im Kongresshaus (mit Ticket) bis 5 Uhr. Eintritt frei.",
-     "note_en": "Food and bars around the lake basin 11:30 to 03:00, Magic Kids Zone at the Kongresshaus 14:00 to 17:30, music on the festival squares from 20:00, church bells 23:40 to 23:58, fireworks with music 00:20 to 00:35. Outdoor music until 02:30, Magic Party at the Kongresshaus (ticketed) until 05:00. Free entry.",
-     "url": "https://www.silvesterzauber.ch/",
-     "end": "03:00"
-    },
-    {
-     "time": "14:00",
-     "title": "Circus Conelli",
-     "venue": "Bauschänzli, Stadthausquai 2",
-     "cat": "Show & Bühne",
-     "note": "Letzte Nachmittagsvorstellung und letzter Spieltag, laut Spielplan Karten. Die Silvester-Gala um 19 Uhr ist ausverkauft.",
-     "note_en": "Last afternoon show and final day of the run, tickets according to the schedule. The New Year's Eve gala at 19:00 is sold out.",
-     "url": "https://circus-conelli.ch/circus-vorstellung/"
-    },
-    {
-     "time": "16:00",
-     "title": "Cinderella: Das Musical",
-     "title_en": "Cinderella: the musical",
-     "venue": "Theater 11, Thurgauerstrasse 7",
-     "cat": "Familie",
-     "note": "Familienmusical auf Deutsch, empfohlen ab 6 Jahren.",
-     "note_en": "Family musical in German, recommended from age 6.",
-     "url": "https://www.guidle.com/de/museen/kinder/veranstaltungen/zuerich/cinderella-das-musical_AJRYc6B"
-    },
-    {
-     "time": "17:00",
-     "title": "Silvesterauftakt: Tribute to John Lennon",
-     "title_en": "New Year's Eve opener: Tribute to John Lennon",
-     "venue": "Theater Rigiblick, Germaniastrasse 99",
-     "cat": "Show & Bühne",
-     "note": "Empfangs-Glühwein ab 16 Uhr, danach ein Glas Prosecco. Nur Vorverkauf, keine Reservationen. Zweite Silvestervorstellung um 21 Uhr, danach Silvester-Dinner im Restaurant Rigiblick möglich.",
-     "note_en": "Welcome mulled wine from 16:00, a glass of prosecco afterwards. Advance sale only, no reservations. Second New Year's Eve show at 21:00; New Year's Eve dinner at Restaurant Rigiblick next door is possible.",
-     "url": "https://www.guidle.com/de/fRSEHr"
-    },
-    {
-     "time": "18:00",
-     "title": "Die lustige Witwe (Franz Lehár)",
-     "title_en": "The Merry Widow (Franz Lehár)",
-     "venue": "Opernhaus Zürich, Hauptbühne",
-     "venue_en": "Zurich Opera House, main stage",
-     "cat": "Klassik & Oper",
-     "note": "Inszenierung von Barrie Kosky, auf Deutsch mit deutschen und englischen Übertiteln. Laut Kalender (Stand 31.12. vormittags) ausverkauft. Weitere Vorstellungen mit Karten am 3.1. (20 Uhr) und 7.1. (19 Uhr).",
-     "note_en": "Staged by Barrie Kosky, in German with German and English surtitles. Sold out according to the calendar (as of the morning of 31 Dec). Further performances with tickets on 3 Jan (20:00) and 7 Jan (19:00).",
-     "url": "https://www.opernhaus.ch/en/spielplan/calendar/"
-    },
-    {
-     "time": "18:00",
-     "title": "Night of the Opera im Sonnenberg",
-     "title_en": "Night of the Opera at the Sonnenberg",
-     "venue": "Restaurant Sonnenberg, Hitzigweg 15",
-     "cat": "Kulinarik",
-     "note": "Siebengang-Galadinner mit Opernmusik und Champagner auf der Terrasse mit Blick auf das Feuerwerk.",
-     "note_en": "Seven-course gala dinner with opera music and champagne on the terrace overlooking the fireworks.",
-     "check": "Freie Plätze direkt beim Restaurant erfragen.",
-     "check_en": "Ask the restaurant directly about availability.",
-     "url": "https://zuri.net/de/zurich/agenda/31-12-2026"
-    },
-    {
-     "time": "18:30",
-     "title": "Silvester-Galadinner im Lake Side",
-     "title_en": "New Year's Eve gala dinner at Lake Side",
-     "venue": "Lake Side, Bellerivestrasse 170",
-     "cat": "Kulinarik",
-     "note": "Champagner und Austern auf der Winterterrasse, danach Galadinner in fünf Gängen direkt am See. Laut Agenda höchstens 100 Gäste.",
-     "note_en": "Champagne and oysters on the winter terrace, followed by a five-course gala dinner right by the lake. According to the listing, no more than 100 guests.",
-     "check": "Freie Plätze direkt beim Restaurant erfragen.",
-     "check_en": "Ask the restaurant directly about availability.",
-     "url": "https://zuri.net/de/zurich/agenda/31-12-2026",
-     "end": "01:30"
-    },
-    {
-     "time": "19:00",
-     "title": "Silvesterkonzert mit Wayne Marshall",
-     "title_en": "New Year's Eve concert with Wayne Marshall",
-     "venue": "Tonhalle Zürich",
-     "cat": "Klassik & Oper",
-     "pick": true,
-     "note": "Tonhalle-Orchester unter Wayne Marshall: Gershwin, Ellington, Bernstein, Tschaikowsky und Farrington. Laut Orchester-Kalender Restkarten.",
-     "note_en": "Tonhalle Orchestra under Wayne Marshall: Gershwin, Ellington, Bernstein, Tchaikovsky and Farrington. Few tickets left according to the orchestra's calendar.",
-     "url": "https://www.tonhalle-orchester.ch/en/concerts/kalender/",
-     "check": "Der Kalender auf tonhallezuerich.ch meldet ausverkauft, Verfügbarkeit vor dem Verkauf prüfen.",
-     "check_en": "The calendar on tonhallezuerich.ch says sold out, check availability before selling."
-    },
-    {
-     "time": "19:30",
-     "title": "Die Dreigroschenoper: Silvestervorstellung",
-     "title_en": "Die Dreigroschenoper (The Threepenny Opera): New Year's Eve performance",
-     "venue": "Schauspielhaus Zürich, Pfauen",
-     "cat": "Show & Bühne",
-     "note": "Silvestervorstellung mit Champagner-Empfang im Anschluss. Die Einführung um 19 Uhr entfällt laut Spielplan krankheitsbedingt. Laut Spielplan wenige Karten, Übertitel nicht angegeben.",
-     "note_en": "New Year's Eve performance with champagne reception afterwards. According to the schedule the 19:00 introduction is cancelled due to illness. Few tickets left according to the schedule, no surtitles listed.",
-     "url": "https://www.schauspielhaus.ch/en/spielplan",
-     "pick": true
-    },
-    {
-     "time": "19:30",
-     "end": "22:00",
-     "title": "Comedy Brew: English Stand-Up",
-     "venue": "ROBIN'S bar & coffee",
-     "cat": "Show & Bühne",
-     "note": "Rund zehn englischsprachige Comedians am Silvesterabend.",
-     "note_en": "Around ten English-speaking comedians on New Year's Eve.",
-     "url": "https://zuri.net/de/zurich/agenda/31-12-2026"
-    }
-   ]
-  },
   {
    "date": "2027-01-01",
    "weather": {
     "summary": "Schneeschauer",
     "summary_en": "Snow showers",
-    "min": 2,
-    "max": 6,
-    "rain_mm": 6.5,
-    "wind_kmh": 33,
+    "min": 0,
+    "max": 4,
+    "rain_mm": 9.6,
+    "wind_kmh": 30,
     "source": "https://meteo-ch.ch/de/previsions-15-jours/zurich.html"
    },
    "hints": [
     {
      "level": "warn",
-     "text": "Neujahr ist Feiertag: Läden zu, ShopVille im HB 10 bis 20 Uhr. Kunsthaus und Lindt Home of Chocolate geschlossen. Offen: Landesmuseum 10 bis 17 Uhr, FIFA Museum 10 bis 18 Uhr, Zoo 9 bis 17 Uhr, Hürlimannbad 9 bis 22 Uhr. ÖV mit Sonntagsfahrplan.",
-     "text_en": "New Year's Day is a public holiday: shops closed, ShopVille at the main station 10:00 to 20:00. Kunsthaus and Lindt Home of Chocolate closed. Open: Landesmuseum 10:00 to 17:00, FIFA Museum 10:00 to 18:00, Zoo 9:00 to 17:00, Hürlimannbad 9:00 to 22:00. Public transport runs a Sunday timetable."
+     "text": "Sturmtief Eric: MeteoSchweiz warnt laut 20 Minuten von heute 12 Uhr bis Samstag 8 Uhr vor starkem Wind, stärkste Phase 14 bis 2 Uhr. Für weite Teile der Schweiz gilt Stufe 3 von 5, in Teilen der Ost-, Inner- und Westschweiz Stufe 4. Laut SRF Meteo im Flachland Böen von 80 bis 120 km/h, am stärksten am späteren Nachmittag und Abend. Die aktuelle Stufe für Zürich auf meteoschweiz.ch prüfen.",
+     "text_en": "Storm Eric: according to 20 Minuten, MeteoSwiss warns of strong wind from 12:00 today until 08:00 on Saturday, strongest phase 14:00 to 02:00. Level 3 of 5 applies to large parts of Switzerland, level 4 in parts of eastern, central and western Switzerland. According to SRF Meteo, gusts of 80 to 120 km/h in the lowlands, strongest in the late afternoon and evening. Check the current level for Zurich on meteoschweiz.ch."
     },
     {
      "level": "warn",
-     "text": "Laut Prognose Schneeschauer bei 2 bis 6 °C, rund 7 mm, Wind um 33 km/h. Laut SRF Meteo zieht Sturmtief Eric vom 1. auf den 2. Januar nördlich der Schweiz vorbei, laut 20 Minuten sind einzelne Sturmböen bis ins Flachland nicht ausgeschlossen. Gäste auf nasse, rutschige Wege hinweisen, für Ausflüge warme, wasserfeste Schuhe empfehlen.",
-     "text_en": "Snow showers forecast at 2 to 6 °C, about 7 mm, wind around 33 km/h. According to SRF Meteo, storm Eric passes north of Switzerland from 1 to 2 January; according to 20 Minuten, isolated storm gusts down to the lowlands cannot be ruled out. Warn guests about wet, slippery paths, recommend warm, waterproof shoes for outings."
+     "text": "Gäste von Waldspaziergängen abhalten (Uetliberg, Zürichberg): Die Bäume sind laut SRF Meteo nach der Sommertrockenheit geschwächt, MeteoSchweiz rät, Wälder zu meiden. Ausflüge auf den Vormittag legen oder nach drinnen verlegen, Taxis für den Abend früh bestellen. Laut Prognose Schneeschauer bei 0 bis 4 °C, rund 10 mm.",
+     "text_en": "Keep guests away from forest walks (Uetliberg, Zürichberg): according to SRF Meteo the trees are weakened after the summer drought, and MeteoSwiss advises avoiding forests. Move outings to the morning or indoors, book evening taxis early. Forecast: snow showers at 0 to 4 °C, about 10 mm."
     },
     {
      "level": "info",
-     "text": "Konzerte: Für das Neujahrskonzert im Opernhaus (11:15) gibt es laut Kalender wieder Karten, zuvor war es ausverkauft. Neujahrskonzert in der Tonhalle um 17 Uhr. La traviata (19 Uhr) laut Kalender ausverkauft. Morgen am Berchtoldstag sind viele Läden in der Innenstadt 9 bis 20 Uhr offen.",
-     "text_en": "Concerts: tickets are available again for the New Year's Concert at the Opera House (11:15) according to the calendar; it was previously sold out. New Year's Concert at the Tonhalle at 17:00. La traviata (19:00) sold out according to the calendar. Tomorrow, Berchtold's Day, many city-centre shops are open 9:00 to 20:00."
+     "text": "Neujahr ist Feiertag: Läden zu, ShopVille im HB 10 bis 20 Uhr. Kunsthaus und Lindt Home of Chocolate geschlossen, Landesmuseum 10 bis 17 Uhr, FIFA Museum 10 bis 18 Uhr. Drinnen: Neujahrskonzert im Opernhaus (11:15, laut Kalender Karten) und in der Tonhalle (17 Uhr), La traviata (19 Uhr) laut Kalender ausverkauft.",
+     "text_en": "New Year's Day is a public holiday: shops closed, ShopVille at the main station 10:00 to 20:00. Kunsthaus and Lindt Home of Chocolate closed, Landesmuseum 10:00 to 17:00, FIFA Museum 10:00 to 18:00. Indoors: New Year's Concert at the Opera House (11:15, tickets according to the calendar) and at the Tonhalle (17:00); La traviata (19:00) sold out according to the calendar."
     }
    ],
    "events": [
@@ -178,10 +35,11 @@
      "time": "09:00",
      "end": "17:00",
      "title": "Zoo Zürich",
-     "venue": "Zoo Zürich",
+     "title_en": "Zurich Zoo",
+     "venue": "Zoo Zürich, Zürichbergstrasse 221",
      "cat": "Familie",
-     "note": "Auch an Neujahr offen, Masoala Regenwald ab 10 Uhr.",
-     "note_en": "Open on New Year's Day too, Masoala Rainforest from 10:00.",
+     "note": "Auch an Neujahr offen, Masoala Regenwald ab 10 Uhr. Wegen des Sturms ab Mittag besser am Vormittag besuchen.",
+     "note_en": "Open on New Year's Day too, Masoala Rainforest from 10:00. Because of the storm from midday, better to visit in the morning.",
      "url": "https://www.newlyswissed.com/zurich-between-christmas-and-new-year/"
     },
     {
@@ -192,21 +50,9 @@
      "venue": "Landesmuseum Zürich",
      "venue_en": "Swiss National Museum",
      "cat": "Kultur",
-     "note": "Das Landesmuseum ist an Neujahr offen. Krippenausstellung noch bis 3.1.",
-     "note_en": "The Landesmuseum is open on New Year's Day. Nativity exhibition until 3 Jan.",
+     "note": "Krippenausstellung noch bis 3.1. Für Familien Kamishibai-Geschichten um 11 Uhr und «Globi im Museum» um 15 Uhr, dazu eine Führung durch «Grafik» um 13:30.",
+     "note_en": "Nativity exhibition until 3 Jan. For families, Kamishibai stories at 11:00 and «Globi im Museum» at 15:00, plus a guided tour of «Grafik» at 13:30.",
      "url": "https://zuri.net/de/zurich/agenda/01-01-2027"
-    },
-    {
-     "time": "11:00",
-     "end": "20:30",
-     "title": "Dolder Eisbahn",
-     "title_en": "Dolder ice rink",
-     "venue": "Dolder Eis & Bad, Adlisbergstrasse 36",
-     "cat": "Familie",
-     "note": "Offene Eisbahn auf dem Zürichberg, an Neujahr 11 bis 20:30 Uhr.",
-     "note_en": "Open-air ice rink on the Zürichberg, on New Year's Day 11:00 to 20:30.",
-     "url": "https://www.newlyswissed.com/zurich-between-christmas-and-new-year/",
-     "pick": true
     },
     {
      "time": "11:15",
@@ -216,12 +62,12 @@
      "venue": "Opernhaus Zürich, Hauptbühne",
      "venue_en": "Zurich Opera House, main stage",
      "cat": "Klassik & Oper",
-     "note": "Philippe Jordan dirigiert das Orchester der Oper Zürich: Operette und Wiener Walzer, Ouvertüren und Polkas, dazu Ravels «La valse». Laut Kalender (Stand 31.12. vormittags) wieder Karten, zuvor als ausverkauft gemeldet. Zweites Konzert am 2.1. um 19:30.",
-     "note_en": "Philippe Jordan conducts the Orchestra of the Zurich Opera: operetta and Viennese waltz, overtures and polkas, plus Ravel's «La valse». Tickets available again according to the calendar (as of the morning of 31 Dec), previously listed as sold out. Second concert on 2 Jan at 19:30.",
-     "url": "https://www.opernhaus.ch/en/spielplan/calendar/",
+     "pick": true,
+     "note": "Philippe Jordan dirigiert das Orchester der Oper Zürich: Operette, Wiener Walzer, Ouvertüren und Polkas, dazu Ravels «La valse». Laut Kalender (Stand 31.12.) Karten. Zweites Konzert am 2.1. um 19:30.",
+     "note_en": "Philippe Jordan conducts the Orchestra of the Zurich Opera: operetta, Viennese waltzes, overtures and polkas, plus Ravel's «La valse». Tickets according to the calendar (as of 31 Dec). Second concert on 2 Jan at 19:30.",
      "check": "Verfügbarkeit vor dem Verkauf prüfen.",
      "check_en": "Check availability before selling.",
-     "pick": true
+     "url": "https://www.opernhaus.ch/en/spielplan/calendar/"
     },
     {
      "time": "12:00",
@@ -230,8 +76,10 @@
      "title_en": "Gondola Island: cheese fondue in ski gondolas",
      "venue": "Lake Side",
      "cat": "Kulinarik",
-     "note": "Käsefondue in echten Skigondeln am See, laut Agenda auch an Neujahr.",
-     "note_en": "Cheese fondue in real ski gondolas by the lake, also on New Year's Day according to the listings.",
+     "note": "Käsefondue in echten Skigondeln auf der Seeterrasse, laut Agenda auch an Neujahr.",
+     "note_en": "Cheese fondue in real ski gondolas on the lake terrace, also on New Year's Day according to the listing.",
+     "check": "Wegen des Sturms vorab beim Lake Side nachfragen, ob die Gondeln offen sind.",
+     "check_en": "Because of the storm, ask Lake Side beforehand whether the gondolas are open.",
      "url": "https://zuri.net/de/zurich/agenda/01-01-2027"
     },
     {
@@ -249,11 +97,12 @@
      "time": "15:00",
      "end": "22:00",
      "title": "Huîtres & Bulles im Philosophe",
+     "title_en": "Huîtres & Bulles at Philosophe",
      "venue": "Mère Catherine, Altstadt",
      "venue_en": "Mère Catherine, Old Town",
      "cat": "Kulinarik",
-     "note": "Austern und Champagner in der Altstadt, laut Agenda auch an Neujahr 15 bis 22 Uhr.",
-     "note_en": "Oysters and champagne in the old town, according to the listing also on New Year's Day 15:00 to 22:00.",
+     "note": "Austern und Champagner in der Altstadt, mit einem Spezialangebot von Perrier-Jouët.",
+     "note_en": "Oysters and champagne in the Old Town, with a Perrier-Jouët special offer.",
      "url": "https://zuri.net/de/zurich/agenda/01-01-2027"
     },
     {
@@ -264,9 +113,19 @@
      "venue": "Tonhalle Zürich",
      "cat": "Klassik & Oper",
      "pick": true,
-     "note": "Zürcher Kammerorchester unter Daniel Bard mit Saxophon und Harfe: Tailleferre, Glasunow, Prokofjews «Klassische» Sinfonie und Tschaikowsky.",
-     "note_en": "Zurich Chamber Orchestra under Daniel Bard with saxophone and harp: Tailleferre, Glazunov, Prokofiev's «Classical» Symphony and Tchaikovsky.",
-     "url": "https://www.guidle.com/de/veranstaltungen/musik/zuerich/neujahrskonzert-mit-asya-fateyeva-und-tjasha-gafner_ACgh4L4"
+     "note": "Zürcher Kammerorchester unter Daniel Bard mit Saxophon und Harfe: Tailleferre, Glasunow, Prokofjew und Tschaikowsky. Ab 1.1. öffnen Tonhalle und Abendkasse eine Stunde vor Konzertbeginn.",
+     "note_en": "Zurich Chamber Orchestra under Daniel Bard with saxophone and harp: Tailleferre, Glazunov, Prokofiev and Tchaikovsky. From 1 Jan the Tonhalle and box office open one hour before the concert.",
+     "url": "https://tonhallezuerich.ch/home-tz/konzerte/kalender/"
+    },
+    {
+     "time": "18:00",
+     "end": "22:00",
+     "title": "Ni's Tom Yam Hot Pot",
+     "venue": "Lake Side",
+     "cat": "Kulinarik",
+     "note": "Thai-Hot-Pot zum Teilen, am Tisch gegart, laut Agenda CHF 67 pro Person.",
+     "note_en": "Thai hot pot to share, cooked at the table, CHF 67 per person according to the listing.",
+     "url": "https://zuri.net/de/zurich/agenda/01-01-2027"
     },
     {
      "time": "19:00",
@@ -287,25 +146,25 @@
     "summary_en": "Snow showers",
     "min": -2,
     "max": 3,
-    "rain_mm": 10.6,
-    "wind_kmh": 28,
+    "rain_mm": 3.1,
+    "wind_kmh": 23,
     "source": "https://meteo-ch.ch/de/previsions-15-jours/zurich.html"
    },
    "hints": [
     {
-     "level": "info",
-     "text": "Berchtoldstag mit New Year Shopping: viele Läden in der Innenstadt 9 bis 20 Uhr offen, ShopVille im HB 9 bis 20 Uhr. Kunsthaus und FIFA Museum 10 bis 18 Uhr, Landesmuseum 10 bis 17 Uhr, Lindt Home of Chocolate 10 bis 19 Uhr.",
-     "text_en": "Berchtold's Day with New Year shopping: many city-centre shops open 9:00 to 20:00, ShopVille at the main station 9:00 to 20:00. Kunsthaus and FIFA Museum 10:00 to 18:00, Landesmuseum 10:00 to 17:00, Lindt Home of Chocolate 10:00 to 19:00."
-    },
-    {
      "level": "warn",
-     "text": "Dichter Abend bei Schneeschauern (-2 bis 3 °C, rund 11 mm, Wind um 28 km/h): Beethoven-Neujahrskonzert in der Tonhalle (18:30), letztes Neujahrskonzert im Opernhaus (19:30), ZSC Lions gegen Zug in der Swiss Life Arena (19:45) und Der Zauberer von Oz im Pfauen (20 Uhr, ausverkauft). Taxis früh vorbestellen, auf Glätte und Schneematsch hinweisen.",
-     "text_en": "Busy evening with snow showers (-2 to 3 °C, about 11 mm, wind around 28 km/h): Beethoven New Year's concert at the Tonhalle (18:30), final New Year's Concert at the Opera House (19:30), ZSC Lions vs Zug at the Swiss Life Arena (19:45) and Der Zauberer von Oz at the Pfauen (20:00, sold out). Pre-book taxis early and warn about ice and slush."
+     "text": "Die Sturmwarnung gilt bis 8 Uhr, laut SRF Meteo lässt der Wind in der Nacht rasch nach. Danach laut Prognose Schneeschauer bei -2 bis 3 °C, rund 3 mm, Wind um 23 km/h. Auf glatte Wege hinweisen, warme Kleidung und rutschfeste Schuhe empfehlen.",
+     "text_en": "The storm warning applies until 08:00; according to SRF Meteo the wind eases quickly overnight. Then snow showers forecast at -2 to 3 °C, about 3 mm, wind around 23 km/h. Warn guests about slippery paths, recommend warm clothing and non-slip shoes."
     },
     {
      "level": "info",
-     "text": "Gotthard: Vom 2. bis 8.1. fallen laut SBB einzelne IC- und EC-Verbindungen aus, einige EC brauchen rund 15 Minuten länger. Für Fahrten ins Tessin oder nach Mailand die Verbindung im Online-Fahrplan prüfen. Vom 11. bis 22.1. fahren die meisten Züge über die Bergstrecke, rund eine Stunde länger.",
-     "text_en": "Gotthard: from 2 to 8 Jan some IC and EC trains are cancelled according to SBB, and some EC trains take about 15 minutes longer. For trips to Ticino or Milan, check the connection in the online timetable. From 11 to 22 Jan most trains are diverted over the mountain route, about one hour longer."
+     "text": "Berchtoldstag mit New Year Shopping: viele Läden in der Innenstadt 9 bis 20 Uhr, ShopVille im HB 9 bis 20 Uhr. Dichter Abend: Beethoven in der Tonhalle (18:30), letztes Neujahrskonzert im Opernhaus (19:30), ZSC gegen Zug (19:45) und Der Zauberer von Oz im Pfauen (20 Uhr, ausverkauft). Taxis früh vorbestellen.",
+     "text_en": "Berchtold's Day with New Year shopping: many city-centre shops 9:00 to 20:00, ShopVille at the main station 9:00 to 20:00. Busy evening: Beethoven at the Tonhalle (18:30), final New Year's Concert at the Opera House (19:30), ZSC vs Zug (19:45) and Der Zauberer von Oz at the Pfauen (20:00, sold out). Pre-book taxis early."
+    },
+    {
+     "level": "info",
+     "text": "Gotthard: Vom 2. bis 8.1. fallen laut SBB einzelne IC- und EC-Verbindungen aus, einige EC brauchen rund 15 Minuten länger. Für Fahrten ins Tessin oder nach Mailand die Verbindung im Online-Fahrplan prüfen.",
+     "text_en": "Gotthard: from 2 to 8 Jan some IC and EC trains are cancelled according to SBB, and some EC trains take about 15 minutes longer. For trips to Ticino or Milan, check the connection in the online timetable."
     }
    ],
    "events": [
@@ -315,8 +174,8 @@
      "title_en": "New Year's Concert of the Zürcher Symphoniker",
      "venue": "Tonhalle Zürich",
      "cat": "Klassik & Oper",
-     "note": "Leitung Heiko Mathias Förster, mit Kimia Corke (Violine): Mozart, Joseph Strauss und Bruchs Violinkonzert.",
-     "note_en": "Conducted by Heiko Mathias Förster, with Kimia Corke (violin): Mozart, Joseph Strauss and Bruch's Violin Concerto.",
+     "note": "Leitung Heiko Mathias Förster, mit Kimia Corke (Violine): Mozart, Strauss, Bruchs Violinkonzert, Rossini und Massenet.",
+     "note_en": "Conducted by Heiko Mathias Förster, with Kimia Corke (violin): Mozart, Strauss, Bruch's Violin Concerto, Rossini and Massenet.",
      "url": "https://tonhallezuerich.ch/home-tz/konzerte/kalender/"
     },
     {
@@ -327,9 +186,9 @@
      "venue": "Landesmuseum Zürich",
      "venue_en": "Swiss National Museum",
      "cat": "Kultur",
-     "note": "Englischsprachige Führung durch die Ausstellung «Wir und der Krieg», die noch bis 17.1. läuft.",
-     "note_en": "English-language tour of the exhibition «Wir und der Krieg» (We and the War), on until 17 Jan.",
-     "url": "https://zuri.net/de/zurich/agenda/02-01-2027"
+     "note": "Englischsprachige Führung durch «Wir und der Krieg» (bis 17.1.). Die Krippenausstellung läuft noch bis morgen.",
+     "note_en": "English-language tour of «Wir und der Krieg» (We and the War, until 17 Jan). The nativity exhibition runs until tomorrow.",
+     "url": "https://zuri.net/en/zurich/agenda/02-01-2027"
     },
     {
      "time": "14:00",
@@ -338,8 +197,8 @@
      "venue": "Opernhaus Zürich, Hauptbühne",
      "venue_en": "Zurich Opera House, main stage",
      "cat": "Familie",
-     "note": "Laut Kalender Karten erhältlich.",
-     "note_en": "Tickets available according to the calendar.",
+     "note": "Kinderoper von Pierangelo Valtinoni. Laut Kalender Karten.",
+     "note_en": "Children's opera by Pierangelo Valtinoni. Tickets according to the calendar.",
      "url": "https://www.opernhaus.ch/en/spielplan/calendar/"
     },
     {
@@ -349,8 +208,8 @@
      "title_en": "Vivaldi's «The Four Seasons»",
      "venue": "Tonhalle Zürich",
      "cat": "Klassik & Oper",
-     "note": "Capriccio Barockorchester, Violine und Leitung Leila Schayegh.",
-     "note_en": "Capriccio Barockorchester, violin and direction Leila Schayegh.",
+     "note": "Capriccio Barockorchester, Violine und Leitung Leila Schayegh: Vivaldi, Bach und Geminiani.",
+     "note_en": "Capriccio Baroque Orchestra, violin and direction Leila Schayegh: Vivaldi, Bach and Geminiani.",
      "url": "https://tonhallezuerich.ch/home-tz/konzerte/kalender/"
     },
     {
@@ -392,8 +251,8 @@
      "venue_en": "Zurich Opera House, main stage",
      "cat": "Klassik & Oper",
      "pick": true,
-     "note": "Philippe Jordan dirigiert das Orchester der Oper Zürich: Operette, Wiener Walzer und Ravels «La valse». Laut Kalender Karten erhältlich.",
-     "note_en": "Philippe Jordan conducts the Orchestra of the Zurich Opera: operetta, Viennese waltzes and Ravel's «La valse». Tickets available according to the calendar.",
+     "note": "Philippe Jordan dirigiert das Orchester der Oper Zürich: Operette, Wiener Walzer und Ravels «La valse». Laut Kalender Karten.",
+     "note_en": "Philippe Jordan conducts the Orchestra of the Zurich Opera: operetta, Viennese waltzes and Ravel's «La valse». Tickets according to the calendar.",
      "url": "https://www.opernhaus.ch/en/spielplan/calendar/"
     },
     {
@@ -424,27 +283,27 @@
    "weather": {
     "summary": "Schneeschauer",
     "summary_en": "Snow showers",
-    "min": -2,
-    "max": 0,
-    "rain_mm": 2.4,
+    "min": -3,
+    "max": 1,
+    "rain_mm": 1.5,
     "wind_kmh": 11,
     "source": "https://meteo-ch.ch/de/previsions-15-jours/zurich.html"
    },
    "hints": [
     {
      "level": "warn",
-     "text": "Laut Prognose Schneeschauer bei -2 bis 0 °C, rund 2 mm, wenig Wind. Nach den Schneeschauern der Vortage auf glatte Wege hinweisen, warme Kleidung und rutschfeste Schuhe empfehlen.",
-     "text_en": "Snow showers forecast at -2 to 0 °C, about 2 mm, little wind. After the snow showers of the previous days, warn guests about icy paths and recommend warm clothing and non-slip shoes."
+     "text": "Laut Prognose Schneeschauer bei -3 bis 1 °C, rund 2 mm, wenig Wind. Auf glatte Wege hinweisen, warme Kleidung und rutschfeste Schuhe empfehlen.",
+     "text_en": "Snow showers forecast at -3 to 1 °C, about 2 mm, little wind. Warn guests about slippery paths, recommend warm clothing and non-slip shoes."
     },
     {
      "level": "info",
      "text": "Sonntag, die meisten Läden sind zu. Letzter Tag der Krippenausstellung im Landesmuseum (10 bis 17 Uhr) und von Ralph Lemon und Kevin Beasley im Kunsthaus (10 bis 18 Uhr). Die Weihnachtsbeleuchtung «Lucy» an der Bahnhofstrasse leuchtet noch bis 4.1.",
-     "text_en": "Sunday, most shops are closed. Last day of the nativity scene exhibition at the Swiss National Museum (10:00 to 17:00) and of Ralph Lemon and Kevin Beasley at the Kunsthaus (10:00 to 18:00). The «Lucy» Christmas lights on Bahnhofstrasse stay on until 4 Jan."
+     "text_en": "Sunday, most shops are closed. Last day of the nativity exhibition at the Swiss National Museum (10:00 to 17:00) and of Ralph Lemon and Kevin Beasley at the Kunsthaus (10:00 to 18:00). The «Lucy» Christmas lights on Bahnhofstrasse stay on until 4 Jan."
     },
     {
      "level": "info",
-     "text": "Laut Spielplan ausverkauft: La traviata (13 Uhr) und beide Vorstellungen von Der kleine Prinz (11 und 16 Uhr), Restkarten nur an der Abendkasse. Für Die lustige Witwe (20 Uhr) laut Kalender Karten. In der Tonhalle drei Konzerte (11, 14:30 und 18 Uhr), Neujahrskonzert im Fraumünster (17 Uhr) mit freiem Eintritt.",
-     "text_en": "Sold out according to the schedules: La traviata (13:00) and both performances of Der kleine Prinz (11:00 and 16:00), returns only at the box office. Tickets for The Merry Widow (20:00) according to the calendar. Three concerts at the Tonhalle (11:00, 14:30 and 18:00), New Year's concert at the Fraumünster (17:00) with free entry."
+     "text": "Laut Spielplan ausverkauft: La traviata (13 Uhr) und beide Vorstellungen von Der kleine Prinz (11 und 16 Uhr), Restkarten nur an der Abendkasse. Für Die lustige Witwe (20 Uhr) laut Kalender Karten. In der Tonhalle Konzerte um 11, 14:30 und 18 Uhr, im Fraumünster um 17 Uhr mit freiem Eintritt.",
+     "text_en": "Sold out according to the schedules: La traviata (13:00) and both performances of Der kleine Prinz (11:00 and 16:00), returns only at the box office. Tickets for The Merry Widow (20:00) according to the calendar. Concerts at the Tonhalle at 11:00, 14:30 and 18:00, and at the Fraumünster at 17:00 with free entry."
     }
    ],
    "events": [
@@ -454,10 +313,10 @@
      "title": "Weihnachten & Krippen: letzter Tag",
      "title_en": "Christmas & Nativity Scenes: last day",
      "venue": "Landesmuseum Zürich",
-     "venue_en": "Swiss National Museum (Landesmuseum)",
+     "venue_en": "Swiss National Museum",
      "cat": "Kultur",
      "note": "Letzter Tag der traditionellen Krippenausstellung, dieses Jahr mit Fokus auf das Jesuskind.",
-     "note_en": "Last day of the traditional nativity scene exhibition, this year focusing on the Christ Child.",
+     "note_en": "Last day of the traditional nativity exhibition, this year focusing on the Christ Child.",
      "url": "https://zuri.net/de/zurich/agenda/03-01-2027"
     },
     {
@@ -467,7 +326,7 @@
      "title_en": "Ralph Lemon and Kevin Beasley: last day",
      "venue": "Kunsthaus Zürich, Heimplatz 1",
      "cat": "Kultur",
-     "note": "«Residuum (Tell it anyway)» endet heute. Ausserdem Maria Lassnig und Edvard Munch (bis 21.2.) und Ikonen (bis 10.1.).",
+     "note": "«Residuum (Tell it anyway)» endet heute. Ausserdem Maria Lassnig und Edvard Munch (bis 21.2.) und Evergreens (bis 10.1.).",
      "note_en": "«Residuum (Tell it anyway)» closes today. Also on: Maria Lassnig and Edvard Munch (until 21 Feb) and Evergreens (until 10 Jan).",
      "url": "https://kunsthaus.ch/en/besuch-planen/ausstellungen/"
     },
@@ -478,8 +337,8 @@
      "venue": "Tonhalle Zürich",
      "cat": "Klassik & Oper",
      "pick": true,
-     "note": "Prague Royal Philharmonic unter Heiko Mathias Förster, mit Moderation: Beethoven, Strauss, Lehár, Ziehrer, Suppè und weitere. Zweites Konzert um 14:30, um 18 Uhr «Rhapsody in Blue».",
-     "note_en": "Prague Royal Philharmonic under Heiko Mathias Förster, with a presenter: Beethoven, Strauss, Lehár, Ziehrer, Suppè and others. Second concert at 14:30, «Rhapsody in Blue» at 18:00.",
+     "note": "Prague Royal Philharmonic unter Heiko Mathias Förster, mit Moderation: Beethoven, Strauss, Hellmesberger, Lehár, Ziehrer und Suppè. Zweites Konzert um 14:30, um 18 Uhr «Rhapsody in Blue».",
+     "note_en": "Prague Royal Philharmonic under Heiko Mathias Förster, with a presenter: Beethoven, Strauss, Hellmesberger, Lehár, Ziehrer and Suppè. Second concert at 14:30, «Rhapsody in Blue» at 18:00.",
      "url": "https://tonhallezuerich.ch/home-tz/konzerte/kalender/"
     },
     {
@@ -496,7 +355,7 @@
      "time": "11:00",
      "end": "13:20",
      "title": "Cinderella: Das Musical",
-     "title_en": "Cinderella: The Musical",
+     "title_en": "Cinderella: the musical",
      "venue": "Theater 11, Thurgauerstrasse 7",
      "cat": "Familie",
      "note": "Letzter Spieltag, zweite Vorstellung 15 bis 17:20 Uhr. Auf Deutsch, empfohlen ab 6 Jahren.",
@@ -521,8 +380,8 @@
      "venue": "Mère Catherine, Altstadt",
      "venue_en": "Mère Catherine, Old Town",
      "cat": "Kulinarik",
-     "note": "Austern mit Crémant und Weinen, dazu ein Austern-Special mit Perrier-Jouët.",
-     "note_en": "Oysters with crémant and wines, plus an oyster special with Perrier-Jouët.",
+     "note": "Austern und Champagner in der Altstadt, mit einem Spezialangebot von Perrier-Jouët.",
+     "note_en": "Oysters and champagne in the Old Town, with a Perrier-Jouët special offer.",
      "url": "https://zuri.net/de/zurich/agenda/03-01-2027"
     },
     {
@@ -551,12 +410,13 @@
     {
      "time": "20:00",
      "title": "Die lustige Witwe (Franz Lehár)",
+     "title_en": "The Merry Widow (Franz Lehár)",
      "venue": "Opernhaus Zürich, Hauptbühne",
      "venue_en": "Zurich Opera House, main stage",
      "cat": "Klassik & Oper",
      "pick": true,
-     "note": "Inszenierung von Barrie Kosky, auf Deutsch mit deutschen und englischen Übertiteln. Laut Kalender Karten erhältlich.",
-     "note_en": "Directed by Barrie Kosky, in German with German and English surtitles. Tickets available according to the calendar.",
+     "note": "Inszenierung von Barrie Kosky, auf Deutsch mit deutschen und englischen Übertiteln. Laut Kalender Karten.",
+     "note_en": "Directed by Barrie Kosky, in German with German and English surtitles. Tickets according to the calendar.",
      "url": "https://www.opernhaus.ch/en/spielplan/calendar/"
     }
    ]
@@ -564,19 +424,19 @@
   {
    "date": "2027-01-04",
    "weather": {
-    "summary": "Schneeschauer",
-    "summary_en": "Snow showers",
-    "min": -4,
-    "max": 1,
-    "rain_mm": 1.5,
-    "wind_kmh": 8,
+    "summary": "Bedeckt",
+    "summary_en": "Overcast",
+    "min": -6,
+    "max": -1,
+    "rain_mm": 0.0,
+    "wind_kmh": 6,
     "source": "https://meteo-ch.ch/de/previsions-15-jours/zurich.html"
    },
    "hints": [
     {
      "level": "warn",
-     "text": "Laut Prognose leichte Schneeschauer bei -4 bis 1 °C, rund 2 mm, Wind um 8 km/h. Nach den Schneeschauern vom Wochenende auf glatte Wege hinweisen, warme Kleidung und rutschfeste Schuhe empfehlen.",
-     "text_en": "Light snow showers forecast at -4 to 1 °C, about 2 mm, wind around 8 km/h. After the weekend's snow showers, warn guests about icy paths and recommend warm clothing and non-slip shoes."
+     "text": "Laut Prognose bedeckt und trocken bei -6 bis -1 °C, kaum Wind. Dauerfrost: nach den Schneeschauern vom Wochenende auf glatte Stellen hinweisen, warme Kleidung und rutschfeste Schuhe empfehlen.",
+     "text_en": "Forecast overcast and dry at -6 to -1 °C, hardly any wind. Frost all day: after the weekend's snow showers, warn guests about icy patches, recommend warm clothing and non-slip shoes."
     },
     {
      "level": "info",
@@ -585,11 +445,23 @@
     },
     {
      "level": "info",
-     "text": "Letzter Abend der Weihnachtsbeleuchtung «Lucy» an der Bahnhofstrasse. Abends Vivaldi in der Tonhalle und «Magic Kingdom» im Schiffbau (je 20 Uhr). Die ZSC Lions spielen heute auswärts in Lausanne.",
-     "text_en": "Last evening of the «Lucy» Christmas lights on Bahnhofstrasse. In the evening Vivaldi at the Tonhalle and «Magic Kingdom» at the Schiffbau (both 20:00). The ZSC Lions play away in Lausanne tonight."
+     "text": "Letzter Abend der Weihnachtsbeleuchtung «Lucy» an der Bahnhofstrasse. Abends Vivaldi in der Tonhalle und «Magic Kingdom» in der Schiffbau Box (je 20 Uhr). Die ZSC Lions spielen heute auswärts in Lausanne.",
+     "text_en": "Last evening of the «Lucy» Christmas lights on Bahnhofstrasse. In the evening Vivaldi at the Tonhalle and «Magic Kingdom» at the Schiffbau Box (both 20:00). The ZSC Lions play away in Lausanne tonight."
     }
    ],
    "events": [
+    {
+     "time": "06:00",
+     "end": "22:00",
+     "title": "Swiss Lakes AR: Schwebende Skulptur über dem Zürichsee",
+     "title_en": "Swiss Lakes AR: floating sculpture above Lake Zurich",
+     "venue": "Schiffstation Bürkliplatz",
+     "venue_en": "Bürkliplatz boat station",
+     "cat": "Kultur",
+     "note": "Augmented-Reality-Kunst über dem See, nur vor Ort per Smartphone sichtbar, ohne App.",
+     "note_en": "Augmented reality art above the lake, visible only on site via smartphone, no app needed.",
+     "url": "https://zuri.net/de/zurich/agenda/04-01-2027"
+    },
     {
      "time": "09:00",
      "end": "22:30",
@@ -632,8 +504,8 @@
      "venue": "Tonhalle Zürich",
      "cat": "Klassik & Oper",
      "pick": true,
-     "note": "Philharmonie der Solisten mit Vladik Otaryan (Solovioline), dazu Werke von Mozart, Bach und Brahms.",
-     "note_en": "Philharmonie der Solisten with Vladik Otaryan (solo violin), plus works by Mozart, Bach and Brahms.",
+     "note": "Philharmonie der Solisten mit Vladik Otaryan (Solovioline und Leitung), dazu Werke von Mozart, Bach und Brahms.",
+     "note_en": "Philharmonie der Solisten with Vladik Otaryan (solo violin and direction), plus works by Mozart, Bach and Brahms.",
      "url": "https://zuri.net/de/zurich/agenda/04-01-2027"
     },
     {
@@ -642,35 +514,33 @@
      "venue": "Schauspielhaus Zürich, Schiffbau Box",
      "cat": "Show & Bühne",
      "pick": true,
-     "note": "Migros-Theatermontag mit Einführung um 19:15, laut Spielplan alle Tickets 50 Prozent und Karten erhältlich. Übertitel im Spielplan nicht angegeben.",
-     "note_en": "Migros theatre Monday with introduction at 19:15, according to the schedule all tickets at 50 percent and tickets available. No surtitles listed in the schedule.",
-     "url": "https://www.schauspielhaus.ch/en/spielplan",
-     "check": "Die Vorstellung am 30.12. wurde krankheitsbedingt abgesagt, vor dem Verkauf den Spielplan prüfen.",
-     "check_en": "The performance on 30 Dec was cancelled due to illness, check the schedule before selling."
+     "note": "Migros-Theatermontag mit Einführung um 19:15, laut Spielplan alle Tickets 50 Prozent. Übertitel im Spielplan nicht angegeben.",
+     "note_en": "Migros theatre Monday with introduction at 19:15, all tickets at 50 percent according to the schedule. No surtitles listed in the schedule.",
+     "url": "https://www.schauspielhaus.ch/en/spielplan"
     }
    ]
   },
   {
    "date": "2027-01-05",
    "weather": {
-    "summary": "Schneeschauer",
-    "summary_en": "Snow showers",
+    "summary": "Bedeckt",
+    "summary_en": "Overcast",
     "min": -5,
-    "max": 3,
-    "rain_mm": 3.8,
-    "wind_kmh": 17,
+    "max": -1,
+    "rain_mm": 0.0,
+    "wind_kmh": 3,
     "source": "https://meteo-ch.ch/de/previsions-15-jours/zurich.html"
    },
    "hints": [
     {
      "level": "warn",
-     "text": "Laut Prognose Schneeschauer bei -5 bis 3 °C, rund 4 mm, Wind um 17 km/h. Nach den frostigen Vortagen auf glatte Wege und Schneematsch hinweisen, warme Kleidung und rutschfeste Schuhe empfehlen.",
-     "text_en": "Snow showers forecast at -5 to 3 °C, about 4 mm, wind around 17 km/h. After the frosty previous days, warn guests about icy paths and slush, recommend warm clothing and non-slip shoes."
+     "text": "Laut Prognose bedeckt und trocken bei -5 bis -1 °C, fast windstill. Zweiter Tag mit Dauerfrost: auf glatte Stellen hinweisen, warme Kleidung empfehlen.",
+     "text_en": "Forecast overcast and dry at -5 to -1 °C, almost no wind. Second day of frost all day: warn guests about icy patches, recommend warm clothing."
     },
     {
      "level": "info",
-     "text": "Normaler Werktag, Läden offen. Die Museen sind nach dem Montag wieder offen: Kunsthaus 10 bis 18 Uhr, Landesmuseum 10 bis 17 Uhr. Die Weihnachtsbeleuchtung «Lucy» an der Bahnhofstrasse ist seit gestern aus.",
-     "text_en": "Normal working day, shops open. Museums reopen after Monday: Kunsthaus 10:00 to 18:00, Swiss National Museum 10:00 to 17:00. The «Lucy» Christmas lights on Bahnhofstrasse were switched off after yesterday."
+     "text": "Normaler Werktag, Läden offen. Die Museen sind nach dem Montag wieder offen: Kunsthaus 10 bis 18 Uhr, Landesmuseum 10 bis 17 Uhr. Im Landesmuseum gelten ab heute neue Eintrittspreise, bis 18 Jahre gratis. Die Weihnachtsbeleuchtung «Lucy» ist seit gestern aus.",
+     "text_en": "Normal working day, shops open. Museums reopen after Monday: Kunsthaus 10:00 to 18:00, Swiss National Museum 10:00 to 17:00. New admission prices apply at the Swiss National Museum from today, free for under-18s. The «Lucy» Christmas lights were switched off after yesterday."
     },
     {
      "level": "info",
@@ -698,9 +568,9 @@
      "title_en": "Maria Lassnig and Edvard Munch",
      "venue": "Kunsthaus Zürich, Heimplatz 1",
      "cat": "Kultur",
-     "note": "Rund 160 Gemälde und Arbeiten auf Papier, noch bis 21.2. Nach dem Ruhetag am Montag wieder offen.",
-     "note_en": "Around 160 paintings and works on paper, until 21 Feb. Open again after the Monday closure.",
-     "url": "https://kunsthaus.ch/en/besuch-planen/"
+     "note": "«Flow of Paint = Flow of Life», noch bis 21.2. Nach dem Ruhetag am Montag wieder offen.",
+     "note_en": "«Flow of Paint = Flow of Life», until 21 Feb. Open again after the Monday closure.",
+     "url": "https://kunsthaus.ch/en/besuch-planen/ausstellungen/"
     },
     {
      "time": "12:00",
@@ -719,8 +589,8 @@
      "title": "Rodrigo Botter Maio & Jazz Via Brasil Group",
      "venue": "Kulturclub Lebewohlfabrik",
      "cat": "Konzert",
-     "note": "Jazzkonzert mit neuen und alten Kompositionen brasilianischer Instrumentalmusik.",
-     "note_en": "Jazz concert with new and older compositions of Brazilian instrumental music.",
+     "note": "Jazzkonzert mit neuen und klassischen Kompositionen brasilianischer Instrumentalmusik.",
+     "note_en": "Jazz concert with new and classic compositions of Brazilian instrumental music.",
      "url": "https://zuri.net/de/zurich/agenda/05-01-2027"
     },
     {
@@ -743,8 +613,8 @@
      "venue": "Kon-Tiki Bar",
      "cat": "Show & Bühne",
      "pick": true,
-     "note": "Englischsprachiger Stand-up-Abend.",
-     "note_en": "English-language stand-up comedy night.",
+     "note": "Wöchentlicher englischsprachiger Stand-up-Abend.",
+     "note_en": "Weekly English-language stand-up comedy night.",
      "url": "https://zuri.net/de/zurich/agenda/05-01-2027"
     },
     {
@@ -763,29 +633,29 @@
   {
    "date": "2027-01-06",
    "weather": {
-    "summary": "Schneeschauer",
-    "summary_en": "Snow showers",
-    "min": 1,
-    "max": 4,
-    "rain_mm": 12.0,
-    "wind_kmh": 22,
+    "summary": "Nieselregen",
+    "summary_en": "Drizzle",
+    "min": -1,
+    "max": 6,
+    "rain_mm": 8.2,
+    "wind_kmh": 19,
     "source": "https://meteo-ch.ch/de/previsions-15-jours/zurich.html"
    },
    "hints": [
     {
      "level": "warn",
-     "text": "Laut Prognose Schneeschauer bei 1 bis 4 °C, rund 12 mm, Wind um 22 km/h. Auf Schneematsch und nasse, rutschige Wege hinweisen, Schirm und wasserfeste Schuhe empfehlen, Taxis für den Abend früh bestellen.",
-     "text_en": "Snow showers forecast at 1 to 4 °C, about 12 mm, wind around 22 km/h. Warn guests about slush and wet, slippery paths, recommend an umbrella and waterproof shoes, book evening taxis early."
+     "text": "Laut Prognose Nieselregen bei -1 bis 6 °C, rund 8 mm, Wind um 19 km/h. Nach zwei Frosttagen am Morgen auf glatte Wege hinweisen, Schirm und wasserfeste Schuhe empfehlen.",
+     "text_en": "Drizzle forecast at -1 to 6 °C, about 8 mm, wind around 19 km/h. After two frosty days, warn guests about slippery paths in the morning, recommend an umbrella and waterproof shoes."
     },
     {
      "level": "info",
-     "text": "Dreikönigstag ist im Kanton Zürich kein Feiertag: Läden offen, Museen mit regulären Zeiten (Kunsthaus 10 bis 18 Uhr, Landesmuseum 10 bis 17 Uhr). La traviata (19 Uhr) laut Kalender ausverkauft, Restkarten nur an der Abendkasse. Alternativen am Abend: Rock the Opera in der Tonhalle (19 Uhr) und Werther im Pfauen (20 Uhr).",
-     "text_en": "Epiphany is not a public holiday in the canton of Zurich: shops open, museums on regular hours (Kunsthaus 10:00 to 18:00, Landesmuseum 10:00 to 17:00). La traviata (19:00) sold out according to the calendar, returns only at the box office. Evening alternatives: Rock the Opera at the Tonhalle (19:00) and Werther at the Pfauen (20:00)."
+     "text": "Dreikönigstag ist im Kanton Zürich kein Feiertag: Läden offen, Museen mit regulären Zeiten. La traviata (19 Uhr) laut Kalender ausverkauft, Restkarten nur an der Abendkasse. Alternativen am Abend: Rock the Opera in der Tonhalle (19 Uhr) und Werther im Pfauen (20 Uhr).",
+     "text_en": "Epiphany is not a public holiday in the canton of Zurich: shops open, museums on regular hours. La traviata (19:00) sold out according to the calendar, returns only at the box office. Evening alternatives: Rock the Opera at the Tonhalle (19:00) and Werther at the Pfauen (20:00)."
     },
     {
      "level": "info",
-     "text": "Gotthard: Bis 8.1. fallen laut SBB einzelne IC- und EC-Verbindungen aus, einige EC brauchen rund 15 Minuten länger. Vom 11. bis 22.1. fahren die meisten Züge über die Bergstrecke, rund eine Stunde länger. Für Fahrten ins Tessin oder nach Mailand die Verbindung im Online-Fahrplan prüfen.",
-     "text_en": "Gotthard: until 8 Jan some IC and EC trains are cancelled according to SBB, and some EC trains take about 15 minutes longer. From 11 to 22 Jan most trains are diverted over the mountain route, about one hour longer. For trips to Ticino or Milan, check the connection in the online timetable."
+     "text": "Gotthard: Bis 8.1. fallen laut SBB einzelne IC- und EC-Verbindungen aus. Vom 11. bis 22.1. fahren die meisten Züge über die Bergstrecke, rund eine Stunde länger. Für Fahrten ins Tessin oder nach Mailand die Verbindung im Online-Fahrplan prüfen.",
+     "text_en": "Gotthard: until 8 Jan some IC and EC trains are cancelled according to SBB. From 11 to 22 Jan most trains are diverted over the mountain route, about one hour longer. For trips to Ticino or Milan, check the connection in the online timetable."
     }
    ],
    "events": [
@@ -821,7 +691,7 @@
      "venue": "Kunsthaus Zürich, Heimplatz 1",
      "cat": "Kultur",
      "pick": true,
-     "note": "«Flow of Paint = Flow of Life», noch bis 21.2. Ausserdem Ikonen (bis 10.1.) und Wu Tsang im Kuppelsaal (bis 25.4.).",
+     "note": "«Flow of Paint = Flow of Life», noch bis 21.2. Ausserdem Evergreens (bis 10.1.) und Wu Tsang im Kuppelsaal (bis 25.4.).",
      "note_en": "«Flow of Paint = Flow of Life», until 21 Feb. Also Evergreens (until 10 Jan) and Wu Tsang in the domed hall (until 25 Apr).",
      "url": "https://kunsthaus.ch/en/besuch-planen/ausstellungen/"
     },
@@ -842,8 +712,8 @@
      "title": "Ni's Tom Yam Hot Pot",
      "venue": "Lake Side",
      "cat": "Kulinarik",
-     "note": "Thai-Hot-Pot zum Selbergaren am Tisch, laut Agenda CHF 67 pro Person, noch bis Ende Januar.",
-     "note_en": "Thai hot pot cooked at the table, CHF 67 per person according to the listing, until the end of January.",
+     "note": "Thai-Hot-Pot zum Selbergaren am Tisch, laut Agenda CHF 67 pro Person, Mittwoch bis Samstag bis Ende Januar.",
+     "note_en": "Thai hot pot cooked at the table, CHF 67 per person according to the listing, Wednesday to Saturday until the end of January.",
      "url": "https://zuri.net/de/zurich/agenda/06-01-2027"
     },
     {
@@ -859,12 +729,24 @@
     {
      "time": "19:00",
      "title": "Rock the Opera",
-     "venue": "Tonhalle Zürich, Grosser Saal",
+     "venue": "Tonhalle Zürich",
      "cat": "Konzert",
      "pick": true,
-     "note": "Prague Philharmonic Orchestra unter Friedemann Riehle mit Gesang und Rockband: grosse Hits von Pink Floyd, Queen, AC/DC und Deep Purple im Orchesterklang.",
-     "note_en": "Prague Philharmonic Orchestra under Friedemann Riehle with singers and a rock band: big hits by Pink Floyd, Queen, AC/DC and Deep Purple in orchestral sound.",
-     "url": "https://www.guidle.com/de/veranstaltungen/klassisch/zuerich/rock-the-opera_ALLym1e"
+     "note": "Prague Philharmonic Orchestra unter Friedemann Riehle mit Gesang und Rockband: Pink Floyd, Queen, Led Zeppelin, Deep Purple, U2, AC/DC und weitere im Orchesterklang.",
+     "note_en": "Prague Philharmonic Orchestra under Friedemann Riehle with singers and a rock band: Pink Floyd, Queen, Led Zeppelin, Deep Purple, U2, AC/DC and more in orchestral sound.",
+     "url": "https://tonhallezuerich.ch/home-tz/konzerte/kalender/"
+    },
+    {
+     "time": "19:30",
+     "end": "20:45",
+     "title": "Donat & Björn: Schnell. Verbal. Funny.",
+     "venue": "Theater im Zollhaus",
+     "cat": "Show & Bühne",
+     "note": "Improvisationscomedy mit Szenen nach Vorschlägen aus dem Publikum.",
+     "note_en": "Improv comedy with scenes based on audience suggestions.",
+     "check": "Sprache in der Agenda nicht angegeben.",
+     "check_en": "Language not stated in the listing.",
+     "url": "https://zuri.net/de/zurich/agenda/06-01-2027"
     },
     {
      "time": "20:00",
@@ -878,44 +760,174 @@
      "url": "https://www.schauspielhaus.ch/en/spielplan"
     }
    ]
+  },
+  {
+   "date": "2027-01-07",
+   "weather": {
+    "summary": "Schneeschauer",
+    "summary_en": "Snow showers",
+    "min": 2,
+    "max": 8,
+    "rain_mm": 26.8,
+    "wind_kmh": 27,
+    "source": "https://meteo-ch.ch/de/previsions-15-jours/zurich.html"
+   },
+   "hints": [
+    {
+     "level": "warn",
+     "text": "Laut Prognose Schneeschauer bei 2 bis 8 °C, rund 27 mm, Wind um 27 km/h. Viel Niederschlag: Schirm und wasserfeste Schuhe empfehlen, Taxis für den Abend früh bestellen, drinnen planen.",
+     "text_en": "Snow showers forecast at 2 to 8 °C, about 27 mm, wind around 27 km/h. Heavy precipitation: recommend an umbrella and waterproof shoes, book evening taxis early, plan indoors."
+    },
+    {
+     "level": "info",
+     "text": "Donnerstag: Kunsthaus bis 20 Uhr, Museum Rietberg und Museum für Gestaltung bis 20 Uhr. «Evergreens» im Kunsthaus nur noch bis 10.1. Abends Die lustige Witwe im Opernhaus (19 Uhr, laut Kalender Karten) und Das grosse Heft mit englischen Übertiteln im Pfauen (20 Uhr).",
+     "text_en": "Thursday: Kunsthaus until 20:00, Museum Rietberg and Museum für Gestaltung until 20:00. «Evergreens» at the Kunsthaus only until 10 Jan. In the evening The Merry Widow at the Opera House (19:00, tickets according to the calendar) and Das grosse Heft with English surtitles at the Pfauen (20:00)."
+    },
+    {
+     "level": "info",
+     "text": "Gotthard: Bis und mit 8.1. fallen laut SBB einzelne IC- und EC-Verbindungen aus, einige EC brauchen rund 15 Minuten länger. Für Fahrten ins Tessin oder nach Mailand die Verbindung im Online-Fahrplan prüfen.",
+     "text_en": "Gotthard: up to and including 8 Jan some IC and EC trains are cancelled according to SBB, and some EC trains take about 15 minutes longer. For trips to Ticino or Milan, check the connection in the online timetable."
+    }
+   ],
+   "events": [
+    {
+     "time": "10:00",
+     "end": "17:00",
+     "title": "Wir und der Krieg",
+     "title_en": "Wir und der Krieg (We and the War)",
+     "venue": "Landesmuseum Zürich",
+     "venue_en": "Swiss National Museum",
+     "cat": "Kultur",
+     "note": "Ausstellung zur Rolle des Krieges in der Schweizer Geschichte, noch bis 17.1. Führung um 14 Uhr, Führung durch «Grafik» um 18 Uhr.",
+     "note_en": "Exhibition on the role of war in Swiss history, until 17 Jan. Guided tour at 14:00, guided tour of «Grafik» at 18:00.",
+     "url": "https://zuri.net/en/zurich/agenda/07-01-2027"
+    },
+    {
+     "time": "10:00",
+     "end": "20:00",
+     "title": "Maria Lassnig und Edvard Munch",
+     "title_en": "Maria Lassnig and Edvard Munch",
+     "venue": "Kunsthaus Zürich, Heimplatz 1",
+     "cat": "Kultur",
+     "note": "«Flow of Paint = Flow of Life», noch bis 21.2. Donnerstags bis 20 Uhr offen.",
+     "note_en": "«Flow of Paint = Flow of Life», until 21 Feb. Open until 20:00 on Thursdays.",
+     "url": "https://kunsthaus.ch/en/besuch-planen/ausstellungen/"
+    },
+    {
+     "time": "12:00",
+     "end": "21:30",
+     "title": "Gondola Island: Käsefondue in Skigondeln",
+     "title_en": "Gondola Island: cheese fondue in ski gondolas",
+     "venue": "Lake Side",
+     "cat": "Kulinarik",
+     "note": "Käsefondue in echten Skigondeln auf der Seeterrasse, Winter-Pop-up bis 14.2.",
+     "note_en": "Cheese fondue in real ski gondolas on the lake terrace, winter pop-up until 14 Feb.",
+     "url": "https://zuri.net/en/zurich/agenda/07-01-2027"
+    },
+    {
+     "time": "12:15",
+     "title": "Kammermusik-Lunchkonzert",
+     "title_en": "Chamber music lunch concert",
+     "venue": "Tonhalle Zürich",
+     "cat": "Klassik & Oper",
+     "note": "Bläser des Tonhalle-Orchesters (Flöte, Oboe, Klarinette, Fagott): Lauber, Honegger, Odermatt und Strawinsky.",
+     "note_en": "Wind players of the Tonhalle Orchestra (flute, oboe, clarinet, bassoon): Lauber, Honegger, Odermatt and Stravinsky.",
+     "url": "https://www.tonhalle-orchester.ch/en/concerts/kalender/"
+    },
+    {
+     "time": "18:30",
+     "end": "19:30",
+     "title": "Neues Sehen, neue Welt",
+     "title_en": "Neues Sehen, neue Welt (New Vision, New World)",
+     "venue": "Museum für Gestaltung, Ausstellungsstrasse 60",
+     "cat": "Kultur",
+     "note": "Gespräch zu Werken der Ausstellung «Avantgarde» im historischen Kontext und ihrer Bedeutung heute.",
+     "note_en": "Talk on works from the «Avantgarde» exhibition in their historical context and their relevance today.",
+     "url": "https://zuri.net/en/zurich/agenda/07-01-2027"
+    },
+    {
+     "time": "19:00",
+     "title": "Die lustige Witwe (Franz Lehár)",
+     "title_en": "The Merry Widow (Franz Lehár)",
+     "venue": "Opernhaus Zürich, Hauptbühne",
+     "venue_en": "Zurich Opera House, main stage",
+     "cat": "Klassik & Oper",
+     "pick": true,
+     "note": "Inszenierung von Barrie Kosky, auf Deutsch mit deutschen und englischen Übertiteln. Laut Kalender Karten.",
+     "note_en": "Directed by Barrie Kosky, in German with German and English surtitles. Tickets according to the calendar.",
+     "url": "https://www.opernhaus.ch/en/spielplan/calendar/"
+    },
+    {
+     "time": "19:30",
+     "end": "22:00",
+     "title": "Comedy Brew: English Stand-Up",
+     "venue": "ROBIN'S bar & coffee",
+     "cat": "Show & Bühne",
+     "pick": true,
+     "note": "Wöchentlicher englischsprachiger Stand-up-Abend mit rund zehn Comedians.",
+     "note_en": "Weekly English-language stand-up night with around ten comedians.",
+     "url": "https://zuri.net/en/zurich/agenda/07-01-2027"
+    },
+    {
+     "time": "20:00",
+     "title": "Das grosse Heft mit englischen und französischen Übertiteln",
+     "title_en": "Das grosse Heft (The Notebook) with English and French surtitles",
+     "venue": "Schauspielhaus Zürich, Pfauen",
+     "cat": "Show & Bühne",
+     "pick": true,
+     "note": "Laut Spielplan Karten erhältlich.",
+     "note_en": "Tickets available according to the schedule.",
+     "url": "https://www.schauspielhaus.ch/en/spielplan"
+    },
+    {
+     "time": "20:00",
+     "end": "22:00",
+     "title": "Bach'n Groove",
+     "venue": "Kulturclub Lebewohlfabrik",
+     "cat": "Konzert",
+     "note": "Jazzkonzert, das klassische Melodien mit Bebop, Swing und Funk verbindet.",
+     "note_en": "Jazz concert blending classical melodies with bebop, swing and funk.",
+     "url": "https://zuri.net/en/zurich/agenda/07-01-2027"
+    }
+   ]
   }
  ],
  "running": [
   {
    "title": "Weihnachten & Krippen",
-   "venue": "Landesmuseum Zürich",
-   "dates": "13.11.2026 bis 3.1.2027, Dienstag bis Sonntag 10 bis 17 Uhr",
-   "cat": "Kultur",
-   "note": "Traditionelle Krippenausstellung, dieses Jahr mit Fokus auf das Christkind. Auch am Montag, 21.12. und 28.12. offen, am 24.12. bis 14 Uhr.",
-   "url": "https://www.landesmuseum.ch/en",
    "title_en": "Christmas & Nativity Scenes (Weihnachten & Krippen)",
+   "venue": "Landesmuseum Zürich",
    "venue_en": "Swiss National Museum (Landesmuseum)",
-   "note_en": "Traditional nativity scene exhibition, this year focusing on the Christ Child. Also open on Mondays 21 and 28 Dec, until 14:00 on 24 Dec.",
-   "dates_en": "13 Nov 2026 to 3 Jan 2027, Tuesday to Sunday 10:00 to 17:00"
+   "dates": "13.11.2026 bis 3.1.2027, Dienstag bis Sonntag 10 bis 17 Uhr",
+   "dates_en": "13 Nov 2026 to 3 Jan 2027, Tuesday to Sunday 10:00 to 17:00",
+   "cat": "Kultur",
+   "note": "Traditionelle Krippenausstellung, dieses Jahr mit Fokus auf das Christkind. Letzter Tag am 3.1.",
+   "note_en": "Traditional nativity scene exhibition, this year focusing on the Christ Child. Last day on 3 Jan.",
+   "url": "https://www.landesmuseum.ch/en"
   },
   {
    "title": "Wir und der Krieg",
-   "venue": "Landesmuseum Zürich",
-   "dates": "17.4.2026 bis 17.1.2027, Dienstag bis Sonntag 10 bis 17 Uhr",
-   "cat": "Kultur",
-   "note": "Ausstellung zur Rolle des Krieges in der Schweizer Geschichte.",
-   "url": "https://www.musa.guide/de/discover/zurich/exhibitions/january-2027",
    "title_en": "Wir und der Krieg (We and the War)",
+   "venue": "Landesmuseum Zürich",
    "venue_en": "Swiss National Museum (Landesmuseum)",
-   "note_en": "Exhibition on the role of war in Swiss history.",
-   "dates_en": "17 Apr 2026 to 17 Jan 2027, Tuesday to Sunday 10:00 to 17:00"
+   "dates": "17.4.2026 bis 17.1.2027, Dienstag bis Sonntag 10 bis 17 Uhr",
+   "dates_en": "17 Apr 2026 to 17 Jan 2027, Tuesday to Sunday 10:00 to 17:00",
+   "cat": "Kultur",
+   "note": "Ausstellung zur Rolle des Krieges in der Schweizer Geschichte. Englische Führung am 2.1. um 13:30.",
+   "note_en": "Exhibition on the role of war in Swiss history. English guided tour on 2 Jan at 13:30.",
+   "url": "https://zuri.net/en/zurich/agenda/02-01-2027"
   },
   {
    "title": "Mit fliegendem Teppich durch die Geschichte",
+   "title_en": "By Flying Carpet through History",
    "venue": "Landesmuseum Zürich",
+   "venue_en": "Swiss National Museum (Landesmuseum)",
    "dates": "laufend, Dienstag bis Sonntag 10 bis 17 Uhr",
+   "dates_en": "Ongoing, Tuesday to Sunday 10:00 to 17:00",
    "cat": "Familie",
    "note": "Neue Familienausstellung über eine Zeitreise in die Vergangenheit.",
-   "url": "https://zuri.net/de/zurich/agenda/01-12-2026",
-   "title_en": "By Flying Carpet through History",
-   "venue_en": "Swiss National Museum (Landesmuseum)",
    "note_en": "New family exhibition: a journey back in time.",
-   "dates_en": "Ongoing, Tuesday to Sunday 10:00 to 17:00"
+   "url": "https://zuri.net/de/zurich/agenda/01-12-2026"
   },
   {
    "title": "Die Sammlung",
@@ -942,87 +954,6 @@
    "url": "https://zuri.net/de/zurich/agenda/11-12-2026"
   },
   {
-   "title": "Maria Lassnig und Edvard Munch",
-   "venue": "Kunsthaus Zürich",
-   "dates": "bis 21.2.2027",
-   "cat": "Kultur",
-   "note": "Rund 160 Gemälde und Arbeiten auf Papier.",
-   "url": "https://kunsthaus.ch/en/besuch-planen/ausstellungen/",
-   "title_en": "Maria Lassnig and Edvard Munch",
-   "note_en": "Around 160 paintings and works on paper.",
-   "dates_en": "until 21 Feb 2027"
-  },
-  {
-   "title": "Ikonen (Evergreens)",
-   "venue": "Kunsthaus Zürich",
-   "dates": "bis 10.1.2027",
-   "cat": "Kultur",
-   "url": "https://kunsthaus.ch/en/besuch-planen/ausstellungen/",
-   "title_en": "Icons (Evergreens)",
-   "dates_en": "until 10 Jan 2027"
-  },
-  {
-   "title": "Ralph Lemon und Kevin Beasley",
-   "venue": "Kunsthaus Zürich",
-   "dates": "bis 3.1.2027",
-   "cat": "Kultur",
-   "url": "https://kunsthaus.ch/en/besuch-planen/",
-   "title_en": "Ralph Lemon and Kevin Beasley",
-   "dates_en": "until 3 Jan 2027"
-  },
-  {
-   "title": "Wu Tsang «La montaña invertida»",
-   "venue": "Kunsthaus Zürich",
-   "dates": "bis 25.4.2027",
-   "cat": "Kultur",
-   "note": "Klanginstallation im Kuppelsaal mit Werken aus der Sammlung, zusammen mit Enrique Fuenteblanca.",
-   "url": "https://kunsthaus.ch/en/besuch-planen/ausstellungen/",
-   "note_en": "Sound installation in the domed hall with works from the collection, together with Enrique Fuenteblanca.",
-   "dates_en": "until 25 Apr 2027"
-  },
-  {
-   "title": "Gondola Island",
-   "venue": "Lake Side",
-   "dates": "31.10.2026 bis 14.2.2027, täglich 12:00 bis 21:30",
-   "cat": "Kulinarik",
-   "note": "Käsefondue in echten Skigondeln am See, Gondeln ab 4 Personen buchbar.",
-   "url": "https://zuri.net/de/zurich/agenda/25-12-2026",
-   "note_en": "Cheese fondue in real ski gondolas by the lake, gondolas bookable for 4 or more.",
-   "dates_en": "31 Oct 2026 to 14 Feb 2027, daily 12:00 to 21:30"
-  },
-  {
-   "title": "Ni's Tom Yam Hot Pot",
-   "venue": "Lake Side",
-   "dates": "bis Ende Januar 2027, Mittwoch bis Samstag 18 bis 22 Uhr",
-   "cat": "Kulinarik",
-   "note": "Thai-Hot-Pot zum Teilen, laut Agenda CHF 67 pro Person. Laut Agenda nur Mittwoch bis Samstag.",
-   "url": "https://zuri.net/de/zurich/agenda/29-12-2026",
-   "note_en": "Thai hot pot to share, CHF 67 per person according to the listings. Wednesday to Saturday only according to the listings.",
-   "dates_en": "until end of January 2027, Wednesday to Saturday 18:00 to 22:00"
-  },
-  {
-   "title": "Swiss Lakes AR: Schwebende Skulptur über dem Zürichsee",
-   "venue": "Schiffstation Bürkliplatz",
-   "dates": "täglich 6 bis 22 Uhr",
-   "cat": "Kultur",
-   "note": "Per Smartphone vor Ort sichtbar, ohne App.",
-   "url": "https://zuri.net/de/zurich/agenda/01-12-2026",
-   "title_en": "Swiss Lakes AR: floating sculpture above Lake Zurich",
-   "venue_en": "Bürkliplatz boat landing",
-   "note_en": "Visible on site via smartphone, no app needed.",
-   "dates_en": "Daily 6:00 to 22:00"
-  },
-  {
-   "title": "Alice im Wunderland (Kinderoper)",
-   "venue": "Opernhaus Zürich",
-   "dates": "nächste öffentliche Vorstellungen am 2.1.2027 (14 Uhr) und 8.1.2027 (18 Uhr), laut Kalender Karten, Spielzeit bis 17.1.2027",
-   "cat": "Familie",
-   "url": "https://www.opernhaus.ch/en/spielplan/calendar/",
-   "title_en": "Alice in Wonderland (children's opera)",
-   "venue_en": "Zurich Opera House",
-   "dates_en": "next public performances on 2 Jan 2027 (14:00) and 8 Jan 2027 (18:00), tickets according to the calendar, running until 17 Jan 2027"
-  },
-  {
    "title": "Grafik: Visuelle Gestaltung im Alltag",
    "title_en": "Graphic design in everyday life (Grafik)",
    "venue": "Landesmuseum Zürich",
@@ -1033,6 +964,59 @@
    "note": "Visuelle Kommunikation aus der Grafiksammlung: Broschüren, Plakate, Typografie.",
    "note_en": "Visual communication from the graphics collection: brochures, posters, typography.",
    "url": "https://www.landesmuseum.ch/en"
+  },
+  {
+   "title": "Maria Lassnig und Edvard Munch",
+   "title_en": "Maria Lassnig and Edvard Munch",
+   "venue": "Kunsthaus Zürich",
+   "dates": "bis 21.2.2027",
+   "dates_en": "until 21 Feb 2027",
+   "cat": "Kultur",
+   "note": "«Flow of Paint = Flow of Life», rund 160 Gemälde und Arbeiten auf Papier.",
+   "note_en": "«Flow of Paint = Flow of Life», around 160 paintings and works on paper.",
+   "url": "https://kunsthaus.ch/en/besuch-planen/ausstellungen/"
+  },
+  {
+   "title": "Ikonen (Evergreens)",
+   "title_en": "Icons (Evergreens)",
+   "venue": "Kunsthaus Zürich",
+   "dates": "bis 10.1.2027",
+   "dates_en": "until 10 Jan 2027",
+   "cat": "Kultur",
+   "note": "Ausgewählte Werke aus der Sammlung.",
+   "note_en": "Selected works from the collection.",
+   "url": "https://kunsthaus.ch/en/besuch-planen/ausstellungen/"
+  },
+  {
+   "title": "Ralph Lemon und Kevin Beasley",
+   "title_en": "Ralph Lemon and Kevin Beasley",
+   "venue": "Kunsthaus Zürich",
+   "dates": "bis 3.1.2027",
+   "dates_en": "until 3 Jan 2027",
+   "cat": "Kultur",
+   "note": "«Residuum (Tell it anyway)».",
+   "url": "https://kunsthaus.ch/en/besuch-planen/ausstellungen/"
+  },
+  {
+   "title": "Wu Tsang «La montaña invertida»",
+   "venue": "Kunsthaus Zürich",
+   "dates": "bis 25.4.2027",
+   "dates_en": "until 25 Apr 2027",
+   "cat": "Kultur",
+   "note": "Klanginstallation im Kuppelsaal mit Werken aus der Sammlung, zusammen mit Enrique Fuenteblanca.",
+   "note_en": "Sound installation in the domed hall with works from the collection, together with Enrique Fuenteblanca.",
+   "url": "https://kunsthaus.ch/en/besuch-planen/ausstellungen/"
+  },
+  {
+   "title": "Refik Anadol: immersive Installation",
+   "title_en": "Refik Anadol: immersive installation",
+   "venue": "Kunsthaus Zürich",
+   "dates": "bis mindestens Ende Januar 2027",
+   "dates_en": "until at least the end of January 2027",
+   "cat": "Kultur",
+   "note": "Immersive Installation, die den ganzen Körper von allen Seiten einbezieht, mit dem Sammlungsticket.",
+   "note_en": "Immersive installation that surrounds the whole body from all sides, with the collection ticket.",
+   "url": "https://www.localcities.ch/de/veranstaltungen/zuerich/609/4496139"
   },
   {
    "title": "Zeit in der narrativen Kunst Japans: Malereien der Sammlung Tokuda",
@@ -1063,23 +1047,53 @@
    "dates": "laufend, Dienstag bis Sonntag 10 bis 17 Uhr, Donnerstag bis 20 Uhr",
    "dates_en": "Ongoing, Tuesday to Sunday 10:00 to 17:00, Thursday until 20:00",
    "cat": "Kultur",
-   "note": "Offenes Atelier zur Ausstellung am 27.12. von 14 bis 16:30 Uhr.",
-   "note_en": "Open studio on the exhibition on 27 Dec, 14:00 to 16:30.",
-   "url": "https://zuri.net/de/zurich/agenda/27-12-2026"
+   "note": "Offenes Atelier zur Ausstellung sonntags, am 3.1. von 14 bis 16:30 Uhr. Gespräch «Neues Sehen, neue Welt» am 7.1. um 18:30.",
+   "note_en": "Open studio on the exhibition on Sundays, on 3 Jan from 14:00 to 16:30. Talk «Neues Sehen, neue Welt» on 7 Jan at 18:30.",
+   "url": "https://zuri.net/de/zurich/agenda/03-01-2027"
+  },
+  {
+   "title": "Alice im Wunderland (Kinderoper)",
+   "title_en": "Alice in Wonderland (children's opera)",
+   "venue": "Opernhaus Zürich",
+   "venue_en": "Zurich Opera House",
+   "dates": "öffentliche Vorstellungen am 2.1.2027 (14 Uhr) und 8.1.2027 (18 Uhr), laut Kalender Karten, Spielzeit bis 17.1.2027",
+   "dates_en": "public performances on 2 Jan 2027 (14:00) and 8 Jan 2027 (18:00), tickets according to the calendar, running until 17 Jan 2027",
+   "cat": "Familie",
+   "url": "https://www.opernhaus.ch/en/spielplan/calendar/"
+  },
+  {
+   "title": "Gondola Island",
+   "venue": "Lake Side",
+   "dates": "31.10.2026 bis 14.2.2027, täglich 12:00 bis 21:30",
+   "dates_en": "31 Oct 2026 to 14 Feb 2027, daily 12:00 to 21:30",
+   "cat": "Kulinarik",
+   "note": "Käsefondue in echten Skigondeln am See, Gondeln ab 4 Personen buchbar.",
+   "note_en": "Cheese fondue in real ski gondolas by the lake, gondolas bookable for 4 or more.",
+   "url": "https://zuri.net/de/zurich/agenda/25-12-2026"
+  },
+  {
+   "title": "Ni's Tom Yam Hot Pot",
+   "venue": "Lake Side",
+   "dates": "bis Ende Januar 2027, Mittwoch bis Samstag 18 bis 22 Uhr",
+   "dates_en": "until end of January 2027, Wednesday to Saturday 18:00 to 22:00",
+   "cat": "Kulinarik",
+   "note": "Thai-Hot-Pot zum Teilen, laut Agenda CHF 67 pro Person. Laut Agenda nur Mittwoch bis Samstag.",
+   "note_en": "Thai hot pot to share, CHF 67 per person according to the listings. Wednesday to Saturday only according to the listings.",
+   "url": "https://zuri.net/de/zurich/agenda/06-01-2027"
   },
   {
    "title": "Huîtres & Bulles im Philosophe",
    "title_en": "Huîtres & Bulles at Philosophe",
    "venue": "Mère Catherine, Altstadt",
    "venue_en": "Mère Catherine, Old Town",
-   "dates": "laut Agenda am 27. und 31.12.2026 sowie am 1., 2. und 3.1.2027, jeweils 15 bis 22 Uhr",
-   "dates_en": "according to the listings on 27 and 31 Dec 2026 and on 1, 2 and 3 Jan 2027, 15:00 to 22:00 each day",
+   "dates": "laut Agenda am 1., 2., 3. und 7.1.2027, jeweils 15 bis 22 Uhr",
+   "dates_en": "according to the listings on 1, 2, 3 and 7 Jan 2027, 15:00 to 22:00 each day",
    "cat": "Kulinarik",
-   "note": "Austern und Weine, dazu ein Austern-Spezialangebot mit Champagner.",
-   "note_en": "Oysters and wines, plus an oyster special with champagne.",
+   "note": "Austern und Champagner, dazu ein Spezialangebot von Perrier-Jouët.",
+   "note_en": "Oysters and champagne, plus a Perrier-Jouët special offer.",
    "check": "Laufzeit und Ruhetage in der Agenda nicht angegeben.",
    "check_en": "Run and closing days not given in the listings.",
-   "url": "https://zuri.net/de/zurich/agenda/03-01-2027"
+   "url": "https://zuri.net/en/zurich/agenda/07-01-2027"
   },
   {
    "title": "Winterzauber Uetliberg",
@@ -1105,32 +1119,33 @@
    "url": "https://www.zuerich.com/de/taxonomy/term/937"
   },
   {
-   "title": "Refik Anadol: immersive Installation",
-   "title_en": "Refik Anadol: immersive installation",
-   "venue": "Kunsthaus Zürich",
-   "dates": "bis mindestens Ende Januar 2027",
-   "dates_en": "until at least the end of January 2027",
+   "title": "Swiss Lakes AR: Schwebende Skulptur über dem Zürichsee",
+   "title_en": "Swiss Lakes AR: floating sculpture above Lake Zurich",
+   "venue": "Schiffstation Bürkliplatz",
+   "venue_en": "Bürkliplatz boat landing",
+   "dates": "täglich 6 bis 22 Uhr",
+   "dates_en": "Daily 6:00 to 22:00",
    "cat": "Kultur",
-   "note": "Immersive Installation, die den ganzen Körper von allen Seiten einbezieht, mit dem Sammlungsticket.",
-   "note_en": "Immersive installation that surrounds the whole body from all sides, with the collection ticket.",
-   "url": "https://www.localcities.ch/de/veranstaltungen/zuerich/609/4496139"
+   "note": "Per Smartphone vor Ort sichtbar, ohne App.",
+   "note_en": "Visible on site via smartphone, no app needed.",
+   "url": "https://zuri.net/de/zurich/agenda/04-01-2027"
   }
  ],
  "preview": [
-  {
-   "date": "2027-01-07",
-   "title": "Die lustige Witwe von Franz Lehár (19:00, laut Kalender Karten)",
-   "title_en": "The Merry Widow by Franz Lehár (19:00, tickets according to the calendar)",
-   "venue": "Opernhaus Zürich",
-   "venue_en": "Zurich Opera House",
-   "url": "https://www.opernhaus.ch/en/spielplan/calendar/"
-  },
   {
    "date": "2027-01-08",
    "title": "ZSC Lions gegen HC Lugano (19:45)",
    "title_en": "ZSC Lions vs HC Lugano (19:45)",
    "venue": "Swiss Life Arena, Altstetten",
    "url": "https://www.nau.ch/sport/zsc-lions/matches"
+  },
+  {
+   "date": "2027-01-09",
+   "title": "La traviata (19:30, laut Kalender Karten, Live-Übertragung in ausgewählte Zürcher Kinos)",
+   "title_en": "La traviata (19:30, tickets according to the calendar, live broadcast to selected Zurich cinemas)",
+   "venue": "Opernhaus Zürich",
+   "venue_en": "Zurich Opera House",
+   "url": "https://www.opernhaus.ch/en/spielplan/calendar/"
   },
   {
    "date": "2027-01-09",
@@ -1141,24 +1156,31 @@
   },
   {
    "date": "2027-01-13",
-   "title": "Hilary Hahn und Gianandrea Noseda mit dem Tonhalle-Orchester (19:30, auch 14.1.)",
-   "title_en": "Hilary Hahn and Gianandrea Noseda with the Tonhalle Orchestra (19:30, also 14 Jan)",
+   "title": "Hilary Hahn und Gianandrea Noseda mit dem Tonhalle-Orchester: Ammann und Prokofjew (19:30, auch 14.1.)",
+   "title_en": "Hilary Hahn and Gianandrea Noseda with the Tonhalle Orchestra: Ammann and Prokofiev (19:30, also 14 Jan)",
+   "venue": "Tonhalle Zürich",
+   "url": "https://www.tonhalle-orchester.ch/en/concerts/kalender/"
+  },
+  {
+   "date": "2027-01-15",
+   "title": "Klavierabend Khatia Buniatishvili: Beethoven, Schumann, Brahms, Chopin, Debussy und Ravel (19:30)",
+   "title_en": "Piano recital Khatia Buniatishvili: Beethoven, Schumann, Brahms, Chopin, Debussy and Ravel (19:30)",
    "venue": "Tonhalle Zürich",
    "url": "https://www.tonhalle-orchester.ch/en/concerts/kalender/"
   },
   {
    "date": "2027-01-16",
-   "title": "Daniil Trifonov und Paavo Järvi: Prokofjew, Klavierkonzert Nr. 2 und Sinfonie Nr. 7 (19:30)",
-   "title_en": "Daniil Trifonov and Paavo Järvi: Prokofiev, Piano Concerto No. 2 and Symphony No. 7 (19:30)",
+   "title": "Daniil Trifonov und Paavo Järvi mit dem Orchester der Oper Zürich: Prokofjew (19:30, Verkauf über das Opernhaus)",
+   "title_en": "Daniil Trifonov and Paavo Järvi with the Orchestra of the Zurich Opera: Prokofiev (19:30, tickets via the Opera House)",
    "venue": "Tonhalle Zürich",
-   "url": "https://www.myswitzerland.com/en/experiences/events/trifonov-jaervi/"
+   "url": "https://www.tonhalle-orchester.ch/en/concerts/kalender/"
   },
   {
-   "date": "2027-01-18",
-   "title": "Il Gattopardo mit englischen und italienischen Übertiteln (19:00, Einführung 18:15, Migros-Theatermontag)",
-   "title_en": "Il Gattopardo with English and Italian surtitles (19:00, introduction 18:15, Migros Theatre Monday)",
-   "venue": "Schauspielhaus Zürich, Schiffbau Halle",
-   "url": "https://www.schauspielhaus.ch/en/spielplan"
+   "date": "2027-01-17",
+   "title": "FC Zürich gegen Lausanne-Sport (14:00), erstes Heimspiel nach der Winterpause",
+   "title_en": "FC Zürich vs Lausanne-Sport (14:00), first home game after the winter break",
+   "venue": "Stadion Letzigrund",
+   "url": "https://www.nau.ch/sport/fcz/matches"
   },
   {
    "date": "2027-01-19",
@@ -1166,220 +1188,34 @@
    "title_en": "Die Fantastischen Vier: «Der letzte Bus», final tour (20:00)",
    "venue": "Hallenstadion, Oerlikon",
    "url": "https://www.mvp.de/oesterreich/veranstaltungen/die-fantastischen-vier-der-letze-bus-final-tour-zuerich-19-01/"
-  },
-  {
-   "date": "2027-01-21",
-   "title": "ABBA Gold: The Concert Show (19:30)",
-   "venue": "Volkshaus Zürich, Stauffacherstrasse 60",
-   "url": "https://www.myswitzerland.com/en-se/experiences/events/abba-gold-the-concert-show-3/"
   }
  ],
  "advent": {
   "markets": [
    {
     "title": "Weihnachtsbeleuchtung «Lucy»",
+    "title_en": "Christmas lights «Lucy»",
     "venue": "Bahnhofstrasse",
     "dates": "19.11.2026 bis 4.1.2027",
+    "dates_en": "19 Nov 2026 to 4 Jan 2027",
     "end": "2027-01-04",
-    "note": "Seit 19.11. eingeschaltet.",
-    "url": "https://www.nume.ch/?p=12491",
-    "title_en": "Christmas lights «Lucy»",
-    "note_en": "Switched on since 19 Nov.",
-    "dates_en": "19 Nov 2026 to 4 Jan 2027"
+    "note": "Letzter Abend am 4.1.",
+    "note_en": "Last evening on 4 Jan.",
+    "url": "https://www.nume.ch/?p=12491"
    }
   ],
   "dates": [
    {
-    "date": "2026-11-21",
-    "until": "2026-12-31",
-    "title": "Circus Conelli, der Weihnachtszirkus",
-    "venue": "Bauschänzli, Stadthausquai 2",
-    "cat": "Show & Bühne",
-    "note": "Akrobatik, Comedy und Live-Musik, ohne Tiere. Am 31.12. um 14 Uhr (laut Spielplan Karten) und Silvester-Gala um 19 Uhr (ausverkauft). Letzter Spieltag am 31.12.",
-    "url": "https://circus-conelli.ch/circus-vorstellung/",
-    "title_en": "Circus Conelli, the Christmas circus",
-    "note_en": "Acrobatics, comedy and live music, no animals. On 31 Dec at 14:00 (tickets according to the schedule) and New Year's Eve gala at 19:00 (sold out). Final day on 31 Dec."
-   },
-   {
     "date": "2026-12-30",
     "until": "2027-01-03",
+    "time": "18:30",
     "title": "Cinderella: Das Musical",
     "title_en": "Cinderella: the musical",
     "venue": "Theater 11, Thurgauerstrasse 7",
     "cat": "Familie",
-    "note": "Familienmusical auf Deutsch, empfohlen ab 6 Jahren. Am 30.12. um 18:30, 31.12. um 16 Uhr, 1.1. um 14:30, 2.1. um 14:30 und 19:30, 3.1. um 11 und 15 Uhr.",
-    "note_en": "Family musical in German, recommended from age 6. 30 Dec at 18:30, 31 Dec at 16:00, 1 Jan at 14:30, 2 Jan at 14:30 and 19:30, 3 Jan at 11:00 and 15:00.",
-    "url": "https://www.guidle.com/de/museen/kinder/veranstaltungen/zuerich/cinderella-das-musical_AJRYc6B",
-    "time": "18:30"
-   },
-   {
-    "date": "2026-12-31",
-    "time": "11:30",
-    "title": "Silvesterzauber am See",
-    "venue": "Seebecken, Bellevue bis General-Guisan-Quai",
-    "cat": "Kultur",
-    "pick": true,
-    "note": "Food und Bars 11:30 bis 3 Uhr, Magic Kids Zone im Kongresshaus 14 bis 17:30, Musik auf den Festplätzen ab 20 Uhr. Glockengeläut 23:40 bis 23:58, Lichterlöschen um 00:19, Feuerwerk mit Musik 00:20 bis 00:35, erstmals vom Bellevue bis zum General-Guisan-Quai. Musik draussen bis 02:30, Magic Party im Kongresshaus bis 5 Uhr. Eintritt frei, privates Feuerwerk auf dem Festgelände verboten.",
-    "url": "https://www.silvesterzauber.ch/",
-    "title_en": "New Year's Eve by the lake (Silvesterzauber)",
-    "note_en": "Food and bars 11:30 to 03:00, Magic Kids Zone at the Kongresshaus 14:00 to 17:30, music on the festival squares from 20:00. Church bells 23:40 to 23:58, lights out at 00:19, fireworks with music 00:20 to 00:35, for the first time from Bellevue to General-Guisan-Quai. Outdoor music until 02:30, Magic Party at the Kongresshaus until 05:00. Free entry, private fireworks banned on the festival grounds.",
-    "venue_en": "Lake basin, Bellevue to General-Guisan-Quai"
-   },
-   {
-    "date": "2026-12-31",
-    "time": "17:00",
-    "title": "Silvesterauftakt: Tribute to John Lennon",
-    "title_en": "New Year's Eve opener: Tribute to John Lennon",
-    "venue": "Theater Rigiblick, Germaniastrasse 99",
-    "cat": "Show & Bühne",
-    "note": "Empfangs-Glühwein ab 16 Uhr, um 17 Uhr die Vorstellung, danach ein Glas Prosecco. Nur Vorverkauf, keine Reservationen. Danach Silvester-Dinner im benachbarten Restaurant Rigiblick möglich.",
-    "note_en": "Welcome mulled wine from 16:00, the show at 17:00, then a glass of prosecco. Advance sale only, no reservations. New Year's Eve dinner at the neighbouring Restaurant Rigiblick is possible afterwards.",
-    "url": "https://www.guidle.com/de/fRSEHr"
-   },
-   {
-    "date": "2026-12-31",
-    "time": "18:00",
-    "title": "Die lustige Witwe (Lehár)",
-    "venue": "Opernhaus Zürich, Hauptbühne",
-    "cat": "Klassik & Oper",
-    "note": "Auf Deutsch mit deutschen und englischen Übertiteln. Laut Kalender (Stand 31.12. vormittags) ausverkauft. Am 3.1. (20 Uhr) und 7.1. (19 Uhr) laut Kalender Karten. Besetzung laut Bachtrack u. a. Diana Damrau (Hanna Glawari) und Pavol Breslik (Danilo), Leitung Giedrė Šlekytė.",
-    "url": "https://www.opernhaus.ch/en/spielplan/calendar/",
-    "title_en": "The Merry Widow (Lehár)",
-    "venue_en": "Zurich Opera House, main stage",
-    "note_en": "In German with German and English surtitles. Sold out according to the calendar (as of the morning of 31 Dec). Tickets for 3 Jan (20:00) and 7 Jan (19:00) according to the calendar. Cast according to Bachtrack includes Diana Damrau (Hanna Glawari) and Pavol Breslik (Danilo), conducted by Giedrė Šlekytė."
-   },
-   {
-    "date": "2026-12-31",
-    "time": "18:00",
-    "title": "Night of the Opera im Sonnenberg",
-    "title_en": "Night of the Opera at the Sonnenberg",
-    "venue": "Restaurant Sonnenberg, Hitzigweg 15",
-    "cat": "Kulinarik",
-    "note": "Siebengang-Galadinner mit Opernmusik und Champagner auf der Terrasse mit Blick auf das Feuerwerk.",
-    "note_en": "Seven-course gala dinner with opera music and champagne on the terrace overlooking the fireworks.",
-    "check": "Freie Plätze direkt beim Restaurant erfragen.",
-    "check_en": "Ask the restaurant directly about availability.",
-    "url": "https://zuri.net/de/zurich/agenda/31-12-2026"
-   },
-   {
-    "date": "2026-12-31",
-    "time": "18:00",
-    "title": "Mask On! Silvester-Maskenball",
-    "title_en": "Mask On! New Year's Eve masked ball",
-    "venue": "Schiffbauplatz",
-    "cat": "Show & Bühne",
-    "note": "Maskenball mit Galadinner, Burlesque-Show und DJ, laut Agenda 18 bis 2 Uhr.",
-    "note_en": "Masked ball with gala dinner, burlesque show and DJ, 18:00 to 02:00 according to the listings.",
-    "url": "https://zuri.net/de/zurich/agenda/31-12-2026"
-   },
-   {
-    "date": "2026-12-31",
-    "time": "18:00",
-    "title": "Silvester im Metropol: Sechs-Gang-Menü",
-    "title_en": "New Year's Eve at Metropol: six-course menu",
-    "venue": "Metropol",
-    "cat": "Kulinarik",
-    "note": "Japanisch inspiriertes Sechs-Gang-Menü mit Trüffel, Yuzu und Wasabi.",
-    "note_en": "Japanese-inspired six-course menu with truffle, yuzu and wasabi.",
-    "check": "Adresse in der Agenda nicht angegeben, freie Plätze direkt beim Restaurant erfragen.",
-    "check_en": "Address not given in the listings; ask the restaurant directly about free seats.",
-    "url": "https://zuri.net/de/zurich/agenda/31-12-2026"
-   },
-   {
-    "date": "2026-12-31",
-    "time": "18:30",
-    "title": "Silvester-Galadinner im Lake Side",
-    "title_en": "New Year's Eve gala dinner at Lake Side",
-    "venue": "Lake Side, Bellerivestrasse 170",
-    "cat": "Kulinarik",
-    "note": "Champagner-Apéro mit Austern und Kaviar auf der Winterterrasse, danach Galadinner in fünf Gängen.",
-    "note_en": "Champagne reception with oysters and caviar on the winter terrace, then a five-course gala dinner.",
-    "check": "Freie Plätze direkt beim Restaurant erfragen.",
-    "check_en": "Ask the restaurant directly about availability.",
-    "url": "https://www.guidle.com/de/veranstaltungen/print/zuerich/silvester-galadinner-am-zuerichsee_ARDchqP"
-   },
-   {
-    "date": "2026-12-31",
-    "time": "18:30",
-    "title": "Night of the Moon: Silvester im Carlton",
-    "title_en": "Night of the Moon: New Year's Eve at the Carlton",
-    "venue": "Carlton Restaurant & Bar, Bahnhofstrasse 41",
-    "cat": "Kulinarik",
-    "note": "Galadinner in fünf Gängen mit Weinbegleitung, Live-Musik und Afterparty.",
-    "note_en": "Five-course gala dinner with wines, live music and an after-party.",
-    "check": "Freie Plätze direkt beim Restaurant erfragen.",
-    "check_en": "Ask the restaurant directly about free seats.",
-    "url": "https://zuri.net/de/zurich/agenda/31-12-2026"
-   },
-   {
-    "date": "2026-12-31",
-    "time": "19:00",
-    "title": "Circus Conelli: Silvester-Gala",
-    "venue": "Bauschänzli, Stadthausquai 2",
-    "cat": "Show & Bühne",
-    "url": "https://circus-conelli.ch/circus-vorstellung/",
-    "title_en": "Circus Conelli: New Year's Eve gala",
-    "note": "Laut Spielplan ausverkauft. Für die Vorstellung um 14 Uhr gibt es Karten.",
-    "note_en": "Sold out according to the schedule. Tickets are available for the 14:00 show."
-   },
-   {
-    "date": "2026-12-31",
-    "time": "19:00",
-    "title": "Silvesterkonzert mit Wayne Marshall",
-    "venue": "Tonhalle Zürich",
-    "cat": "Klassik & Oper",
-    "pick": true,
-    "note": "Tonhalle-Orchester mit Werken von Gershwin, Ellington, Bernstein, Tschaikowsky und Farrington. Laut Orchester-Kalender Restkarten. Auch am 30.12. um 19:30.",
-    "url": "https://www.tonhalle-orchester.ch/en/concerts/kalender/",
-    "title_en": "New Year's Eve concert with Wayne Marshall",
-    "note_en": "Tonhalle Orchestra with works by Gershwin, Ellington, Bernstein, Tchaikovsky and Farrington. Few tickets left according to the orchestra's calendar. Also on 30 Dec at 19:30.",
-    "check": "Der Kalender auf tonhallezuerich.ch meldet ausverkauft, Verfügbarkeit vor dem Verkauf prüfen.",
-    "check_en": "The calendar on tonhallezuerich.ch says sold out, check availability before selling."
-   },
-   {
-    "date": "2026-12-31",
-    "time": "19:00",
-    "title": "FORTUNA: Silvester im NENI",
-    "title_en": "FORTUNA: New Year's Eve at NENI",
-    "venue": "NENI Zurich",
-    "cat": "Kulinarik",
-    "note": "Sechsgang-Dinner mit Shows und Wahrsagerin, danach Party.",
-    "note_en": "Six-course dinner with shows and a fortune teller, followed by a party.",
-    "check": "Adresse und freie Plätze beim Restaurant erfragen.",
-    "check_en": "Ask the restaurant for the address and availability.",
-    "url": "https://zuri.net/de/zurich/agenda/31-12-2026"
-   },
-   {
-    "date": "2026-12-31",
-    "time": "19:30",
-    "title": "Die Dreigroschenoper: Silvestervorstellung",
-    "venue": "Schauspielhaus Zürich, Pfauen",
-    "cat": "Show & Bühne",
-    "note": "Silvestervorstellung mit Champagner-Empfang im Anschluss, laut Spielplan wenige Karten. Die Einführung um 19 Uhr entfällt krankheitsbedingt. Im aktuellen Spielplan sind keine englischen Übertitel vermerkt.",
-    "url": "https://www.schauspielhaus.ch/en/spielplan",
-    "title_en": "Die Dreigroschenoper (The Threepenny Opera): New Year's Eve performance",
-    "note_en": "New Year's Eve performance with champagne reception afterwards, few tickets left according to the schedule. The 19:00 introduction is cancelled due to illness. No English surtitles listed in the current schedule."
-   },
-   {
-    "date": "2026-12-31",
-    "time": "19:30",
-    "title": "Comedy Brew: English Stand-Up",
-    "venue": "ROBIN'S bar & coffee",
-    "cat": "Show & Bühne",
-    "note": "Rund zehn englischsprachige Comedians am Silvesterabend, bis 22 Uhr.",
-    "note_en": "Around ten English-speaking comedians on New Year's Eve, until 22:00.",
-    "url": "https://zuri.net/de/zurich/agenda/31-12-2026"
-   },
-   {
-    "date": "2026-12-31",
-    "time": "21:00",
-    "title": "Silvestervorstellung: Tribute to John Lennon",
-    "title_en": "New Year's Eve show: Tribute to John Lennon",
-    "venue": "Theater Rigiblick, Germaniastrasse 99",
-    "cat": "Show & Bühne",
-    "note": "Empfangs-Glühwein ab 20 Uhr, Vorstellung um 21 Uhr, danach Silvesterfeuer, Mitternachtssuppe und Prosecco zum Jahreswechsel.",
-    "note_en": "Welcome mulled wine from 20:00, show at 21:00, then a New Year's Eve bonfire, midnight soup and prosecco at the turn of the year.",
-    "url": "https://www.guidle.com/de/qY58v4"
+    "note": "Familienmusical auf Deutsch, empfohlen ab 6 Jahren. Am 1.1. um 14:30, 2.1. um 14:30 und 19:30, 3.1. um 11 und 15 Uhr.",
+    "note_en": "Family musical in German, recommended from age 6. 1 Jan at 14:30, 2 Jan at 14:30 and 19:30, 3 Jan at 11:00 and 15:00.",
+    "url": "https://www.guidle.com/de/museen/kinder/veranstaltungen/zuerich/cinderella-das-musical_AJRYc6B"
    },
    {
     "date": "2026-12-31",
@@ -1388,82 +1224,35 @@
     "title_en": "The Little Prince",
     "venue": "Schauspielhaus Zürich, Pfauen",
     "cat": "Familie",
-    "note": "Familienstück. Laut Spielplan am 31.12. um 11 Uhr wenige Karten, am 3.1. um 11 und 16 Uhr ausverkauft, Restkarten an der Abendkasse. Nächste öffentliche Vorstellung am 10.1. um 11 Uhr.",
-    "note_en": "Family play. Few tickets on 31 Dec at 11:00 according to the schedule, sold out on 3 Jan at 11:00 and 16:00, returns at the box office. Next public performance on 10 Jan at 11:00.",
+    "note": "Familienstück. Laut Spielplan am 3.1. um 11 und 16 Uhr ausverkauft, Restkarten an der Abendkasse. Nächste öffentliche Vorstellung am 10.1. um 11 Uhr.",
+    "note_en": "Family play. Sold out on 3 Jan at 11:00 and 16:00 according to the schedule, returns at the box office. Next public performance on 10 Jan at 11:00.",
     "url": "https://www.schauspielhaus.ch/en/spielplan"
-   },
-   {
-    "date": "2026-12-31",
-    "title": "New Year's Eve Dinner im LUX Restaurant & Bar",
-    "venue": "Kongresshaus Zürich",
-    "cat": "Kulinarik",
-    "check": "Uhrzeit im Kongresshaus-Kalender nicht angegeben, dort prüfen.",
-    "url": "https://kongresshaus.ch/en/experience/event-calendar",
-    "title_en": "New Year's Eve Dinner at LUX Restaurant & Bar",
-    "check_en": "Time not given in the Kongresshaus calendar; please check there.",
-    "note": "Achtgangmenü, Live-Saxophon und Feuerwerk über dem Zürichsee.",
-    "note_en": "Eight-course menu, live saxophone and fireworks over Lake Zurich."
-   },
-   {
-    "date": "2026-12-31",
-    "title": "Pierre Omer's Swing Revue",
-    "venue": "Bernhard Theater",
-    "cat": "Konzert",
-    "note": "Silvesterprogramm mit Swing.",
-    "note_en": "New Year's Eve programme with swing.",
-    "check": "Uhrzeit in der Quelle nicht angegeben.",
-    "check_en": "Time not given in the source.",
-    "url": "https://www.nume.ch/?p=12721"
-   },
-   {
-    "date": "2026-12-31",
-    "title": "New Year's Eve Dinner & Party in der La Rôtisserie",
-    "title_en": "New Year's Eve Dinner & Party at La Rôtisserie",
-    "venue": "Storchen Zürich, Weinplatz 2",
-    "cat": "Kulinarik",
-    "note": "Silvesterabend mit Dinner in der Altstadt.",
-    "note_en": "New Year's Eve with dinner in the Old Town.",
-    "check": "Uhrzeit auf der Seite nicht angegeben, beim Restaurant erfragen.",
-    "check_en": "Time not given on the page; ask the restaurant.",
-    "url": "https://storchen.ch/en/eat-drink/la-rotisserie"
-   },
-   {
-    "date": "2026-12-31",
-    "title": "Silvestermenü im Zunfthaus zur Zimmerleuten",
-    "title_en": "New Year's Eve menu at Zunfthaus zur Zimmerleuten",
-    "venue": "Zunfthaus zur Zimmerleuten, Limmatquai 40",
-    "cat": "Kulinarik",
-    "note": "Fünfgängiges Silvestermenü im Zunfthaus an der Limmat.",
-    "note_en": "Five-course New Year's Eve menu in the guild house on the Limmat.",
-    "check": "Uhrzeit in der Quelle nicht angegeben, beim Zunfthaus erfragen.",
-    "check_en": "Time not given in the source; ask the guild house.",
-    "url": "https://www.guidle.com/de/museen/kinder/veranstaltungen/zuerich/silvestermenue-im-zunfthaus-zur-zimmerleuten_AY5rhsf"
    },
    {
     "date": "2027-01-01",
     "time": "11:15",
     "title": "Neujahrskonzert «Fuchs & Jordan»",
-    "venue": "Opernhaus Zürich",
-    "cat": "Klassik & Oper",
-    "note": "Philippe Jordan dirigiert Operette, Wiener Walzer und Ravels «La valse». Laut Kalender (Stand 31.12. vormittags) wieder Karten, zuvor als ausverkauft gemeldet. Zweites Konzert am 2.1. um 19:30.",
-    "url": "https://www.opernhaus.ch/en/spielplan/calendar/",
     "title_en": "New Year's Concert «Fuchs & Jordan»",
+    "venue": "Opernhaus Zürich",
     "venue_en": "Zurich Opera House",
-    "note_en": "Philippe Jordan conducts operetta, Viennese waltz and Ravel's «La valse». Tickets available again according to the calendar (as of the morning of 31 Dec), previously listed as sold out. Second concert on 2 Jan at 19:30.",
+    "cat": "Klassik & Oper",
+    "pick": true,
+    "note": "Philippe Jordan dirigiert Operette, Wiener Walzer und Ravels «La valse». Laut Kalender (Stand 31.12.) Karten. Zweites Konzert am 2.1. um 19:30.",
+    "note_en": "Philippe Jordan conducts operetta, Viennese waltz and Ravel's «La valse». Tickets according to the calendar (as of 31 Dec). Second concert on 2 Jan at 19:30.",
     "check": "Verfügbarkeit vor dem Verkauf prüfen.",
     "check_en": "Check availability before selling.",
-    "pick": true
+    "url": "https://www.opernhaus.ch/en/spielplan/calendar/"
    },
    {
     "date": "2027-01-01",
     "time": "17:00",
     "title": "Neujahrskonzert mit Asya Fateyeva und Tjasha Gafner",
+    "title_en": "New Year's Concert with Asya Fateyeva and Tjasha Gafner",
     "venue": "Tonhalle Zürich",
     "cat": "Klassik & Oper",
     "note": "Zürcher Kammerorchester, Leitung Daniel Bard: Tailleferre, Glasunow, Prokofjew und Tschaikowsky.",
-    "url": "https://www.ticketcorner.ch/en/event/neujahrskonzert-zuercher-kammerorchester-tonhalle-zuerich-22069290/",
-    "title_en": "New Year's Concert with Asya Fateyeva and Tjasha Gafner",
-    "note_en": "Zurich Chamber Orchestra led by Daniel Bard: Tailleferre, Glazunov, Prokofiev and Tchaikovsky."
+    "note_en": "Zurich Chamber Orchestra led by Daniel Bard: Tailleferre, Glazunov, Prokofiev and Tchaikovsky.",
+    "url": "https://www.ticketcorner.ch/en/event/neujahrskonzert-zuercher-kammerorchester-tonhalle-zuerich-22069290/"
    },
    {
     "date": "2027-01-02",
@@ -1473,21 +1262,21 @@
     "venue": "Tonhalle Zürich, Grosser Saal",
     "venue_en": "Tonhalle Zürich, main hall",
     "cat": "Klassik & Oper",
-    "note": "Mozart, Joseph Strauss und Bruchs Violinkonzert.",
-    "note_en": "Mozart, Joseph Strauss and Bruch's Violin Concerto.",
+    "note": "Mozart, Strauss und Bruchs Violinkonzert.",
+    "note_en": "Mozart, Strauss and Bruch's Violin Concerto.",
     "url": "https://www.ticketcorner.ch/event/neujahrskonzert-der-zuercher-symphoniker-tonhalle-zuerich-22319082/"
    },
    {
     "date": "2027-01-02",
     "time": "14:00",
     "title": "Alice im Wunderland (Kinderoper)",
-    "venue": "Opernhaus Zürich, Hauptbühne",
-    "cat": "Familie",
-    "note": "Auf Deutsch mit deutschen Übertiteln.",
-    "url": "https://www.opernhaus.ch/en/spielplan/calendar/alice-im-wunderland/",
     "title_en": "Alice in Wonderland (children's opera)",
+    "venue": "Opernhaus Zürich, Hauptbühne",
     "venue_en": "Zurich Opera House, main stage",
-    "note_en": "In German with German surtitles."
+    "cat": "Familie",
+    "note": "Auf Deutsch mit deutschen Übertiteln. Laut Kalender Karten.",
+    "note_en": "In German with German surtitles. Tickets according to the calendar.",
+    "url": "https://www.opernhaus.ch/en/spielplan/calendar/alice-im-wunderland/"
    },
    {
     "date": "2027-01-02",
@@ -1509,7 +1298,7 @@
     "venue": "Kunsthaus Zürich, Heimplatz 1",
     "cat": "Klassik & Oper",
     "note": "Neujahrskonzert unter Lena-Lisa Wüstendörfer mit Valentine Michaud (Saxophon): Glasunow, Bornes Carmen-Fantasie, Dvořáks Streicherserenade, Annen-Polka und Radetzky-Marsch. Türöffnung 16 Uhr.",
-    "note_en": "New Year's concert under Lena-Lisa Wüstendörfer with Valentine Michaud (saxophone): Glazunov, Borne's Carmen fantasy, Dvořák's string serenade, Annen-Polka and Radetzky March. Doors 16:00.",
+    "note_en": "New Year's concert under Lena-Lisa Wüstendörfer with Valentine Michaud (saxophone): Glazunov, Borne's Carmen fantasy, Dvořák's string serenade, Annen Polka and Radetzky March. Doors 16:00.",
     "url": "https://www.guidle.com/de/veranstaltungen/klassisch/zuerich/swiss-orchestra-brilliant-fantasy_AMT9YSr"
    },
    {
@@ -1554,10 +1343,9 @@
     "title": "Wiener Neujahrskonzert",
     "title_en": "Viennese New Year's Concert",
     "venue": "Tonhalle Zürich",
-    "venue_en": "Tonhalle Zürich",
     "cat": "Klassik & Oper",
-    "note": "Prague Royal Philharmonic unter Heiko Mathias Förster, mit Moderation: Beethoven, Strauss, Lehár, Ziehrer, Suppè und weitere. Zweites Konzert um 14:30.",
-    "note_en": "Prague Royal Philharmonic under Heiko Mathias Förster, with a presenter: Beethoven, Strauss, Lehár, Ziehrer, Suppè and others. Second concert at 14:30.",
+    "note": "Prague Royal Philharmonic unter Heiko Mathias Förster, mit Moderation: Beethoven, Strauss, Hellmesberger, Lehár, Ziehrer und Suppè. Zweites Konzert um 14:30.",
+    "note_en": "Prague Royal Philharmonic under Heiko Mathias Förster, with a presenter: Beethoven, Strauss, Hellmesberger, Lehár, Ziehrer and Suppè. Second concert at 14:30.",
     "url": "https://tonhallezuerich.ch/home-tz/konzerte/kalender/"
    },
    {
@@ -1604,35 +1392,35 @@
     "venue": "Opernhaus Zürich, Hauptbühne",
     "venue_en": "Zurich Opera House, main stage",
     "cat": "Klassik & Oper",
-    "note": "Italienisch mit deutschen und englischen Übertiteln. Laut Spielplan ausverkauft, Restkarten nach Verfügbarkeit an der Abendkasse.",
-    "note_en": "In Italian with German and English surtitles. Sold out according to the schedule, returns subject to availability at the box office.",
+    "note": "Italienisch mit deutschen und englischen Übertiteln. Laut Kalender ausverkauft, Restkarten nach Verfügbarkeit an der Abendkasse.",
+    "note_en": "In Italian with German and English surtitles. Sold out according to the calendar, returns subject to availability at the box office.",
     "url": "https://www.opernhaus.ch/en/spielplan/calendar/la-traviata-1/"
    }
   ],
   "holidays": [
    {
-    "date": "2026-12-31",
-    "label": "Silvester",
-    "text": "Silvesterzauber am See: Streetfood ab 11:30, Musik ab 20 Uhr, Glockengeläut 23:40 bis 23:58, Feuerwerk mit Musik 00:20 bis 00:35, erstmals vom Bellevue bis zum General-Guisan-Quai. Ab etwa 21 Uhr fahren keine Trams mehr über Bellevue und Bürkliplatz, ÖV bis mindestens 4 Uhr. Laut Stadtpolizei gilt von 18 bis 6 Uhr eine Feuerwerkverbotszone rund ums untere Seebecken, auf der Limmat bis zur Rathausbrücke und beim Sechseläutenplatz. Nach Mitternacht nicht über Stadelhofen schicken (Wartezeiten bis etwa 01:30), besser HB, Enge oder Wollishofen. Läden schliessen meist zwischen 16 und 18 Uhr, ShopVille 9 bis 18 Uhr. Kunsthaus, FIFA Museum, Lindt und Hürlimannbad bis 16 Uhr, Landesmuseum 10 bis 17 Uhr. Feuerwerk laut Silvesterzauber nach aktuellem Stand wie geplant, der Entscheid fällt vor Ort.",
-    "url": "https://www.stadt-zuerich.ch/de/aktuell/verkehrsmeldungen/vorschriften-fuer-verkehr-und-feuerwerk-an-silvester.html",
-    "text_en": "New Year's Eve by the lake: street food from 11:30, music from 20:00, church bells 23:40 to 23:58, fireworks with music 00:20 to 00:35, for the first time from Bellevue to General-Guisan-Quai. From about 21:00 trams no longer cross Bellevue and Bürkliplatz; public transport runs until at least 04:00. According to the city police a fireworks ban zone applies from 18:00 to 06:00 around the lower lake basin, on the Limmat up to the Rathausbrücke and at Sechseläutenplatz. After midnight avoid Stadelhofen (waits until about 01:30); HB, Enge or Wollishofen are better. Shops mostly close between 16:00 and 18:00, ShopVille 9:00 to 18:00. Kunsthaus, FIFA Museum, Lindt and Hürlimannbad until 16:00, Landesmuseum 10:00 to 17:00. According to Silvesterzauber the fireworks are currently going ahead as planned; the final decision is made on site.",
-    "label_en": "New Year's Eve"
-   },
-   {
     "date": "2027-01-01",
     "label": "Neujahr",
-    "text": "Feiertag, Läden zu, ShopVille im HB 10 bis 20 Uhr. Landesmuseum 10 bis 17 Uhr, FIFA Museum 10 bis 18 Uhr, Dolder Eisbahn 11 bis 20:30 Uhr, Kunsthaus und Lindt Home of Chocolate geschlossen. ÖV mit Sonntagsfahrplan. Im Opernhaus Neujahrskonzert um 11:15 (laut Kalender wieder Karten) und La traviata um 19 Uhr (ausverkauft), in der Tonhalle Zürcher Kammerorchester um 17 Uhr.",
-    "url": "https://www.newlyswissed.com/zurich-between-christmas-and-new-year/",
-    "text_en": "Public holiday, shops closed, ShopVille at the main station 10:00 to 20:00. Landesmuseum 10:00 to 17:00, FIFA Museum 10:00 to 18:00, Dolder ice rink 11:00 to 20:30, Kunsthaus and Lindt Home of Chocolate closed. Public transport on a Sunday timetable. At the Opera House the New Year's Concert at 11:15 (tickets available again according to the calendar) and La traviata at 19:00 (sold out); at the Tonhalle the Zurich Chamber Orchestra at 17:00.",
-    "label_en": "New Year's Day"
+    "label_en": "New Year's Day",
+    "text": "Feiertag, Läden zu, ShopVille im HB 10 bis 20 Uhr. Sturmtief Eric: Sturmwarnung von 12 Uhr bis Samstag 8 Uhr, stärkste Böen am späteren Nachmittag und Abend, Wälder meiden. Landesmuseum 10 bis 17 Uhr, FIFA Museum 10 bis 18 Uhr, Kunsthaus und Lindt Home of Chocolate geschlossen. Im Opernhaus Neujahrskonzert um 11:15 (laut Kalender Karten) und La traviata um 19 Uhr (ausverkauft), in der Tonhalle Zürcher Kammerorchester um 17 Uhr.",
+    "text_en": "Public holiday, shops closed, ShopVille at the main station 10:00 to 20:00. Storm Eric: storm warning from 12:00 until 08:00 on Saturday, strongest gusts in the late afternoon and evening, avoid forests. Landesmuseum 10:00 to 17:00, FIFA Museum 10:00 to 18:00, Kunsthaus and Lindt Home of Chocolate closed. At the Opera House the New Year's Concert at 11:15 (tickets according to the calendar) and La traviata at 19:00 (sold out); at the Tonhalle the Zurich Chamber Orchestra at 17:00.",
+    "url": "https://www.sbb.ch/de/reiseinformationen/bahnhoefe/bahnhof-finden/bahnhof-zuerich-hb/oeffnungszeiten.html"
    },
    {
     "date": "2027-01-02",
     "label": "Berchtoldstag",
-    "text": "New Year Shopping: viele Läden in der Innenstadt 9 bis 20 Uhr offen. Kunsthaus und FIFA Museum 10 bis 18 Uhr. In der Tonhalle Neujahrskonzert der Zürcher Symphoniker um 11 Uhr, im Opernhaus Alice im Wunderland um 14 Uhr und zweites Neujahrskonzert um 19:30. ZSC gegen Zug um 19:45.",
-    "url": "https://www.zuerich.com/de/besuchen/oeffnungszeiten-festtage",
-    "text_en": "New Year shopping: many city-centre shops open 9:00 to 20:00. Kunsthaus and FIFA Museum 10:00 to 18:00. At the Tonhalle the New Year's Concert of the Zürcher Symphoniker at 11:00, at the Opera House Alice in Wonderland at 14:00 and the second New Year's Concert at 19:30. ZSC vs Zug at 19:45.",
-    "label_en": "Berchtold's Day"
+    "label_en": "Berchtold's Day",
+    "text": "New Year Shopping: viele Läden in der Innenstadt 9 bis 20 Uhr offen, ShopVille im HB 9 bis 20 Uhr. Kunsthaus und FIFA Museum 10 bis 18 Uhr. In der Tonhalle Neujahrskonzert der Zürcher Symphoniker um 11 Uhr, im Opernhaus Alice im Wunderland um 14 Uhr und letztes Neujahrskonzert um 19:30. ZSC gegen Zug um 19:45.",
+    "text_en": "New Year shopping: many city-centre shops open 9:00 to 20:00, ShopVille at the main station 9:00 to 20:00. Kunsthaus and FIFA Museum 10:00 to 18:00. At the Tonhalle the New Year's Concert of the Zürcher Symphoniker at 11:00, at the Opera House Alice in Wonderland at 14:00 and the final New Year's Concert at 19:30. ZSC vs Zug at 19:45.",
+    "url": "https://www.zuerich.com/de/besuchen/oeffnungszeiten-festtage"
+   },
+   {
+    "date": "2027-01-06",
+    "label": "Dreikönigstag",
+    "label_en": "Epiphany",
+    "text": "Im Kanton Zürich kein gesetzlicher Feiertag: Läden offen, Museen mit regulären Zeiten. La traviata (19 Uhr) laut Kalender ausverkauft, Alternativen: Rock the Opera in der Tonhalle (19 Uhr) und Werther im Pfauen (20 Uhr).",
+    "text_en": "Not a public holiday in the canton of Zurich: shops open, museums on regular hours. La traviata (19:00) sold out according to the calendar; alternatives: Rock the Opera at the Tonhalle (19:00) and Werther at the Pfauen (20:00).",
+    "url": "https://www.zuerich.com/de/informieren-planen/oeffnungszeiten-und-feiertage/nuetzliche-infos-und-services/feiertage"
    }
   ]
  },
@@ -1932,10 +1720,10 @@
   }
  ],
  "films": {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "source": "https://en.cinefile.ch/cinema/times/0",
-  "note": "Zeiten laut cinefile.ch, vor dem Kinobesuch beim Kino bestätigen. Stand 13:40 Uhr, frühere Vorstellungen sind nicht mehr aufgeführt.",
-  "note_en": "Times according to cinefile.ch, confirm with the cinema before going. As of 13:40, earlier showings are no longer listed.",
+  "note": "Zeiten laut cinefile.ch, vor dem Kinobesuch beim Kino bestätigen. Die Seite war schwer lesbar, nur übereinstimmend gelesene Zeiten sind aufgeführt.",
+  "note_en": "Times according to cinefile.ch, confirm with the cinema before going. The page was hard to read; only times read consistently are listed.",
   "items": [
    {
     "title": "Dune: Part Three",
@@ -1947,12 +1735,12 @@
       "times": "14:00, 16:45, 20:15"
      },
      {
-      "cinema": "blue Cinema Abaton",
-      "times": "16:15, 19:45"
-     },
-     {
       "cinema": "blue Cinema Capitol",
       "times": "17:15, 20:30"
+     },
+     {
+      "cinema": "blue Cinema Abaton",
+      "times": "12:00, 15:35, 19:05, 22:40"
      }
     ],
     "note": "Auch im Houdini (E/d/f, 17:10 und 20:20), in den Arena Cinemas und im KinoKoni.",
@@ -1965,59 +1753,31 @@
     "shows": [
      {
       "cinema": "Riffraff",
-      "times": "15:20, 19:00, 20:00"
-     },
-     {
-      "cinema": "Arthouse Le Paris",
-      "times": "19:50"
+      "times": "13:00, 15:20, 19:00, 20:00, 22:30"
      },
      {
       "cinema": "Houdini",
       "times": "20:10"
      }
     ],
-    "note": "Auch im Arthouse Movie (13:50), im KinoKoni, im Metropol und in den Arena Cinemas.",
-    "note_en": "Also at Arthouse Movie (13:50), KinoKoni, Metropol and Arena Cinemas."
+    "note": "Auch im Arthouse Movie, im Arthouse Le Paris, im Metropol, in den Arena Cinemas und im KinoKoni.",
+    "note_en": "Also at Arthouse Movie, Arthouse Le Paris, Metropol, Arena Cinemas and KinoKoni."
    },
    {
     "title": "Avengers: Doomsday",
     "version": "En/de/fr",
     "shows": [
      {
+      "cinema": "blue Cinema Abaton",
+      "times": "13:00, 16:00 (3D), 16:30, 17:30, 20:00"
+     },
+     {
       "cinema": "Metropol",
       "times": "13:45, 16:15, 20:15"
-     },
-     {
-      "cinema": "blue Cinema Abaton",
-      "times": "16:30, 20:00"
-     },
-     {
-      "cinema": "blue Cinema Corso",
-      "times": "20:00"
      }
     ],
-    "note": "Auch in den Arena Cinemas (teils 3D) und im KinoKoni.",
-    "note_en": "Also at Arena Cinemas (partly 3D) and KinoKoni."
-   },
-   {
-    "title": "Wild Horse Nine",
-    "version": "E/d/f",
-    "shows": [
-     {
-      "cinema": "Houdini",
-      "times": "18:20, 21:00"
-     },
-     {
-      "cinema": "Arthouse Piccadilly",
-      "times": "20:45"
-     },
-     {
-      "cinema": "blue Cinema Capitol",
-      "times": "20:50"
-     }
-    ],
-    "note": "Auch im KinoKoni (18:00).",
-    "note_en": "Also at KinoKoni (18:00)."
+    "note": "Auch in den Arena Cinemas und im KinoKoni.",
+    "note_en": "Also at Arena Cinemas and KinoKoni."
    },
    {
     "title": "Jumanji: Open World",
@@ -2025,19 +1785,19 @@
     "shows": [
      {
       "cinema": "blue Cinema Corso",
-      "times": "13:45, 17:30, 20:30"
-     },
-     {
-      "cinema": "blue Cinema Abaton",
-      "times": "17:00, 17:15, 20:15"
+      "times": "17:30, 20:30"
      },
      {
       "cinema": "blue Cinema Capitol",
-      "times": "20:45"
+      "times": "13:30"
+     },
+     {
+      "cinema": "blue Cinema Abaton",
+      "times": "14:30, 17:15, 20:15, 21:00, 23:15"
      }
     ],
-    "note": "Auch im Metropol, im KinoKoni und in den Arena Cinemas.",
-    "note_en": "Also at Metropol, KinoKoni and Arena Cinemas."
+    "note": "Im Capitol laut Programm auch eine Abendvorstellung um 20:40 oder 20:45, beim Kino bestätigen. Auch im Metropol, in den Arena Cinemas und im KinoKoni.",
+    "note_en": "At the Capitol the programme also shows an evening screening at 20:40 or 20:45, confirm with the cinema. Also at Metropol, Arena Cinemas and KinoKoni."
    },
    {
     "title": "The Hunger Games: Sunrise on the Reaping",
@@ -2049,15 +1809,35 @@
      },
      {
       "cinema": "blue Cinema Corso",
-      "times": "19:45"
+      "times": "20:00"
      },
      {
       "cinema": "blue Cinema Abaton",
-      "times": "20:00"
+      "times": "20:15"
      }
     ],
-    "note": "Auch im KinoKoni und in den Arena Cinemas.",
-    "note_en": "Also at KinoKoni and Arena Cinemas."
+    "note": "Auch in den Arena Cinemas und im KinoKoni.",
+    "note_en": "Also at Arena Cinemas and KinoKoni."
+   },
+   {
+    "title": "Wild Horse Nine",
+    "version": "E/d/f",
+    "shows": [
+     {
+      "cinema": "Houdini",
+      "times": "11:30, 21:00"
+     },
+     {
+      "cinema": "Arthouse Piccadilly",
+      "times": "20:45"
+     },
+     {
+      "cinema": "blue Cinema Capitol",
+      "times": "20:50"
+     }
+    ],
+    "note": "Im Capitol als En/de/fr. Auch im KinoKoni (18:00).",
+    "note_en": "At the Capitol as En/de/fr. Also at KinoKoni (18:00)."
    },
    {
     "title": "I Play Rocky",
@@ -2066,6 +1846,10 @@
      {
       "cinema": "blue Cinema Capitol",
       "times": "15:20, 18:00"
+     },
+     {
+      "cinema": "blue Cinema Corso",
+      "times": "16:50"
      },
      {
       "cinema": "KinoKoni",
@@ -2078,54 +1862,14 @@
     "version": "En/de/fr",
     "shows": [
      {
-      "cinema": "KinoKoni",
-      "times": "17:30"
-     },
-     {
-      "cinema": "Arena Cinemas",
-      "times": "18:25"
-     },
-     {
       "cinema": "blue Cinema Capitol",
       "times": "18:30"
-     }
-    ]
-   },
-   {
-    "title": "Focker-in-Law",
-    "version": "En/de/fr",
-    "shows": [
-     {
-      "cinema": "blue Cinema Corso",
-      "times": "17:00"
      },
      {
-      "cinema": "Arena Cinemas",
-      "times": "18:35, 21:00"
+      "cinema": "KinoKoni",
+      "times": "17:30"
      }
     ]
-   },
-   {
-    "title": "’Round Midnight",
-    "version": "E+F/d/f",
-    "shows": [
-     {
-      "cinema": "Filmpodium",
-      "times": "15:00"
-     }
-    ]
-   },
-   {
-    "title": "The Terminator",
-    "version": "E/d/f",
-    "shows": [
-     {
-      "cinema": "Filmpodium",
-      "times": "18:00"
-     }
-    ],
-    "note": "Klassiker von 1984. Um 20:45 folgt im Filmpodium Terminator 2: Judgment Day (E/d/f).",
-    "note_en": "1984 classic. Terminator 2: Judgment Day (E/d/f) follows at the Filmpodium at 20:45."
    },
    {
     "title": "Wildwood",
@@ -2134,6 +1878,38 @@
      {
       "cinema": "blue Cinema Capitol",
       "times": "20:45"
+     }
+    ]
+   },
+   {
+    "title": "Hokum",
+    "version": "En/de",
+    "shows": [
+     {
+      "cinema": "blue Cinema Capitol",
+      "times": "15:45"
+     }
+    ]
+   },
+   {
+    "title": "Mrs. Doubtfire",
+    "version": "E/d",
+    "shows": [
+     {
+      "cinema": "Xenix",
+      "times": "15:30"
+     }
+    ],
+    "note": "Klassiker-Tag im Xenix: danach Nine to Five (18:00, E/d).",
+    "note_en": "Classics day at Xenix: followed by Nine to Five (18:00, E/d)."
+   },
+   {
+    "title": "Master and Commander: The Far Side of the World",
+    "version": "E/d",
+    "shows": [
+     {
+      "cinema": "Xenix",
+      "times": "20:15"
      }
     ]
    }
