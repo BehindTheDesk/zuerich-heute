@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2027-01-01T05:51:46+01:00",
+ "updated": "2027-01-01T13:40:22+01:00",
  "days": [
   {
    "date": "2027-01-01",
@@ -21,13 +21,13 @@
     },
     {
      "level": "warn",
-     "text": "Gäste von Waldspaziergängen abhalten (Uetliberg, Zürichberg): Die Bäume sind laut SRF Meteo nach der Sommertrockenheit geschwächt, MeteoSchweiz rät, Wälder zu meiden. Ausflüge auf den Vormittag legen oder nach drinnen verlegen, Taxis für den Abend früh bestellen. Laut Prognose Schneeschauer bei 0 bis 4 °C, rund 10 mm.",
-     "text_en": "Keep guests away from forest walks (Uetliberg, Zürichberg): according to SRF Meteo the trees are weakened after the summer drought, and MeteoSwiss advises avoiding forests. Move outings to the morning or indoors, book evening taxis early. Forecast: snow showers at 0 to 4 °C, about 10 mm."
+     "text": "Gäste von Waldspaziergängen abhalten (Uetliberg, Zürichberg): Die Bäume sind laut SRF Meteo nach der Sommertrockenheit geschwächt, Wälder meiden. Taxis für den Abend früh bestellen. Gäste mit Flug heute Abend oder morgen früh den Flugstatus prüfen lassen: Laut watson mussten am Flughafen Zürich wegen des Windes bereits fünf Maschinen durchstarten.",
+     "text_en": "Keep guests away from forest walks (Uetliberg, Zürichberg): according to SRF Meteo the trees are weakened after the summer drought, avoid forests. Book evening taxis early. Guests flying tonight or early tomorrow should check their flight status: according to watson, five aircraft at Zurich Airport already had to go around because of the wind."
     },
     {
      "level": "info",
-     "text": "Neujahr ist Feiertag: Läden zu, ShopVille im HB 10 bis 20 Uhr. Kunsthaus und Lindt Home of Chocolate geschlossen, Landesmuseum 10 bis 17 Uhr, FIFA Museum 10 bis 18 Uhr. Drinnen: Neujahrskonzert im Opernhaus (11:15, laut Kalender Karten) und in der Tonhalle (17 Uhr), La traviata (19 Uhr) laut Kalender ausverkauft.",
-     "text_en": "New Year's Day is a public holiday: shops closed, ShopVille at the main station 10:00 to 20:00. Kunsthaus and Lindt Home of Chocolate closed, Landesmuseum 10:00 to 17:00, FIFA Museum 10:00 to 18:00. Indoors: New Year's Concert at the Opera House (11:15, tickets according to the calendar) and at the Tonhalle (17:00); La traviata (19:00) sold out according to the calendar."
+     "text": "Neujahr ist Feiertag: Läden zu, ShopVille im HB 10 bis 20 Uhr. Kunsthaus und Lindt Home of Chocolate geschlossen, Landesmuseum bis 17 Uhr, FIFA Museum bis 18 Uhr. Am Abend drinnen: Neujahrskonzert in der Tonhalle (17 Uhr). La traviata im Opernhaus (19 Uhr) laut Kalender ausverkauft, Restkarten nur an der Abendkasse.",
+     "text_en": "New Year's Day is a public holiday: shops closed, ShopVille at the main station 10:00 to 20:00. Kunsthaus and Lindt Home of Chocolate closed, Landesmuseum until 17:00, FIFA Museum until 18:00. Indoors this evening: New Year's Concert at the Tonhalle (17:00). La traviata at the Opera House (19:00) sold out according to the calendar, returns only at the box office."
     }
    ],
    "events": [
@@ -62,11 +62,8 @@
      "venue": "Opernhaus Zürich, Hauptbühne",
      "venue_en": "Zurich Opera House, main stage",
      "cat": "Klassik & Oper",
-     "pick": true,
-     "note": "Philippe Jordan dirigiert das Orchester der Oper Zürich: Operette, Wiener Walzer, Ouvertüren und Polkas, dazu Ravels «La valse». Laut Kalender (Stand 31.12.) Karten. Zweites Konzert am 2.1. um 19:30.",
-     "note_en": "Philippe Jordan conducts the Orchestra of the Zurich Opera: operetta, Viennese waltzes, overtures and polkas, plus Ravel's «La valse». Tickets according to the calendar (as of 31 Dec). Second concert on 2 Jan at 19:30.",
-     "check": "Verfügbarkeit vor dem Verkauf prüfen.",
-     "check_en": "Check availability before selling.",
+     "note": "Philippe Jordan dirigiert das Orchester der Oper Zürich: Operette, Wiener Walzer, Ouvertüren und Polkas, dazu Ravels «La valse». Laut Kalender (Stand 1.1.) ausverkauft. Zweites Konzert am 2.1. um 19:30, laut Kalender Karten.",
+     "note_en": "Philippe Jordan conducts the Orchestra of the Zurich Opera: operetta, Viennese waltzes, overtures and polkas, plus Ravel's «La valse». Sold out according to the calendar (as of 1 Jan). Second concert on 2 Jan at 19:30, tickets according to the calendar.",
      "url": "https://www.opernhaus.ch/en/spielplan/calendar/"
     },
     {
@@ -103,7 +100,8 @@
      "cat": "Kulinarik",
      "note": "Austern und Champagner in der Altstadt, mit einem Spezialangebot von Perrier-Jouët.",
      "note_en": "Oysters and champagne in the Old Town, with a Perrier-Jouët special offer.",
-     "url": "https://zuri.net/de/zurich/agenda/01-01-2027"
+     "url": "https://zuri.net/de/zurich/agenda/01-01-2027",
+     "pick": true
     },
     {
      "time": "17:00",
@@ -1236,11 +1234,8 @@
     "venue": "Opernhaus Zürich",
     "venue_en": "Zurich Opera House",
     "cat": "Klassik & Oper",
-    "pick": true,
-    "note": "Philippe Jordan dirigiert Operette, Wiener Walzer und Ravels «La valse». Laut Kalender (Stand 31.12.) Karten. Zweites Konzert am 2.1. um 19:30.",
-    "note_en": "Philippe Jordan conducts operetta, Viennese waltz and Ravel's «La valse». Tickets according to the calendar (as of 31 Dec). Second concert on 2 Jan at 19:30.",
-    "check": "Verfügbarkeit vor dem Verkauf prüfen.",
-    "check_en": "Check availability before selling.",
+    "note": "Philippe Jordan dirigiert Operette, Wiener Walzer und Ravels «La valse». Laut Kalender (Stand 1.1.) ausverkauft. Zweites Konzert am 2.1. um 19:30.",
+    "note_en": "Philippe Jordan conducts operetta, Viennese waltz and Ravel's «La valse». Sold out according to the calendar (as of 1 Jan). Second concert on 2 Jan at 19:30.",
     "url": "https://www.opernhaus.ch/en/spielplan/calendar/"
    },
    {
@@ -1402,8 +1397,8 @@
     "date": "2027-01-01",
     "label": "Neujahr",
     "label_en": "New Year's Day",
-    "text": "Feiertag, Läden zu, ShopVille im HB 10 bis 20 Uhr. Sturmtief Eric: Sturmwarnung von 12 Uhr bis Samstag 8 Uhr, stärkste Böen am späteren Nachmittag und Abend, Wälder meiden. Landesmuseum 10 bis 17 Uhr, FIFA Museum 10 bis 18 Uhr, Kunsthaus und Lindt Home of Chocolate geschlossen. Im Opernhaus Neujahrskonzert um 11:15 (laut Kalender Karten) und La traviata um 19 Uhr (ausverkauft), in der Tonhalle Zürcher Kammerorchester um 17 Uhr.",
-    "text_en": "Public holiday, shops closed, ShopVille at the main station 10:00 to 20:00. Storm Eric: storm warning from 12:00 until 08:00 on Saturday, strongest gusts in the late afternoon and evening, avoid forests. Landesmuseum 10:00 to 17:00, FIFA Museum 10:00 to 18:00, Kunsthaus and Lindt Home of Chocolate closed. At the Opera House the New Year's Concert at 11:15 (tickets according to the calendar) and La traviata at 19:00 (sold out); at the Tonhalle the Zurich Chamber Orchestra at 17:00.",
+    "text": "Feiertag, Läden zu, ShopVille im HB 10 bis 20 Uhr. Sturmtief Eric: Sturmwarnung von 12 Uhr bis Samstag 8 Uhr, stärkste Böen am späteren Nachmittag und Abend, Wälder meiden. Landesmuseum 10 bis 17 Uhr, FIFA Museum 10 bis 18 Uhr, Kunsthaus und Lindt Home of Chocolate geschlossen. Im Opernhaus Neujahrskonzert um 11:15 (laut Kalender inzwischen ausverkauft) und La traviata um 19 Uhr (ausverkauft), in der Tonhalle Zürcher Kammerorchester um 17 Uhr.",
+    "text_en": "Public holiday, shops closed, ShopVille at the main station 10:00 to 20:00. Storm Eric: storm warning from 12:00 until 08:00 on Saturday, strongest gusts in the late afternoon and evening, avoid forests. Landesmuseum 10:00 to 17:00, FIFA Museum 10:00 to 18:00, Kunsthaus and Lindt Home of Chocolate closed. At the Opera House the New Year's Concert at 11:15 (now sold out according to the calendar) and La traviata at 19:00 (sold out); at the Tonhalle the Zurich Chamber Orchestra at 17:00.",
     "url": "https://www.sbb.ch/de/reiseinformationen/bahnhoefe/bahnhof-finden/bahnhof-zuerich-hb/oeffnungszeiten.html"
    },
    {
@@ -1722,8 +1717,8 @@
  "films": {
   "date": "2027-01-01",
   "source": "https://en.cinefile.ch/cinema/times/0",
-  "note": "Zeiten laut cinefile.ch, vor dem Kinobesuch beim Kino bestätigen. Die Seite war schwer lesbar, nur übereinstimmend gelesene Zeiten sind aufgeführt.",
-  "note_en": "Times according to cinefile.ch, confirm with the cinema before going. The page was hard to read; only times read consistently are listed.",
+  "note": "Zeiten laut cinefile.ch, vor dem Kinobesuch beim Kino bestätigen. Das Programm war schwer lesbar, aufgeführt sind nur Zeiten, die beim mehrfachen Lesen übereinstimmten.",
+  "note_en": "Times according to cinefile.ch, confirm with the cinema before going. The programme was hard to read; only times that matched across several readings are listed.",
   "items": [
    {
     "title": "Dune: Part Three",
@@ -1731,20 +1726,20 @@
     "pick": true,
     "shows": [
      {
-      "cinema": "blue Cinema Corso",
-      "times": "14:00, 16:45, 20:15"
-     },
-     {
-      "cinema": "blue Cinema Capitol",
-      "times": "17:15, 20:30"
-     },
-     {
       "cinema": "blue Cinema Abaton",
-      "times": "12:00, 15:35, 19:05, 22:40"
+      "times": "19:05, 22:40"
+     },
+     {
+      "cinema": "Houdini",
+      "times": "17:10"
+     },
+     {
+      "cinema": "Arena Cinemas",
+      "times": "14:00"
      }
     ],
-    "note": "Auch im Houdini (E/d/f, 17:10 und 20:20), in den Arena Cinemas und im KinoKoni.",
-    "note_en": "Also at Houdini (E/d/f, 17:10 and 20:20), Arena Cinemas and KinoKoni."
+    "note": "Im Houdini als E/d/f. Laut Programm auch im blue Cinema Corso, Zeiten dort beim Kino prüfen.",
+    "note_en": "At Houdini as E/d/f. Also at blue Cinema Corso according to the programme; check times with the cinema."
    },
    {
     "title": "You Can See Everything",
@@ -1753,15 +1748,13 @@
     "shows": [
      {
       "cinema": "Riffraff",
-      "times": "13:00, 15:20, 19:00, 20:00, 22:30"
+      "times": "15:20, 19:00, 20:00, 22:30"
      },
      {
-      "cinema": "Houdini",
-      "times": "20:10"
+      "cinema": "Arthouse Movie",
+      "times": "14:10"
      }
-    ],
-    "note": "Auch im Arthouse Movie, im Arthouse Le Paris, im Metropol, in den Arena Cinemas und im KinoKoni.",
-    "note_en": "Also at Arthouse Movie, Arthouse Le Paris, Metropol, Arena Cinemas and KinoKoni."
+    ]
    },
    {
     "title": "Avengers: Doomsday",
@@ -1769,75 +1762,33 @@
     "shows": [
      {
       "cinema": "blue Cinema Abaton",
-      "times": "13:00, 16:00 (3D), 16:30, 17:30, 20:00"
+      "times": "16:00 (3D)"
      },
      {
       "cinema": "Metropol",
-      "times": "13:45, 16:15, 20:15"
+      "times": "13:45"
      }
-    ],
-    "note": "Auch in den Arena Cinemas und im KinoKoni.",
-    "note_en": "Also at Arena Cinemas and KinoKoni."
+    ]
    },
    {
     "title": "Jumanji: Open World",
     "version": "En/de/fr",
     "shows": [
      {
-      "cinema": "blue Cinema Corso",
-      "times": "17:30, 20:30"
-     },
-     {
-      "cinema": "blue Cinema Capitol",
-      "times": "13:30"
-     },
-     {
       "cinema": "blue Cinema Abaton",
-      "times": "14:30, 17:15, 20:15, 21:00, 23:15"
+      "times": "14:30, 21:00"
      }
-    ],
-    "note": "Im Capitol laut Programm auch eine Abendvorstellung um 20:40 oder 20:45, beim Kino bestätigen. Auch im Metropol, in den Arena Cinemas und im KinoKoni.",
-    "note_en": "At the Capitol the programme also shows an evening screening at 20:40 or 20:45, confirm with the cinema. Also at Metropol, Arena Cinemas and KinoKoni."
+    ]
    },
    {
     "title": "The Hunger Games: Sunrise on the Reaping",
-    "version": "En/de/fr",
-    "shows": [
-     {
-      "cinema": "blue Cinema Capitol",
-      "times": "16:45, 20:15"
-     },
-     {
-      "cinema": "blue Cinema Corso",
-      "times": "20:00"
-     },
-     {
-      "cinema": "blue Cinema Abaton",
-      "times": "20:15"
-     }
-    ],
-    "note": "Auch in den Arena Cinemas und im KinoKoni.",
-    "note_en": "Also at Arena Cinemas and KinoKoni."
-   },
-   {
-    "title": "Wild Horse Nine",
     "version": "E/d/f",
     "shows": [
      {
-      "cinema": "Houdini",
-      "times": "11:30, 21:00"
-     },
-     {
-      "cinema": "Arthouse Piccadilly",
-      "times": "20:45"
-     },
-     {
-      "cinema": "blue Cinema Capitol",
-      "times": "20:50"
+      "cinema": "KinoKoni",
+      "times": "14:20"
      }
-    ],
-    "note": "Im Capitol als En/de/fr. Auch im KinoKoni (18:00).",
-    "note_en": "At the Capitol as En/de/fr. Also at KinoKoni (18:00)."
+    ]
    },
    {
     "title": "I Play Rocky",
@@ -1846,28 +1797,20 @@
      {
       "cinema": "blue Cinema Capitol",
       "times": "15:20, 18:00"
-     },
-     {
-      "cinema": "blue Cinema Corso",
-      "times": "16:50"
-     },
-     {
-      "cinema": "KinoKoni",
-      "times": "17:50"
      }
     ]
    },
    {
-    "title": "The Only Living Pickpocket in New York",
-    "version": "En/de/fr",
+    "title": "Wild Horse Nine",
+    "version": "E/d/f",
     "shows": [
      {
-      "cinema": "blue Cinema Capitol",
-      "times": "18:30"
+      "cinema": "Houdini",
+      "times": "21:00"
      },
      {
       "cinema": "KinoKoni",
-      "times": "17:30"
+      "times": "18:00"
      }
     ]
    },
@@ -1899,9 +1842,7 @@
       "cinema": "Xenix",
       "times": "15:30"
      }
-    ],
-    "note": "Klassiker-Tag im Xenix: danach Nine to Five (18:00, E/d).",
-    "note_en": "Classics day at Xenix: followed by Nine to Five (18:00, E/d)."
+    ]
    },
    {
     "title": "Master and Commander: The Far Side of the World",
